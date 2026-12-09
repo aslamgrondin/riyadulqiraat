@@ -1,8 +1,9 @@
 function checks(files,engine) {
-  const cases=JSON.parse(files["tests/expected.json"]);
+  const cases=JSON.parse(files["tests/expected.json"]),paths=[];
   for (const f of Object.keys(files).filter(k=>/^tests\/reference_.*\.json$/.test(k)).sort()) {
     const data=JSON.parse(files[f]);
     cases.push(...(data.checks||[]),...(data.probes||[]));
+    paths.push(...(data.paths||[]));
   }
   let n=0;
   function expect(ok,id) {if(!ok)throw new Error(id);n++}
@@ -42,7 +43,7 @@ function checks(files,engine) {
   for(const [reader,num] of counts)expect(combinationsList.filter(x=>x.scope==="2:31:12-13_to_15"&&x.reader===reader).length===num,"2:31 "+reader);
   for(const [reader,num] of [["khalaf-an-hamza",13],["khallad-an-hamza",13],["hisham-an-ibn-amir",5]])
     expect(combinationsList.filter(x=>x.scope==="2:31:12_waqf"&&x.reader===reader).length===num,"waqf "+reader);
-  expect(new Set(combinationsList.map(x=>JSON.stringify([x.scope,x.reader,x.variants]))).size===114,"unique contextual paths");
+  expect(new Set(combinationsList.map(x=>JSON.stringify([x.scope,x.reader,x.variants]))).size===121,"unique contextual paths");
   const stops=q({reader:"khalaf-an-hamza",passage:"b8a-haulai-waqf",context:"waqf"});
   expect(!stops.some(r=>r.ops.includes("tashil.1")&&r.ops.includes("tashil.2")&&r.facets.inner_length!==r.facets.final_length),"excluded lengths");
   const pairset=id=>q({reader:"warsh-an-nafi",passage:id,context:"wasl"}).map(r=>[r.facets.length,r.facets.method].join("/")).sort().join(",");
@@ -58,13 +59,13 @@ function checks(files,engine) {
   }
   expect(!e.query({word:"2:31:3",reader:"hafs-an-asim"}).general_mentions.length,"unmentioned narration");
   const supplement=JSON.parse(files["tests/reference_008.json"]);
-  for(const t of supplement.paths)expect(combinationsList.filter(x=>x.scope===t.scope&&x.reader===t.reader).length===t.count,t.test);
+  for(const t of paths)expect(combinationsList.filter(x=>x.scope===t.scope&&x.reader===t.reader).length===t.count,t.test);
   const matrix=JSON.parse(files["tests/inventory.json"]);
   let matrixChecks=0;
   for(const [passage,keys,when,...rules] of matrix.cases){
     const words=keys.split(" "),word=words[0],source=e.records.find(p=>p.id===passage);
     expect(source.words.join(" ")===keys,"anchor "+passage);
-    const parsed=rules.map(rule=>rule.split(" ")),allowed=["imala","taqlil","fath","no_imala","no_taqlil","idgham","izhar"];
+    const parsed=rules.map(rule=>rule.split(" ")),allowed=["imala","taqlil","fath","no_imala","no_taqlil","idgham","no_idgham","izhar"];
     for(const [i,reader] of matrix.readers.entries())for(const context of ["wasl","waqf"]){
       const expected=(when==="both"||when===context?parsed.filter(([, ...ids])=>ids.includes(String(i+1))).map(([op])=>op):[]).sort();
       const results=q({passage,word,reader,context});
@@ -103,6 +104,22 @@ function checks(files,engine) {
   expect(!q({word:"2:54:13",reader:"susi-an-abu-amr",all:["ibdal"]}).length,"exception 2:54");
   expect(!q({word:"2:58:9",reader:"khallad-an-hamza",context:"wasl",mode:"references"}).length,
          "derived rule stays out of the reference-only search");
-  return {checks:n,reference_comparisons:cases.length+supplement.paths.length,distinct_cases:new Set([...cases,...supplement.paths].map(t=>t.test)).size,inventory_comparisons:matrixChecks};
+  const warsh="warsh-an-nafi";
+  const starts={word:"2:71:18",reader:warsh,context:"ibtida",category:"madd.badal"};
+  expect(q({...starts,facets:{entry:"lam"}}).map(r=>r.facets.harakat).join()==="2","lam only");
+  expect(q({...starts,facets:{entry:"hamzat_wasl"}}).map(r=>r.facets.harakat).join()==="2,4,6","hamzat al-wasl");
+  expect(q({...starts,reader:"ibn-wardan-an-abu-jafar"}).length===0,"no transfer from Warsh");
+  for(const reader of matrix.readers) {
+    const result=q({reader,word:"2:74:7",category:"ha.vowel"});
+    const corrected=![1,5,6,13,14,15,16].includes(matrix.readers.indexOf(reader)+1);
+    expect(result.length===1 && result[0].ops.join()===(corrected?"kasra.ha":"sukun.ha")
+      && (result[0].kind==="editorial_correction")===corrected,"erratum 2 "+reader);
+  }
+  expect(!q({word:"2:74:7",reader:"hafs-an-asim",mode:"mentions"}).length,"separate appendix");
+  expect(e.query({word:"2:74:37"}).unattributed_passages.some(p=>p.id==="b10c-rub-end"),"fourth rub marker");
+  for(const word of ["2:61:41","2:61:52"])
+    expect(e.query({word,reader:warsh,category:"madd.badal"}).general_mentions.length===1 &&
+           !e.query({word,reader:warsh,category:"madd.badal",context:"wasl"}).general_mentions.length,"unquantified badal "+word);
+  return {checks:n,reference_comparisons:cases.length+paths.length,distinct_cases:new Set([...cases,...paths].map(t=>t.test)).size,inventory_comparisons:matrixChecks};
 }
 if(typeof module!=="undefined") module.exports=checks;

@@ -424,6 +424,125 @@
       "2:59:7 2:59:8",
       "wasl",
       "idgham 6"
+    ],
+    [
+      "b10d-istasqa",
+      "2:60:2",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b10d-adna",
+      "2:61:27",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b10d-musa-60",
+      "2:60:3",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b10d-musa-61",
+      "2:61:3",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b10d-musa-67",
+      "2:67:3",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b10d-mawta",
+      "2:73:7",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b10d-nasara",
+      "2:62:6",
+      "both",
+      "imala 5 6 11 12 13 14 19 20",
+      "taqlil 2"
+    ],
+    [
+      "b10d-shaa",
+      "2:70:15",
+      "both",
+      "imala 8 11 12 19 20"
+    ],
+    [
+      "b10d-maskana",
+      "2:61:40",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b10d-qaswa",
+      "2:74:11",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b10d-baqara-67",
+      "2:67:10",
+      "waqf",
+      "imala 13 14",
+      "fath 13 14"
+    ],
+    [
+      "b10d-baqara-68",
+      "2:68:13",
+      "waqf",
+      "imala 13 14",
+      "fath 13 14"
+    ],
+    [
+      "b10d-baqara-69",
+      "2:69:13",
+      "waqf",
+      "imala 13 14",
+      "fath 13 14"
+    ],
+    [
+      "b10d-baqara-71",
+      "2:71:5",
+      "waqf",
+      "imala 13 14",
+      "fath 13 14"
+    ],
+    [
+      "b10d-badi-64",
+      "2:64:4 2:64:5",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b10d-badi-74",
+      "2:74:5 2:74:6",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b10d-mithaqakum",
+      "2:63:3",
+      "both",
+      "no_idgham 6"
     ]
   ]
 }
