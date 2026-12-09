@@ -1,0 +1,33 @@
+{
+  "project": "riyadul-qiraat",
+  "version": "0.2.1",
+  "schema_version": "0.3.0",
+  "book_id": "budur-al-qadi",
+  "edition_id": "budur-1981",
+  "scope": "shatibiyya-durra",
+  "status": "partial",
+  "remote": null,
+  "automation": null,
+  "quota": null,
+  "scientifically_validated": false,
+  "source_snapshot": null,
+  "updated_at": "2026-12-09",
+  "runtime_status": "local",
+  "git": {
+    "branch": "main",
+    "base_commit": "06a58bf7426ddb7954636accbe3402637b6577a4",
+    "integration_commit": "2ab8c5d01ba5765c38b6a42e6e18e43727459410"
+  },
+  "case_review": "ai_reviewed",
+  "python_checks": "passed_38",
+  "js_checks": 3315,
+  "qul_asset_sha256": "ef5d389e8e1fcc0babfdc4f5d8c301e5951041c504bf9f7b1932f21ba33d8af2",
+  "qul_import": "private_verified",
+  "comparison_checks": 809,
+  "qul_status": "83668_positions_verified",
+  "next_batch": "budur-0010",
+  "pilot_coverage": "partial_through_2:59",
+  "release_target": "v0.2.1",
+  "script_inventory_checks": 2360,
+  "local_combinations": 114
+}
