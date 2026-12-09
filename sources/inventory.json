@@ -1,0 +1,625 @@
+{
+  "edition_id": "budur-1981",
+  "url": "https://quranpedia.app/books/b57/index.html",
+  "basis": "Sommaire numérique, avec ajout vérifié du titre de la sourate 6 p. 99 en s8. Les deux sous-titres descriptifs p. 327 et 333 sont exclus du comptage des sourates.",
+  "front": [
+    [
+      "méthode",
+      5
+    ],
+    [
+      "principes et imams",
+      7
+    ],
+    [
+      "transmetteurs",
+      8
+    ],
+    [
+      "voies",
+      9
+    ],
+    [
+      "distinctions",
+      10
+    ],
+    [
+      "conventions",
+      11
+    ],
+    [
+      "isti‘ādha",
+      11
+    ],
+    [
+      "basmala",
+      13
+    ]
+  ],
+  "surahs": [
+    {
+      "surah": 1,
+      "page": 15,
+      "coverage_status": "partial"
+    },
+    {
+      "surah": 2,
+      "page": 16,
+      "coverage_status": "partial"
+    },
+    {
+      "surah": 3,
+      "page": 58,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 4,
+      "page": 75,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 5,
+      "page": 89,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 6,
+      "page": 99,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 7,
+      "page": 114,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 8,
+      "page": 128,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 9,
+      "page": 133,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 10,
+      "page": 142,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 11,
+      "page": 152,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 12,
+      "page": 160,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 13,
+      "page": 168,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 14,
+      "page": 171,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 15,
+      "page": 175,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 16,
+      "page": 178,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 17,
+      "page": 184,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 18,
+      "page": 190,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 19,
+      "page": 197,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 20,
+      "page": 201,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 21,
+      "page": 210,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 22,
+      "page": 213,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 23,
+      "page": 217,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 24,
+      "page": 221,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 25,
+      "page": 226,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 26,
+      "page": 229,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 27,
+      "page": 234,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 28,
+      "page": 239,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 29,
+      "page": 244,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 30,
+      "page": 247,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 31,
+      "page": 250,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 32,
+      "page": 252,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 33,
+      "page": 253,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 34,
+      "page": 258,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 35,
+      "page": 262,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 36,
+      "page": 264,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 37,
+      "page": 268,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 38,
+      "page": 271,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 39,
+      "page": 274,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 40,
+      "page": 278,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 41,
+      "page": 282,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 42,
+      "page": 285,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 43,
+      "page": 288,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 44,
+      "page": 291,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 45,
+      "page": 293,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 46,
+      "page": 294,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 47,
+      "page": 296,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 48,
+      "page": 299,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 49,
+      "page": 301,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 50,
+      "page": 302,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 51,
+      "page": 303,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 52,
+      "page": 305,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 53,
+      "page": 306,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 54,
+      "page": 308,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 55,
+      "page": 310,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 56,
+      "page": 312,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 57,
+      "page": 313,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 58,
+      "page": 315,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 59,
+      "page": 317,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 60,
+      "page": 318,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 61,
+      "page": 319,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 62,
+      "page": 320,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 63,
+      "page": 320,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 64,
+      "page": 321,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 65,
+      "page": 322,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 66,
+      "page": 323,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 67,
+      "page": 324,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 68,
+      "page": 325,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 69,
+      "page": 326,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 70,
+      "page": 327,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 71,
+      "page": 328,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 72,
+      "page": 329,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 73,
+      "page": 330,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 74,
+      "page": 331,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 75,
+      "page": 331,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 76,
+      "page": 332,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 77,
+      "page": 334,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 78,
+      "page": 335,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 79,
+      "page": 336,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 80,
+      "page": 337,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 81,
+      "page": 338,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 82,
+      "page": 339,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 83,
+      "page": 339,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 84,
+      "page": 340,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 85,
+      "page": 340,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 86,
+      "page": 340,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 87,
+      "page": 341,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 88,
+      "page": 341,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 89,
+      "page": 342,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 90,
+      "page": 343,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 91,
+      "page": 344,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 92,
+      "page": 344,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 93,
+      "page": 344,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 94,
+      "page": 345,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 95,
+      "page": 345,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 96,
+      "page": 345,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 97,
+      "page": 346,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 98,
+      "page": 346,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 99,
+      "page": 346,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 100,
+      "page": 346,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 101,
+      "page": 347,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 102,
+      "page": 347,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 103,
+      "page": 347,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 104,
+      "page": 347,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 105,
+      "page": 347,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 106,
+      "page": 348,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 107,
+      "page": 348,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 108,
+      "page": 348,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 109,
+      "page": 348,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 110,
+      "page": 348,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 111,
+      "page": 348,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 112,
+      "page": 349,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 113,
+      "page": 349,
+      "coverage_status": "not_processed"
+    },
+    {
+      "surah": 114,
+      "page": 349,
+      "coverage_status": "not_processed"
+    }
+  ],
+  "after": [
+    [
+      "takbir",
+      350
+    ],
+    [
+      "corrections, pagination séparée",
+      1
+    ],
+    [
+      "interventions, pagination séparée",
+      8
+    ]
+  ]
+}
