@@ -1,0 +1,157 @@
+/* Locally sourced combinations, not a general recitation path engine. */
+function combinations(engine) {
+  const {query}=engine;
+  const get=(reader,passage,context)=>query({reader,passage,context}).associations;
+  const out=[];
+  function append(scope,reader,items) {
+    out.push({scope,reader,variants:items.map(x=>x.variant_id),pages:[...new Set(items.map(x=>x.page))]});
+  }
+  for(const reader of ["qalun-an-nafi","warsh-an-nafi","bazzi-an-ibn-kathir","qunbul-an-ibn-kathir",
+                       "ibn-wardan-an-abu-jafar","ibn-jammaz-an-abu-jafar","ruways-an-yaqub","susi-an-abu-amr","duri-an-abu-amr"]) {
+    const link=get(reader,"b8a-haulai-in","wasl");
+    const stop=get(reader,"b8a-sadiqin","waqf");
+    const mim=get(reader,"b8a-kuntum","wasl");
+    const b1=get(reader,"b8a-adam","wasl"), b2=get(reader,"b8a-anbiuni-badal","wasl");
+    for(const l of link) for(const end of stop) {
+      if(reader==="qalun-an-nafi") {
+        if(l.facets.method!=="main_text"||!l.facets.arid_choices.includes(end.facets.length))continue;
+        for(const m of mim)if(l.facets.mim_choices.includes(m.ops[0]==="sukun.mim"?"sukun":m.ops[0]))
+          append("2:31:12-13_to_15",reader,[m,l,end]);
+      } else if(reader==="warsh-an-nafi") {
+        for(const first of b1)for(const second of b2) {
+          if(first.facets.length!==second.facets.length)continue;
+          if(!first.facets.allowed_arid.includes(end.facets.length)||!second.facets.allowed_arid.includes(end.facets.length))continue;
+          if(!end.facets.allowed_badal.includes(first.facets.length))continue;
+          append("2:31:12-13_to_15",reader,[first,second,l,end]);
+        }
+      } else append("2:31:12-13_to_15",reader,[l,end]);
+    }
+  }
+  for(const reader of ["khalaf-an-hamza","khallad-an-hamza","hisham-an-ibn-amir"])
+    for(const stop of get(reader,"b8a-haulai-waqf","waqf"))append("2:31:12_waqf",reader,[stop]);
+  for(const [id,scope] of [["b8b-liadam-aba","2:34:5+9"],["b8b-talaqqa-badal","2:37:1+2"]])
+    for(const choice of get("warsh-an-nafi",id,"wasl"))append(scope,"warsh-an-nafi",[choice]);
+  for(const path of get("susi-an-abu-amr","b9d-nara-wasl","wasl"))
+    append("2:55:8+9","susi-an-abu-amr",[path]);
+  return out;
+}
+/* Portable query engine. No I/O, network, or dependency. */
+function pilot(files) {
+  "use strict";
+  const parse = path => JSON.parse(files[path]);
+  const reg = parse("registry/readers.json");
+  const groups = parse("registry/reader_groups.json").groups;
+  const symbols = parse("registry/reader_symbols.json").symbols;
+  const locations = parse("sources/qul.json").verified_locations;
+  const records = Object.keys(files).filter(p => /^data\/canonical\/budur-\d+[a-z]?\.jsonl$/.test(p))
+    .sort().flatMap(p=>files[p].trim().split(/\r?\n/).map(x=>JSON.parse(x)));
+  const unique = a=>[...new Set(a)];
+  const check=(test,why)=>{if(!test)throw new Error(why)};
+  const roles=reg.narrations.map(n=>n.id), byId = new Map(records.map(a=>[a.id,a]));
+  const maps = new Map(roles.map(x=>[x,[x]]));
+  for (const i of reg.readings) {
+    const children=reg.narrations.filter(n=>n.reading_id===i.id).map(n=>n.id);
+    check(children.length===2,i.id);
+    maps.set(i.id,children);
+  }
+  for(const g of groups)maps.set(g.id,g.reading_ids.flatMap(i=>maps.get(i)));
+  maps.set("all",roles);
+  const known = id=>{check(maps.has(id),"Unknown reader "+id);return maps.get(id)};
+  check(roles.length===20&&unique(roles).length===20&&reg.readings.length===10,"readers");
+  check(byId.size===records.length&&records.length,"duplicate passage");
+  check(unique(locations).length===locations.length,"duplicate location");
+  const sourceURL=p=>p.source_url||"https://quranpedia.app/books/b57/"+p.section+".html";
+  const rows=[],mentions=[],refs=[],targets={},index=Object.fromEntries(locations.map(x=>[x,[]]));
+  const key=w=>w.split(":").reduce((s,n)=>s*1000+Number(n),0);
+  for (const p of records) {
+    check(!p.source_url || /^https:\/\/shamela\.ws\/book\/57\/\d+$/.test(p.source_url),p.id+" source");
+    check(p.page>0&&p.locator&&p.topic&&/^s\d+$/.test(p.section),p.id);
+    check(p.words.every((w,i)=>index[w]&&(!i||key(w)>key(p.words[i-1]))),p.id+" anchor");
+    check(p.words.length||["surah_boundary","global","unresolved"].includes(p.kind),p.id+" kind");
+    if (p.ref) {
+      const seen=new Set([p.id]);
+      for(let next=p.ref;next;next=byId.get(next).ref) {
+        check(byId.has(next)&&!seen.has(next),"cycle/orphan "+next);seen.add(next);
+      }
+      refs.push([p.id,p.ref]);
+    }
+    for (const w of p.words)index[w].push(p.id);
+    const pos = new Set(p.variants.flatMap(v=>v.mentions).filter(m=>m[1]!=="rest").flatMap(m=>known(m[1])));
+    const remaining = roles.filter(id=>!pos.has(id));
+    const local = new Map();
+    for(const [j,v] of p.variants.entries()) {
+      check(v.ops.length&&v.fr&&v.ar&&v.mentions.length&&["wasl","waqf","both","ibtida","transition"].includes(v.context),p.id);
+      const vid=p.id+".v"+(j+1);
+      const ids=[];
+      for(const [raw,id] of v.mentions) {
+        const members=id==="rest"?remaining:known(id);
+        check(raw&&members.length&&(id!=="rest"||pos.size>0),p.id+" complement");
+        const kind=v.facets?.evidence_kind==="explicit_named"&&p.ref_kind==="comparison"?"explicit_named":v.facets?.derived?"general_rule_application":p.ref?"resolved_cross_reference":p.derivation||
+          (id==="rest"?"contextual_complement":id==="all"||groups.some(g=>g.id===id)?"collective":"explicit_named");
+        const mk=JSON.stringify([raw,id,kind]);
+        if(!local.has(mk)){
+          const m={id:p.id+".m"+(local.size+1),passage_id:p.id,raw,role:id,kind,members,offset:null};
+          local.set(mk,m);mentions.push(m);
+        }
+        for(const reader of members) {
+          check(!ids.includes(reader),"duplicate attribution "+vid);ids.push(reader);
+          rows.push({passage_id:p.id,variant_id:vid,reader,mention_id:local.get(mk).id,kind});
+        }
+      }
+      const target=v.facets?.waqf_target;
+      if(target){check(index[target],"unknown constraint target");(targets[target]??=new Set()).add(p.id)}
+    }
+  }
+  // A named reminder can lack a local operation. Keep its scope outside the links to variants.
+  const generalMentions=[];
+  for(const p of records)for(const role of p.mentioned_roles||p.named_scope||[]) {
+    const members=known(role);
+    generalMentions.push({passage_id:p.id,words:p.words,role,members,topic:p.topic,category:p.category,
+      notice_context:p.notice_context||null,page:p.page,locator:p.locator,source_url:sourceURL(p),note:p.note||null,issue:p.issue||null});
+  }
+  const projections=Object.fromEntries(Object.entries(targets).map(([k,v])=>[k,[...v]]));
+  const symbolById=Object.fromEntries(symbols.map(x=>[x.role_id,{scheme:x.scheme,symbol:x.symbol}]));
+  function query({word,reader,category,passage,boundary,context,mode="all",all=[],any=[],not=[],facets={},source,book,edition}={}) {
+    if(reader)known(reader);
+    check(["all","mentions","references"].includes(mode),"mode");
+    const result=[];
+    for (const row of rows) {
+      const p=byId.get(row.passage_id),v=p.variants[Number(row.variant_id.split(".v").pop())-1];
+      if(book&&book!=="budur-al-qadi"||edition&&edition!=="budur-1981")continue;
+      if(word&&!p.words.includes(word)||reader&&!known(reader).includes(row.reader)||passage&&p.id!==passage)continue;
+      if(boundary&&String(p.boundary)!==String(boundary))continue;
+      if(category&&category!==p.category&&!p.category.startsWith(category+"."))continue;
+      if(context&&context!==v.context&&!(v.context==="both"&&["wasl","waqf"].includes(context)))continue;
+      if(context==="waqf"&&word&&v.facets?.requires_join&&word!==v.facets.waqf_target)continue;
+      if(mode==="mentions"&&row.kind==="resolved_cross_reference"||mode!=="all"&&row.kind==="general_rule_application")continue;
+      if(source&&row.kind!==source)continue;
+      if(!all.every(x=>v.ops.includes(x))||any.length&&!any.some(x=>v.ops.includes(x))||not.some(x=>v.ops.includes(x)))continue;
+      if(!Object.entries(facets).every(([k,x])=>v.facets?.[k]===x))continue;
+      result.push({...row,words:p.words,topic:p.topic,category:p.category,context:v.context,
+        ops:v.ops,facets:v.facets||{},page:p.page,ref:p.ref||null,ar:v.ar,fr:v.fr,display:symbolById[row.reader],
+        note:p.note||null,issue:p.issue||null,locator:p.locator,source_url:sourceURL(p)});
+    }
+    // Structural notes and classifications without a reader never create attributions.
+    const unassigned=reader||source||all.length||any.length||not.length||Object.keys(facets).length||
+      (book&&book!=="budur-al-qadi")||(edition&&edition!=="budur-1981") ? [] :
+      records.filter(p=>!p.variants.length && (!word||p.words.includes(word)) && (!passage||p.id===passage) &&
+        (!category||p.category===category||p.category.startsWith(category+".")) &&
+        (!boundary||String(p.boundary)===String(boundary)) && (!context||p.notice_context===context||p.notice_context==="both"&&["wasl","waqf"].includes(context)))
+        .map(p=>({...p,source_url:sourceURL(p)}));
+    const general=source||boundary||all.length||any.length||not.length||Object.keys(facets).length||
+      (book&&book!=="budur-al-qadi")||(edition&&edition!=="budur-1981") ? [] :
+      generalMentions.filter(m=>(!context||m.notice_context===context||m.notice_context==="both"&&["wasl","waqf"].includes(context))&&(!reader||known(reader).some(r=>m.members.includes(r)))&&(!word||m.words.includes(word))&&
+        (!passage||m.passage_id===passage)&&(!category||m.category===category||m.category.startsWith(category+".")));
+    return {general_mentions:general,unattributed_passages:unassigned,coverage_status:word?(!index[word]?"outside_pilot":index[word].length?"partial":"not_processed"):"partial",
+      scientifically_validated:false,related_constraints:word?projections[word]||[]:[],
+      associations:result.sort((a,b)=>key(a.words[0]||"0")-key(b.words[0]||"0"))};
+  }
+  const metrics={surah_starts:parse("sources/inventory.json").surahs.length,qul_locations:locations.length,
+    verses:unique(locations.map(x=>x.split(":").slice(0,2).join(":"))).length,qul_texts:0,
+    annotated_locations:Object.values(index).filter(x=>x.length).length,records:records.length,
+    with_variants:records.filter(p=>p.variants.length).length,variants:records.reduce((n,p)=>n+p.variants.length,0),
+    evidence_mentions:mentions.length,role_attributions:rows.length,references:refs.length,
+    general_mentions:generalMentions.length,source_issues:records.filter(p=>p.issue).length,human_reviews:0,complete_book:false};
+  return {generalMentions,combinations:()=>combinations({query}),query,records,index,refs,mentions,rows,metrics,related_constraints:projections};
+}
+if (typeof module!=="undefined") module.exports=pilot;
