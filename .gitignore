@@ -1,0 +1,14 @@
+sources/private/
+data/staging/
+exports/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite*
+*.zip
+*.bundle
+.env
+*.lock
+!requirements.lock
+/SHA256SUMS.txt
+*.tmp
