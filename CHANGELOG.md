@@ -1,5 +1,12 @@
 # Historique
 
+## 0.2.2 · 9 décembre 2026
+
+- Extension jusqu’à 2:74:37, fin du quatrième quart. Ajout de 52 fiches, 121 modalités et 466 liens.
+- Sept parcours de Warsh en 2:71. Distinction de la reprise, de la liaison et de l’arrêt.
+- Traçabilité du correctif du hāʾ en 2:74 dans les deux moteurs, le carnet et la feuille de relecture.
+- 299 nouveaux cas de référence sur les notices et 17 entrées d’inventaire vérifiées pour vingt transmissions dans les deux contextes.
+
 ## 0.2.1 · 9 décembre 2026
 
 - Intégration des lots 0007, 0008a–d et 0009a–d. Le pilote atteint 2:59:18.
