@@ -1,0 +1,23 @@
+name: Test pilot
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: node scripts/query.cjs test
+      - run: python -m unittest discover -s tests
+      - run: python -m riyadul_qiraat validate
+      - run: python -m riyadul_qiraat export --format all --profile public-safe
+      - run: node scripts/query.cjs export
+      - run: python scripts/verify_exports.py
+      - run: python scripts/verify_snapshot.py
+      - run: python -m riyadul_qiraat package --profile public-safe
