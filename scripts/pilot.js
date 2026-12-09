@@ -33,6 +33,12 @@ function combinations(engine) {
     for(const choice of get("warsh-an-nafi",id,"wasl"))append(scope,"warsh-an-nafi",[choice]);
   for(const path of get("susi-an-abu-amr","b9d-nara-wasl","wasl"))
     append("2:55:8+9","susi-an-abu-amr",[path]);
+  const warsh="warsh-an-nafi";
+  for(const join of get(warsh,"b10c-qalu-alan","wasl"))
+    for(const choice of get(warsh,"b10c-alan-badal","wasl"))
+      append("2:71:17+18_wasl",warsh,[join,choice]);
+  for(const start of get(warsh,"b10c-alan-badal","ibtida"))
+    append("2:71:18_ibtida",warsh,[start]);
   return out;
 }
 /* Portable query engine. No I/O, network, or dependency. */
@@ -86,7 +92,14 @@ function pilot(files) {
       for(const [raw,id] of v.mentions) {
         const members=id==="rest"?remaining:known(id);
         check(raw&&members.length&&(id!=="rest"||pos.size>0),p.id+" complement");
-        const kind=v.facets?.evidence_kind==="explicit_named"&&p.ref_kind==="comparison"?"explicit_named":v.facets?.derived?"general_rule_application":p.ref?"resolved_cross_reference":p.derivation||
+        const corrected=Object.prototype.hasOwnProperty.call(v.facets||{},"correction");
+        const erratum=v.facets?.correction;
+        if(corrected)check(erratum&&Number.isInteger(erratum.item)&&erratum.item>0
+          &&erratum.parallel_url==="https://quranpedia.app/books/b57/s35.html"
+          &&erratum.authorial===false&&erratum.main_page===p.page
+          &&v.ops.includes(erratum.corrected)&&!v.ops.includes(erratum.reported)
+          &&!v.facets.derived&&!v.facets.evidence_kind,"invalid editorial correction");
+        const kind=corrected?"editorial_correction":v.facets?.evidence_kind==="explicit_named"&&p.ref_kind==="comparison"?"explicit_named":v.facets?.derived?"general_rule_application":p.ref?"resolved_cross_reference":p.derivation||
           (id==="rest"?"contextual_complement":id==="all"||groups.some(g=>g.id===id)?"collective":"explicit_named");
         const mk=JSON.stringify([raw,id,kind]);
         if(!local.has(mk)){
@@ -123,7 +136,7 @@ function pilot(files) {
       if(category&&category!==p.category&&!p.category.startsWith(category+"."))continue;
       if(context&&context!==v.context&&!(v.context==="both"&&["wasl","waqf"].includes(context)))continue;
       if(context==="waqf"&&word&&v.facets?.requires_join&&word!==v.facets.waqf_target)continue;
-      if(mode==="mentions"&&row.kind==="resolved_cross_reference"||mode!=="all"&&row.kind==="general_rule_application")continue;
+      if(mode==="mentions"&&["resolved_cross_reference","editorial_correction"].includes(row.kind)||mode!=="all"&&row.kind==="general_rule_application")continue;
       if(source&&row.kind!==source)continue;
       if(!all.every(x=>v.ops.includes(x))||any.length&&!any.some(x=>v.ops.includes(x))||not.some(x=>v.ops.includes(x)))continue;
       if(!Object.entries(facets).every(([k,x])=>v.facets?.[k]===x))continue;
