@@ -1,0 +1,690 @@
+{
+  "version": "0.1.0",
+  "book_id": "budur-al-qadi",
+  "edition_id": "budur-1981",
+  "review_type": "independent_ai_expectations",
+  "human_reviewed": false,
+  "date": "2026-12-09",
+  "cases": [
+    {
+      "id": "review-001",
+      "word": null,
+      "reader": "qalun-an-nafi",
+      "expected_fr": "Trois manières avec basmalah.",
+      "forbidden_fr": "Sakt ou liaison directe sans basmalah.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-002",
+      "word": null,
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Trois manières avec basmalah, sakt et liaison directe.",
+      "forbidden_fr": "Rattacher la basmalah à la fin de la première sourate puis s'arrêter.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-003",
+      "word": null,
+      "reader": "susi-an-abu-amr",
+      "expected_fr": "Sakt, liaison ou basmalah selon le périmètre des dix chez al-Qāḍī.",
+      "forbidden_fr": "Exclure ici la basmalah au seul motif du périmètre des sept.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-004",
+      "word": null,
+      "reader": "hisham-an-ibn-amir",
+      "expected_fr": "Trois familles dont la basmalah.",
+      "forbidden_fr": "Une seule modalité.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-005",
+      "word": null,
+      "reader": "ruways-an-yaqub",
+      "expected_fr": "Même ensemble de familles que Warsh.",
+      "forbidden_fr": "Imposer la basmalah.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-006",
+      "word": null,
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "En enchaînement, liaison sans basmalah par l'imam Ḥamzah.",
+      "forbidden_fr": "Lire le second nom Khalaf comme une seconde preuve pour ce seul rāwī.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-007",
+      "word": null,
+      "reader": "ishaq-an-khalaf",
+      "expected_fr": "En enchaînement, liaison sans basmalah par le dixième imam.",
+      "forbidden_fr": "Exclure le dixième imam du binôme.",
+      "page": 14,
+      "surah_boundary": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "review-008",
+      "word": null,
+      "reader": "hafs-an-asim",
+      "expected_fr": "Arrêt avec reprise de souffle, sakt ou liaison, sans basmalah.",
+      "forbidden_fr": "Basmalah entre les deux sourates.",
+      "page": 15,
+      "surah_boundary": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "review-009",
+      "word": null,
+      "reader": "khallad-an-hamza",
+      "expected_fr": "Les trois options sans basmalah, exception explicite.",
+      "forbidden_fr": "Restreindre à la liaison seule.",
+      "page": 15,
+      "surah_boundary": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "review-010",
+      "word": null,
+      "reader": "idris-an-khalaf",
+      "expected_fr": "Les trois options sans basmalah, exception explicite.",
+      "forbidden_fr": "Appliquer sans analyse la règle ordinaire.",
+      "page": 15,
+      "surah_boundary": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "review-011",
+      "word": "1:2:4",
+      "reader": "hafs-an-asim",
+      "expected_fr": "À l'arrêt, trois longueurs avec sukūn.",
+      "forbidden_fr": "Ajouter le rawm sur cette finale.",
+      "page": 15
+    },
+    {
+      "id": "review-012",
+      "word": "1:3:2",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "À l'arrêt, trois longueurs avec sukūn et rawm avec qaṣr.",
+      "forbidden_fr": "Rawm avec allongement moyen ou long.",
+      "page": 15
+    },
+    {
+      "id": "review-013",
+      "word": "1:5:4",
+      "reader": "hafs-an-asim",
+      "expected_fr": "À l'arrêt, sept modalités dont le rawm uniquement avec qaṣr.",
+      "forbidden_fr": "Inclure le rawm avec le degré moyen.",
+      "page": 15
+    },
+    {
+      "id": "review-014",
+      "word": "1:4:1",
+      "reader": "hafs-an-asim",
+      "expected_fr": "Alif prononcé après le mīm.",
+      "forbidden_fr": "Absence de l'alif.",
+      "page": 15
+    },
+    {
+      "id": "review-015",
+      "word": "1:4:1",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "Sans alif après le mīm.",
+      "forbidden_fr": "Étendre l'alif du dixième imam à son rôle de rāwī de Ḥamzah.",
+      "page": 15
+    },
+    {
+      "id": "review-016",
+      "word": "1:4:1",
+      "reader": "ishaq-an-khalaf",
+      "expected_fr": "Alif prononcé au titre du dixième imam.",
+      "forbidden_fr": "Lui attribuer la lecture de Ḥamzah.",
+      "page": 15
+    },
+    {
+      "id": "review-017",
+      "word": "1:4:1",
+      "reader": "duri-an-kisai",
+      "expected_fr": "Alif prononcé au titre d'al-Kisāʾī.",
+      "forbidden_fr": "Le rattacher à Abū ʿAmr.",
+      "page": 15
+    },
+    {
+      "id": "review-018",
+      "word": "1:4:1",
+      "reader": "duri-an-abu-amr",
+      "expected_fr": "Sans alif après le mīm.",
+      "forbidden_fr": "Reprendre l'alif de son autre transmission.",
+      "page": 15
+    },
+    {
+      "id": "review-019",
+      "word": "1:6:2",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "Ṣād mêlé au son du zāy à cette première occurrence.",
+      "forbidden_fr": "Ṣād pur sur cette occurrence.",
+      "page": 15
+    },
+    {
+      "id": "review-020",
+      "word": "1:7:1",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "Ṣād pur sur la seconde occurrence.",
+      "forbidden_fr": "Étendre l'exception de la première occurrence.",
+      "page": 15
+    },
+    {
+      "id": "review-021",
+      "word": "1:7:1",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "Ṣād mêlé au son du zāy.",
+      "forbidden_fr": "Restreindre sa lecture à la première occurrence.",
+      "page": 15
+    },
+    {
+      "id": "review-022",
+      "word": "1:6:2",
+      "reader": "qunbul-an-ibn-kathir",
+      "expected_fr": "Sīn.",
+      "forbidden_fr": "Étendre la variante à al-Bazzī.",
+      "page": 15
+    },
+    {
+      "id": "review-023",
+      "word": "1:7:1",
+      "reader": "ruways-an-yaqub",
+      "expected_fr": "Sīn.",
+      "forbidden_fr": "Étendre la variante à Rawḥ.",
+      "page": 15
+    },
+    {
+      "id": "review-024",
+      "word": "1:7:4",
+      "reader": "qalun-an-nafi",
+      "expected_fr": "Ṣilah du mīm possible en liaison, avec divergence transmise.",
+      "forbidden_fr": "Imposer la ṣilah.",
+      "page": 16
+    },
+    {
+      "id": "review-025",
+      "word": "1:7:7",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "La condition de hamzah pour la ṣilah du mīm manque ici.",
+      "forbidden_fr": "Présenter la ṣilah de Warsh comme réalisée devant le wāw.",
+      "page": 16
+    },
+    {
+      "id": "review-026",
+      "word": "1:7:4",
+      "reader": "rawh-an-yaqub",
+      "expected_fr": "Ḍamma du hāʾ en liaison et à l'arrêt.",
+      "forbidden_fr": "Confondre le hāʾ et le mīm.",
+      "page": 16
+    },
+    {
+      "id": "review-027",
+      "word": "1:7:7",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "Ḍamma du hāʾ en liaison et à l'arrêt.",
+      "forbidden_fr": "Kasrah du hāʾ.",
+      "page": 16
+    },
+    {
+      "id": "review-028",
+      "word": "1:7:9",
+      "reader": "hafs-an-asim",
+      "expected_fr": "Madd lāzim pleinement allongé.",
+      "forbidden_fr": "Traiter cette durée comme un effet du seul arrêt.",
+      "page": 16
+    },
+    {
+      "id": "review-029",
+      "word": "1:3:2",
+      "reader": "susi-an-abu-amr",
+      "expected_fr": "Idghām kabīr mentionné au récapitulatif.",
+      "forbidden_fr": "Attribuer automatiquement cet idghām à Ruways.",
+      "page": 26,
+      "members": [
+        "1:3:2",
+        "1:4:1"
+      ]
+    },
+    {
+      "id": "review-030",
+      "word": "2:1:1",
+      "reader": "ibn-wardan-an-abu-jafar",
+      "expected_fr": "Sakt sur chacune des trois lettres, avec maintien du lām distinct du mīm.",
+      "forbidden_fr": "Idghām du lām dans le mīm dans cette modalité.",
+      "page": 16
+    },
+    {
+      "id": "review-031",
+      "word": "2:1:1",
+      "reader": "hafs-an-asim",
+      "expected_fr": "Aucun sakt de ce type.",
+      "forbidden_fr": "Attribuer les pauses d'Abū Jaʿfar à tous.",
+      "page": 16
+    },
+    {
+      "id": "review-032",
+      "word": "2:2:5",
+      "reader": "bazzi-an-ibn-kathir",
+      "expected_fr": "Ṣilah du hāʾ par un yāʾ en liaison.",
+      "forbidden_fr": "Ṣilah au waqf.",
+      "page": 16,
+      "members": [
+        "2:2:5",
+        "2:2:6"
+      ]
+    },
+    {
+      "id": "review-033",
+      "word": "2:2:5",
+      "reader": "susi-an-abu-amr",
+      "expected_fr": "Idghām kabīr répertorié dans le bilan du rubʿ.",
+      "forbidden_fr": "Cumul avec la ṣilah d'Ibn Kathīr.",
+      "page": 26,
+      "members": [
+        "2:2:5",
+        "2:2:6"
+      ]
+    },
+    {
+      "id": "review-034",
+      "word": "2:2:6",
+      "reader": "ishaq-an-khalaf",
+      "expected_fr": "Imālah au waqf au titre des Aṣḥāb.",
+      "forbidden_fr": "Étendre le collectif à ʿĀṣim.",
+      "page": 25
+    },
+    {
+      "id": "review-035",
+      "word": "2:5:3",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Taqlīl avec khulf au waqf, second des deux exemples.",
+      "forbidden_fr": "Taqlīl obligatoire.",
+      "page": 25
+    },
+    {
+      "id": "review-036",
+      "word": "2:3:2",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Ibdāl de la hamzah en wāw sākin, en liaison et à l'arrêt.",
+      "forbidden_fr": "Réserver ce traitement au waqf.",
+      "page": 17
+    },
+    {
+      "id": "review-037",
+      "word": "2:3:2",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "Ibdāl de la hamzah uniquement à l'arrêt.",
+      "forbidden_fr": "Étendre à la liaison.",
+      "page": 17
+    },
+    {
+      "id": "review-038",
+      "word": "2:3:5",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Lām emphatique.",
+      "forbidden_fr": "Confondre lām et rāʾ.",
+      "page": 17
+    },
+    {
+      "id": "review-039",
+      "word": "2:3:7",
+      "reader": "qalun-an-nafi",
+      "expected_fr": "Ṣilah du mīm possible avec khulf en liaison.",
+      "forbidden_fr": "Déduire de la présence du seul nom un choix imposé.",
+      "page": 17
+    },
+    {
+      "id": "review-040",
+      "word": "2:4:2",
+      "reader": "susi-an-abu-amr",
+      "expected_fr": "Ibdāl par renvoi à 2:3:2.",
+      "forbidden_fr": "Compter comme seconde explication autonome.",
+      "page": 17
+    },
+    {
+      "id": "review-041",
+      "word": "2:4:3",
+      "reader": "duri-an-abu-amr",
+      "expected_fr": "Qaṣr et degré allongé selon le système de longueurs.",
+      "forbidden_fr": "Assimiler à son rôle chez al-Kisāʾī.",
+      "page": 17,
+      "members": [
+        "2:4:3",
+        "2:4:4"
+      ]
+    },
+    {
+      "id": "review-042",
+      "word": "2:4:3",
+      "reader": "duri-an-kisai",
+      "expected_fr": "Quatre temps dans les deux systèmes évoqués.",
+      "forbidden_fr": "Lui transférer le qaṣr de l'autre Dūrī.",
+      "page": 18,
+      "members": [
+        "2:4:3",
+        "2:4:4"
+      ]
+    },
+    {
+      "id": "review-043",
+      "word": "2:4:3",
+      "reader": "hafs-an-asim",
+      "expected_fr": "Cinq temps dans le premier système, quatre dans le second.",
+      "forbidden_fr": "Fabriquer un parcours mêlant les deux systèmes.",
+      "page": 18,
+      "members": [
+        "2:4:3",
+        "2:4:4"
+      ]
+    },
+    {
+      "id": "review-044",
+      "word": "2:4:10",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Naql, trois degrés du badal et tarqīq du rāʾ.",
+      "forbidden_fr": "Effacer le badal du fait du naql.",
+      "page": 19
+    },
+    {
+      "id": "review-045",
+      "word": "2:4:10",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "En liaison, sakt sur le lām. À l'arrêt, sakt ou naql.",
+      "forbidden_fr": "Taḥqīq nu à l'arrêt.",
+      "page": 19
+    },
+    {
+      "id": "review-046",
+      "word": "2:4:10",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "En liaison, sakt avec khulf. À l'arrêt, sakt ou naql.",
+      "forbidden_fr": "Sakt obligatoire en liaison.",
+      "page": 19
+    },
+    {
+      "id": "review-047",
+      "word": "2:5:1",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "À l'arrêt, deux faces pour la seconde hamzah avec tas-hīl.",
+      "forbidden_fr": "Importer les quatre faces du mot avec wāw initial.",
+      "page": 20
+    },
+    {
+      "id": "review-048",
+      "word": "2:5:6",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "À l'arrêt, quatre faces, deux choix sur la première hamzah et deux durées avec tas-hīl de la seconde.",
+      "forbidden_fr": "Transférer le taḥqīq de la première à la seconde.",
+      "page": 20
+    },
+    {
+      "id": "review-049",
+      "word": "2:6:5",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "En liaison, ṣilah du mīm avec allongement maximal.",
+      "forbidden_fr": "Naql sur le mīm.",
+      "page": 20,
+      "members": [
+        "2:6:5",
+        "2:6:6"
+      ]
+    },
+    {
+      "id": "review-050",
+      "word": "2:6:6",
+      "reader": "qalun-an-nafi",
+      "expected_fr": "Seconde hamzah facilitée avec insertion d'un alif.",
+      "forbidden_fr": "Facilitation sans insertion.",
+      "page": 20
+    },
+    {
+      "id": "review-051",
+      "word": "2:6:6",
+      "reader": "ruways-an-yaqub",
+      "expected_fr": "Seconde hamzah facilitée sans insertion.",
+      "forbidden_fr": "Appliquer cette facilité à Rawḥ.",
+      "page": 20
+    },
+    {
+      "id": "review-052",
+      "word": "2:6:6",
+      "reader": "rawh-an-yaqub",
+      "expected_fr": "En liaison, taḥqīq sans insertion.",
+      "forbidden_fr": "Tas-hīl par extension de Ruways à tout Yaʿqūb.",
+      "page": 20
+    },
+    {
+      "id": "review-053",
+      "word": "2:6:6",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Sans insertion, tas-hīl de la seconde ou ibdāl en alif avec pleine longueur.",
+      "forbidden_fr": "Transformer l'alif substitué en alif d'insertion.",
+      "page": 20
+    },
+    {
+      "id": "review-054",
+      "word": "2:6:6",
+      "reader": "hisham-an-ibn-amir",
+      "expected_fr": "Deux modalités avec insertion, taḥqīq ou tas-hīl.",
+      "forbidden_fr": "Autoriser l'une des deux sans insertion.",
+      "page": 20
+    },
+    {
+      "id": "review-055",
+      "word": "2:6:5",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "À l'arrêt sur le second mot après le premier, quatre combinaisons par le sakt facultatif et les deux traitements de la seconde hamzah.",
+      "forbidden_fr": "Appliquer ces quatre combinaisons au mot isolé.",
+      "page": 20,
+      "members": [
+        "2:6:5",
+        "2:6:6"
+      ]
+    },
+    {
+      "id": "review-056",
+      "word": "2:6:6",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "Pas de sakt sur le mīm ni de naql.",
+      "forbidden_fr": "Confondre avec le sakt de Khalaf.",
+      "page": 20,
+      "members": [
+        "2:6:6",
+        "2:6:7"
+      ]
+    },
+    {
+      "id": "review-057",
+      "word": "2:7:9",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "En liaison, idghām sans ghunnah devant le wāw attesté par QUL.",
+      "forbidden_fr": "Introduire un lām initial par recopie du lemme numérique défectueux.",
+      "page": 20,
+      "members": [
+        "2:7:9",
+        "2:7:10"
+      ]
+    },
+    {
+      "id": "review-058",
+      "word": "2:7:8",
+      "reader": "duri-an-kisai",
+      "expected_fr": "Imālah, Dūrī de ʿAlī al-Kisāʾī.",
+      "forbidden_fr": "Écarter ce rôle en confondant les deux Dūrī.",
+      "page": 25
+    },
+    {
+      "id": "review-059",
+      "word": "2:8:2",
+      "reader": "duri-an-abu-amr",
+      "expected_fr": "Imālah du terme au génitif. Précision p. 26.",
+      "forbidden_fr": "Étendre à al-Sūsī ou au Dūrī d'al-Kisāʾī.",
+      "page": 25
+    },
+    {
+      "id": "review-060",
+      "word": "2:8:3",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "Idghām sans ghunnah devant le yāʾ.",
+      "forbidden_fr": "Étendre l'absence de ghunnah à Khallād.",
+      "page": 20,
+      "members": [
+        "2:8:3",
+        "2:8:4"
+      ]
+    },
+    {
+      "id": "review-061",
+      "word": "2:8:5",
+      "reader": "warsh-an-nafi",
+      "expected_fr": "Même degré aux deux badal, contrainte avec l'arrêt en fin de verset.",
+      "forbidden_fr": "Choisir les deux degrés indépendamment.",
+      "page": 21,
+      "members": [
+        "2:8:5",
+        "2:8:8"
+      ]
+    },
+    {
+      "id": "review-062",
+      "word": "2:8:8",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "Renvoi au traitement de 2:4:10 pour son rôle auprès de Ḥamzah.",
+      "forbidden_fr": "Importer par le renvoi les phénomènes propres à Warsh.",
+      "page": 21
+    },
+    {
+      "id": "review-063",
+      "word": "2:8:11",
+      "reader": "ibn-jammaz-an-abu-jafar",
+      "expected_fr": "Ibdāl en liaison et à l'arrêt.",
+      "forbidden_fr": "Réserver l'ibdāl au waqf.",
+      "page": 21
+    },
+    {
+      "id": "review-064",
+      "word": "2:9:1",
+      "reader": "hafs-an-asim",
+      "expected_fr": "Forme longue commune aux dix dans le premier verbe.",
+      "forbidden_fr": "Transporter la divergence du second verbe sur le premier.",
+      "page": 21
+    },
+    {
+      "id": "review-065",
+      "word": "2:9:6",
+      "reader": "hafs-an-asim",
+      "expected_fr": "Forme sans alif, yāʾ ouvert, khāʾ sākin et dāl ouvert.",
+      "forbidden_fr": "Lui attribuer le premier verbe à nouveau.",
+      "page": 21
+    },
+    {
+      "id": "review-066",
+      "word": "2:9:6",
+      "reader": "susi-an-abu-amr",
+      "expected_fr": "Forme avec alif, yāʾ avec ḍamma, khāʾ ouvert et dāl avec kasrah.",
+      "forbidden_fr": "Réserver cette forme à Nāfiʿ.",
+      "page": 21
+    },
+    {
+      "id": "review-067",
+      "word": "2:10:8",
+      "reader": "khalaf-an-hamza",
+      "expected_fr": "Deux choix en liaison et trois si arrêt sur le second mot, dont le naql.",
+      "forbidden_fr": "Étendre le naql à la liaison.",
+      "page": 21,
+      "members": [
+        "2:10:8",
+        "2:10:9"
+      ]
+    },
+    {
+      "id": "review-068",
+      "word": "2:10:8",
+      "reader": "khallad-an-hamza",
+      "expected_fr": "En liaison, taḥqīq sans sakt. À l'arrêt, naql ou taḥqīq sans sakt.",
+      "forbidden_fr": "Importer les options de Khalaf.",
+      "page": 21,
+      "members": [
+        "2:10:8",
+        "2:10:9"
+      ]
+    },
+    {
+      "id": "review-069",
+      "word": "2:10:12",
+      "reader": "idris-an-khalaf",
+      "expected_fr": "Allègement du dhāl, groupe des quatre Kūfiens.",
+      "forbidden_fr": "Exclure le dixième imam du groupe.",
+      "page": 21
+    },
+    {
+      "id": "review-070",
+      "word": "2:10:12",
+      "reader": "shuba-an-asim",
+      "expected_fr": "Allègement du dhāl au titre de ʿĀṣim.",
+      "forbidden_fr": "Restreindre le groupe aux trois Aṣḥāb.",
+      "page": 21
+    },
+    {
+      "id": "review-071",
+      "word": "2:10:12",
+      "reader": "ibn-jammaz-an-abu-jafar",
+      "expected_fr": "Ḍamma du yāʾ, fatḥah du kāf, redoublement du dhāl.",
+      "forbidden_fr": "Confondre les groupes médinois et kūfiens.",
+      "page": 21
+    },
+    {
+      "id": "review-072",
+      "word": "2:10:4",
+      "reader": "ibn-dhakwan-an-ibn-amir",
+      "expected_fr": "Imālah, avec Ḥamzah dans le bilan du rubʿ.",
+      "forbidden_fr": "Étendre cette imālah à Hishām ou au dixième imam.",
+      "page": 25
+    },
+    {
+      "id": "review-073",
+      "word": "2:7:9",
+      "reader": "abu-harith-an-kisai",
+      "expected_fr": "Imālah à l’arrêt au titre d’al-Kisāʾī sans khulf pour ce mot.",
+      "forbidden_fr": "Reporter le khulf du mot suivant de la liste.",
+      "page": 25
+    }
+  ]
+}

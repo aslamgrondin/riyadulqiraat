@@ -1,0 +1,787 @@
+[
+ {
+  "test": "review-001",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "qalun-an-nafi",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v1",
+   "b2-basmala.v2",
+   "b2-basmala.v3"
+  ]
+ },
+ {
+  "test": "review-002",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "warsh-an-nafi",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v1",
+   "b2-basmala.v2",
+   "b2-basmala.v3",
+   "b2-basmala.v4",
+   "b2-basmala.v5"
+  ]
+ },
+ {
+  "test": "review-003",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "susi-an-abu-amr",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v1",
+   "b2-basmala.v2",
+   "b2-basmala.v3",
+   "b2-basmala.v4",
+   "b2-basmala.v5"
+  ]
+ },
+ {
+  "test": "review-004",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "hisham-an-ibn-amir",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v1",
+   "b2-basmala.v2",
+   "b2-basmala.v3",
+   "b2-basmala.v4",
+   "b2-basmala.v5"
+  ]
+ },
+ {
+  "test": "review-005",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "ruways-an-yaqub",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v1",
+   "b2-basmala.v2",
+   "b2-basmala.v3",
+   "b2-basmala.v4",
+   "b2-basmala.v5"
+  ]
+ },
+ {
+  "test": "review-006",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "khalaf-an-hamza",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v5"
+  ]
+ },
+ {
+  "test": "review-007",
+  "word": null,
+  "boundary": [
+   1,
+   2
+  ],
+  "reader": "ishaq-an-khalaf",
+  "passage": "b2-basmala",
+  "expected": [
+   "b2-basmala.v5"
+  ]
+ },
+ {
+  "test": "review-008",
+  "word": null,
+  "boundary": [
+   8,
+   9
+  ],
+  "reader": "hafs-an-asim",
+  "passage": "b2-baraa",
+  "expected": [
+   "b2-baraa.v1",
+   "b2-baraa.v2",
+   "b2-baraa.v3"
+  ]
+ },
+ {
+  "test": "review-009",
+  "word": null,
+  "boundary": [
+   8,
+   9
+  ],
+  "reader": "khallad-an-hamza",
+  "passage": "b2-baraa",
+  "expected": [
+   "b2-baraa.v1",
+   "b2-baraa.v2",
+   "b2-baraa.v3"
+  ]
+ },
+ {
+  "test": "review-010",
+  "word": null,
+  "boundary": [
+   8,
+   9
+  ],
+  "reader": "idris-an-khalaf",
+  "passage": "b2-baraa",
+  "expected": [
+   "b2-baraa.v1",
+   "b2-baraa.v2",
+   "b2-baraa.v3"
+  ]
+ },
+ {
+  "test": "review-011",
+  "word": "1:2:4",
+  "reader": "hafs-an-asim",
+  "passage": "b2-alamin",
+  "expected": [
+   "b2-alamin.v1",
+   "b2-alamin.v2",
+   "b2-alamin.v3"
+  ]
+ },
+ {
+  "test": "review-012",
+  "word": "1:3:2",
+  "reader": "warsh-an-nafi",
+  "passage": "b2-rahim",
+  "expected": [
+   "b2-rahim.v1",
+   "b2-rahim.v2",
+   "b2-rahim.v3",
+   "b2-rahim.v4"
+  ]
+ },
+ {
+  "test": "review-013",
+  "word": "1:5:4",
+  "reader": "hafs-an-asim",
+  "passage": "b2-nastain",
+  "expected": [
+   "b2-nastain.v1",
+   "b2-nastain.v2",
+   "b2-nastain.v3",
+   "b2-nastain.v4",
+   "b2-nastain.v5",
+   "b2-nastain.v6",
+   "b2-nastain.v7"
+  ]
+ },
+ {
+  "test": "review-014",
+  "word": "1:4:1",
+  "reader": "hafs-an-asim",
+  "passage": "b2-malik",
+  "expected": [
+   "b2-malik.v1"
+  ]
+ },
+ {
+  "test": "review-015",
+  "word": "1:4:1",
+  "reader": "khalaf-an-hamza",
+  "passage": "b2-malik",
+  "expected": [
+   "b2-malik.v2"
+  ]
+ },
+ {
+  "test": "review-016",
+  "word": "1:4:1",
+  "reader": "ishaq-an-khalaf",
+  "passage": "b2-malik",
+  "expected": [
+   "b2-malik.v1"
+  ]
+ },
+ {
+  "test": "review-017",
+  "word": "1:4:1",
+  "reader": "duri-an-kisai",
+  "passage": "b2-malik",
+  "expected": [
+   "b2-malik.v1"
+  ]
+ },
+ {
+  "test": "review-018",
+  "word": "1:4:1",
+  "reader": "duri-an-abu-amr",
+  "passage": "b2-malik",
+  "expected": [
+   "b2-malik.v2"
+  ]
+ },
+ {
+  "test": "review-019",
+  "word": "1:6:2",
+  "reader": "khallad-an-hamza",
+  "passage": "b2-sirat0",
+  "expected": [
+   "b2-sirat0.v2"
+  ]
+ },
+ {
+  "test": "review-020",
+  "word": "1:7:1",
+  "reader": "khallad-an-hamza",
+  "passage": "b2-sirat1",
+  "expected": [
+   "b2-sirat1.v3"
+  ]
+ },
+ {
+  "test": "review-021",
+  "word": "1:7:1",
+  "reader": "khalaf-an-hamza",
+  "passage": "b2-sirat1",
+  "expected": [
+   "b2-sirat1.v2"
+  ]
+ },
+ {
+  "test": "review-022",
+  "word": "1:6:2",
+  "reader": "qunbul-an-ibn-kathir",
+  "passage": "b2-sirat0",
+  "expected": [
+   "b2-sirat0.v1"
+  ]
+ },
+ {
+  "test": "review-023",
+  "word": "1:7:1",
+  "reader": "ruways-an-yaqub",
+  "passage": "b2-sirat1",
+  "expected": [
+   "b2-sirat1.v1"
+  ]
+ },
+ {
+  "test": "review-024",
+  "word": "1:7:4",
+  "reader": "qalun-an-nafi",
+  "passage": "b2-mim0",
+  "expected": [
+   "b2-mim0.v2",
+   "b2-mim0.v3"
+  ]
+ },
+ {
+  "test": "review-025",
+  "word": "1:7:7",
+  "reader": "warsh-an-nafi",
+  "passage": "b2-mim1",
+  "expected": [
+   "b2-mim1.v4"
+  ]
+ },
+ {
+  "test": "review-026",
+  "word": "1:7:4",
+  "reader": "rawh-an-yaqub",
+  "passage": "b2-ha0",
+  "expected": [
+   "b2-ha0.v1"
+  ]
+ },
+ {
+  "test": "review-027",
+  "word": "1:7:7",
+  "reader": "khallad-an-hamza",
+  "passage": "b2-ha1",
+  "expected": [
+   "b2-ha1.v1"
+  ]
+ },
+ {
+  "test": "review-028",
+  "word": "1:7:9",
+  "reader": "hafs-an-asim",
+  "passage": "b2-dallin",
+  "expected": [
+   "b2-dallin.v1"
+  ]
+ },
+ {
+  "test": "review-029",
+  "word": "1:3:2",
+  "reader": "susi-an-abu-amr",
+  "passage": "b5-kabir0",
+  "expected": [
+   "b5-kabir0.v1"
+  ]
+ },
+ {
+  "test": "review-030",
+  "word": "2:1:1",
+  "reader": "ibn-wardan-an-abu-jafar",
+  "passage": "b3-alm",
+  "expected": [
+   "b3-alm.v1"
+  ]
+ },
+ {
+  "test": "review-031",
+  "word": "2:1:1",
+  "reader": "hafs-an-asim",
+  "passage": "b3-alm",
+  "expected": [
+   "b3-alm.v2"
+  ]
+ },
+ {
+  "test": "review-032",
+  "word": "2:2:5",
+  "reader": "bazzi-an-ibn-kathir",
+  "passage": "b3-fihi",
+  "expected": [
+   "b3-fihi.v1"
+  ]
+ },
+ {
+  "test": "review-033",
+  "word": "2:2:5",
+  "reader": "susi-an-abu-amr",
+  "passage": "b5-kabir1",
+  "expected": [
+   "b5-kabir1.v1"
+  ]
+ },
+ {
+  "test": "review-034",
+  "word": "2:2:6",
+  "reader": "ishaq-an-khalaf",
+  "passage": "b5-huda0",
+  "expected": [
+   "b5-huda0.v1"
+  ]
+ },
+ {
+  "test": "review-035",
+  "word": "2:5:3",
+  "reader": "warsh-an-nafi",
+  "passage": "b5-huda1",
+  "expected": [
+   "b5-huda1.v2",
+   "b5-huda1.v3"
+  ]
+ },
+ {
+  "test": "review-036",
+  "word": "2:3:2",
+  "reader": "warsh-an-nafi",
+  "passage": "b3-yuminun",
+  "expected": [
+   "b3-yuminun.v1"
+  ]
+ },
+ {
+  "test": "review-037",
+  "word": "2:3:2",
+  "reader": "khalaf-an-hamza",
+  "passage": "b3-yuminun",
+  "expected": [
+   "b3-yuminun.v2",
+   "b3-yuminun.v3"
+  ]
+ },
+ {
+  "test": "review-038",
+  "word": "2:3:5",
+  "reader": "warsh-an-nafi",
+  "passage": "b3-salat",
+  "expected": [
+   "b3-salat.v1"
+  ]
+ },
+ {
+  "test": "review-039",
+  "word": "2:3:7",
+  "reader": "qalun-an-nafi",
+  "passage": "b3-rizq",
+  "expected": [
+   "b3-rizq.v2",
+   "b3-rizq.v3"
+  ]
+ },
+ {
+  "test": "review-040",
+  "word": "2:4:2",
+  "reader": "susi-an-abu-amr",
+  "passage": "b3-yuminun2",
+  "expected": [
+   "b3-yuminun2.v1"
+  ]
+ },
+ {
+  "test": "review-041",
+  "word": "2:4:3",
+  "reader": "duri-an-abu-amr",
+  "passage": "b3-munfasil",
+  "expected": [
+   "b3-munfasil.v2",
+   "b3-munfasil.v7",
+   "b3-munfasil.v8"
+  ]
+ },
+ {
+  "test": "review-042",
+  "word": "2:4:3",
+  "reader": "duri-an-kisai",
+  "passage": "b3-munfasil",
+  "expected": [
+   "b3-munfasil.v4"
+  ]
+ },
+ {
+  "test": "review-043",
+  "word": "2:4:3",
+  "reader": "hafs-an-asim",
+  "passage": "b3-munfasil",
+  "expected": [
+   "b3-munfasil.v5",
+   "b3-munfasil.v6"
+  ]
+ },
+ {
+  "test": "review-044",
+  "word": "2:4:10",
+  "reader": "warsh-an-nafi",
+  "passage": "b3-naql",
+  "expected": [
+   "b3-naql.v1"
+  ]
+ },
+ {
+  "test": "review-044",
+  "word": "2:4:10",
+  "reader": "warsh-an-nafi",
+  "passage": "b3-badal",
+  "expected": [
+   "b3-badal.v1",
+   "b3-badal.v2",
+   "b3-badal.v3"
+  ]
+ },
+ {
+  "test": "review-044",
+  "word": "2:4:10",
+  "reader": "warsh-an-nafi",
+  "passage": "b3-tarqiq",
+  "expected": [
+   "b3-tarqiq.v1"
+  ]
+ },
+ {
+  "test": "review-045",
+  "word": "2:4:10",
+  "reader": "khalaf-an-hamza",
+  "passage": "b3-akhira",
+  "expected": [
+   "b3-akhira.v1",
+   "b3-akhira.v4",
+   "b3-akhira.v5"
+  ]
+ },
+ {
+  "test": "review-046",
+  "word": "2:4:10",
+  "reader": "khallad-an-hamza",
+  "passage": "b3-akhira",
+  "expected": [
+   "b3-akhira.v2",
+   "b3-akhira.v3",
+   "b3-akhira.v4",
+   "b3-akhira.v5"
+  ]
+ },
+ {
+  "test": "review-047",
+  "word": "2:5:1",
+  "reader": "khalaf-an-hamza",
+  "passage": "b4-ulaika",
+  "expected": [
+   "b4-ulaika.v1",
+   "b4-ulaika.v2"
+  ]
+ },
+ {
+  "test": "review-048",
+  "word": "2:5:6",
+  "reader": "khalaf-an-hamza",
+  "passage": "b4-ulaika-waw",
+  "expected": [
+   "b4-ulaika-waw.v1",
+   "b4-ulaika-waw.v2",
+   "b4-ulaika-waw.v3",
+   "b4-ulaika-waw.v4"
+  ]
+ },
+ {
+  "test": "review-049",
+  "word": "2:6:5",
+  "reader": "warsh-an-nafi",
+  "passage": "b4-mim-1",
+  "expected": [
+   "b4-mim-1.v4"
+  ]
+ },
+ {
+  "test": "review-050",
+  "word": "2:6:6",
+  "reader": "qalun-an-nafi",
+  "passage": "b4-andhartahum",
+  "expected": [
+   "b4-andhartahum.v1"
+  ]
+ },
+ {
+  "test": "review-051",
+  "word": "2:6:6",
+  "reader": "ruways-an-yaqub",
+  "passage": "b4-andhartahum",
+  "expected": [
+   "b4-andhartahum.v2"
+  ]
+ },
+ {
+  "test": "review-052",
+  "word": "2:6:6",
+  "reader": "rawh-an-yaqub",
+  "passage": "b4-andhartahum",
+  "expected": [
+   "b4-andhartahum.v7"
+  ]
+ },
+ {
+  "test": "review-053",
+  "word": "2:6:6",
+  "reader": "warsh-an-nafi",
+  "passage": "b4-andhartahum",
+  "expected": [
+   "b4-andhartahum.v3",
+   "b4-andhartahum.v4"
+  ]
+ },
+ {
+  "test": "review-054",
+  "word": "2:6:6",
+  "reader": "hisham-an-ibn-amir",
+  "passage": "b4-andhartahum",
+  "expected": [
+   "b4-andhartahum.v5",
+   "b4-andhartahum.v6"
+  ]
+ },
+ {
+  "test": "review-055",
+  "word": "2:6:5",
+  "reader": "khalaf-an-hamza",
+  "passage": "b4-sakt-waqf",
+  "expected": [
+   "b4-sakt-waqf.v1",
+   "b4-sakt-waqf.v2",
+   "b4-sakt-waqf.v3",
+   "b4-sakt-waqf.v4"
+  ]
+ },
+ {
+  "test": "review-056",
+  "word": "2:6:6",
+  "reader": "khallad-an-hamza",
+  "passage": "b4-sakt-2",
+  "expected": [
+   "b4-sakt-2.v3",
+   "b4-sakt-2.v6"
+  ]
+ },
+ {
+  "test": "review-057",
+  "word": "2:7:9",
+  "reader": "khalaf-an-hamza",
+  "passage": "b4-idgham-waw",
+  "expected": [
+   "b4-idgham-waw.v1"
+  ]
+ },
+ {
+  "test": "review-058",
+  "word": "2:7:8",
+  "reader": "duri-an-kisai",
+  "passage": "b5-absar",
+  "expected": [
+   "b5-absar.v1"
+  ]
+ },
+ {
+  "test": "review-059",
+  "word": "2:8:2",
+  "reader": "duri-an-abu-amr",
+  "passage": "b5-nas",
+  "expected": [
+   "b5-nas.v1"
+  ]
+ },
+ {
+  "test": "review-060",
+  "word": "2:8:3",
+  "reader": "khalaf-an-hamza",
+  "passage": "b4-idgham-ya",
+  "expected": [
+   "b4-idgham-ya.v1"
+  ]
+ },
+ {
+  "test": "review-061",
+  "word": "2:8:5",
+  "reader": "warsh-an-nafi",
+  "passage": "b4-badal-pair",
+  "expected": [
+   "b4-badal-pair.v1",
+   "b4-badal-pair.v2",
+   "b4-badal-pair.v3"
+  ]
+ },
+ {
+  "test": "review-062",
+  "word": "2:8:8",
+  "reader": "khallad-an-hamza",
+  "passage": "b4-akhir",
+  "expected": [
+   "b4-akhir.v2",
+   "b4-akhir.v3",
+   "b4-akhir.v4",
+   "b4-akhir.v5"
+  ]
+ },
+ {
+  "test": "review-063",
+  "word": "2:8:11",
+  "reader": "ibn-jammaz-an-abu-jafar",
+  "passage": "b4-muminin",
+  "expected": [
+   "b4-muminin.v1"
+  ]
+ },
+ {
+  "test": "review-064",
+  "word": "2:9:1",
+  "reader": "hafs-an-asim",
+  "passage": "b4-first-yukhadiuna",
+  "expected": [
+   "b4-first-yukhadiuna.v1"
+  ]
+ },
+ {
+  "test": "review-065",
+  "word": "2:9:6",
+  "reader": "hafs-an-asim",
+  "passage": "b4-second-yakhdauna",
+  "expected": [
+   "b4-second-yakhdauna.v2"
+  ]
+ },
+ {
+  "test": "review-066",
+  "word": "2:9:6",
+  "reader": "susi-an-abu-amr",
+  "passage": "b4-second-yakhdauna",
+  "expected": [
+   "b4-second-yakhdauna.v1"
+  ]
+ },
+ {
+  "test": "review-067",
+  "word": "2:10:8",
+  "reader": "khalaf-an-hamza",
+  "passage": "b4-adhab-alim",
+  "expected": [
+   "b4-adhab-alim.v2",
+   "b4-adhab-alim.v3",
+   "b4-adhab-alim.v5",
+   "b4-adhab-alim.v6",
+   "b4-adhab-alim.v7"
+  ]
+ },
+ {
+  "test": "review-068",
+  "word": "2:10:8",
+  "reader": "khallad-an-hamza",
+  "passage": "b4-adhab-alim",
+  "expected": [
+   "b4-adhab-alim.v4",
+   "b4-adhab-alim.v6",
+   "b4-adhab-alim.v7"
+  ]
+ },
+ {
+  "test": "review-069",
+  "word": "2:10:12",
+  "reader": "idris-an-khalaf",
+  "passage": "b4-yakdhibuna",
+  "expected": [
+   "b4-yakdhibuna.v1"
+  ]
+ },
+ {
+  "test": "review-070",
+  "word": "2:10:12",
+  "reader": "shuba-an-asim",
+  "passage": "b4-yakdhibuna",
+  "expected": [
+   "b4-yakdhibuna.v1"
+  ]
+ },
+ {
+  "test": "review-071",
+  "word": "2:10:12",
+  "reader": "ibn-jammaz-an-abu-jafar",
+  "passage": "b4-yakdhibuna",
+  "expected": [
+   "b4-yakdhibuna.v2"
+  ]
+ },
+ {
+  "test": "review-072",
+  "word": "2:10:4",
+  "reader": "ibn-dhakwan-an-ibn-amir",
+  "passage": "b5-zada",
+  "expected": [
+   "b5-zada.v1"
+  ]
+ },
+ {
+  "test": "review-073",
+  "word": "2:7:9",
+  "reader": "abu-harith-an-kisai",
+  "passage": "b5-ghishawa",
+  "expected": [
+   "b5-ghishawa.v1"
+  ]
+ }
+]

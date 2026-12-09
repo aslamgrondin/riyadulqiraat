@@ -1,0 +1,1445 @@
+{
+  "cases": [
+    {
+      "id": "review-007-001",
+      "word": "2:26:5",
+      "members": [
+        "2:26:5",
+        "2:26:6"
+      ],
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Idghām sans ghunnah du nūn sākinah devant yāʾ.",
+      "forbidden_fr": "Garder la ghunnah pour Khalaf rapporteur de Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-002",
+      "word": "2:26:5",
+      "members": [
+        "2:26:5",
+        "2:26:6"
+      ],
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du nūn sākinah devant yāʾ.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-003",
+      "word": "2:26:5",
+      "members": [
+        "2:26:5",
+        "2:26:6"
+      ],
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du nūn sākinah devant yāʾ.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-004",
+      "word": "2:26:5",
+      "members": [
+        "2:26:5",
+        "2:26:6"
+      ],
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du nūn sākinah devant yāʾ.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-005",
+      "word": "2:26:31",
+      "members": [
+        "2:26:31",
+        "2:26:32"
+      ],
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Idghām sans ghunnah du premier tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Garder la ghunnah pour Khalaf rapporteur de Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-006",
+      "word": "2:26:31",
+      "members": [
+        "2:26:31",
+        "2:26:32"
+      ],
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du premier tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-007",
+      "word": "2:26:31",
+      "members": [
+        "2:26:31",
+        "2:26:32"
+      ],
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du premier tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-008",
+      "word": "2:26:31",
+      "members": [
+        "2:26:31",
+        "2:26:32"
+      ],
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du premier tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-009",
+      "word": "2:26:34",
+      "members": [
+        "2:26:34",
+        "2:26:35"
+      ],
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Idghām sans ghunnah du second tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Garder la ghunnah pour Khalaf rapporteur de Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-010",
+      "word": "2:26:34",
+      "members": [
+        "2:26:34",
+        "2:26:35"
+      ],
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du second tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-011",
+      "word": "2:26:34",
+      "members": [
+        "2:26:34",
+        "2:26:35"
+      ],
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du second tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-012",
+      "word": "2:26:34",
+      "members": [
+        "2:26:34",
+        "2:26:35"
+      ],
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Idghām avec ghunnah du second tanwīn de كثيرًا devant wāw.",
+      "forbidden_fr": "Étendre à ce rôle le traitement particulier de Khalaf d’après Ḥamzah.",
+      "page": 27
+    },
+    {
+      "id": "review-007-013",
+      "word": "2:26:31",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "expected_fr": "Warsh lit le rāʾ de cette occurrence de كثيرًا avec tarqīq.",
+      "forbidden_fr": "Ne traiter qu’un des deux rāʾ, ou confondre son amincissement avec l’idghām du tanwīn.",
+      "page": 27
+    },
+    {
+      "id": "review-007-014",
+      "word": "2:26:31",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "expected_fr": "Le tarqīq du rāʾ de كثيرًا demeure à l’arrêt.",
+      "forbidden_fr": "Appliquer l’idghām du tanwīn devant wāw quand la lecture est interrompue sur كثيرًا.",
+      "page": 27
+    },
+    {
+      "id": "review-007-015",
+      "word": "2:26:34",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "expected_fr": "Warsh lit le rāʾ de cette occurrence de كثيرًا avec tarqīq.",
+      "forbidden_fr": "Ne traiter qu’un des deux rāʾ, ou confondre son amincissement avec l’idghām du tanwīn.",
+      "page": 27
+    },
+    {
+      "id": "review-007-016",
+      "word": "2:26:34",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "expected_fr": "Le tarqīq du rāʾ de كثيرًا demeure à l’arrêt.",
+      "forbidden_fr": "Appliquer l’idghām du tanwīn devant wāw quand la lecture est interrompue sur كثيرًا.",
+      "page": 27
+    },
+    {
+      "id": "review-007-017",
+      "word": "2:26:37",
+      "members": [
+        "2:26:37",
+        "2:26:38"
+      ],
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "expected_fr": "Le lien oral du hāʾ de بِهِۦ devant إِلَّا relève du madd munfaṣil. La qualification de la jonction est générale.",
+      "forbidden_fr": "Déduire de cette seule phrase une durée chiffrée propre à Ḥafṣ ou exiger une lettre de prolongation écrite.",
+      "page": 27
+    },
+    {
+      "id": "review-007-018",
+      "word": "2:27:14",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "expected_fr": "Warsh prononce le lām de يُوصَلَ avec emphase en liaison.",
+      "forbidden_fr": "Présenter le tarqīq comme une seconde possibilité en liaison.",
+      "page": 27
+    },
+    {
+      "id": "review-007-019",
+      "word": "2:27:14",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "expected_fr": "À l’arrêt, Warsh peut amincir ou épaissir le lām. L’auteur privilégie l’emphase.",
+      "forbidden_fr": "Retirer le tarqīq ou présenter le choix préféré comme obligatoire.",
+      "page": 27
+    },
+    {
+      "id": "review-007-020",
+      "word": "2:27:20",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "expected_fr": "Tarqīq du rāʾ de الْخَاسِرُونَ pour Warsh.",
+      "forbidden_fr": "Reporter sur ce rāʾ les deux possibilités du lām de يُوصَلَ.",
+      "page": 27
+    },
+    {
+      "id": "review-007-021",
+      "word": "2:27:20",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "expected_fr": "Tarqīq du rāʾ de الْخَاسِرُونَ pour Warsh.",
+      "forbidden_fr": "Reporter sur ce rāʾ les deux possibilités du lām de يُوصَلَ.",
+      "page": 27
+    },
+    {
+      "id": "review-007-022",
+      "word": "2:28:12",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "wasl",
+      "expected_fr": "Ibn Kathīr fait la ṣilah du hāʾ de إِلَيْهِ en liaison.",
+      "forbidden_fr": "Restreindre la ṣilah à un seul des deux transmetteurs ou la rattacher au mot suivant.",
+      "page": 27
+    },
+    {
+      "id": "review-007-023",
+      "word": "2:28:12",
+      "reader": "qunbul-an-ibn-kathir",
+      "context": "wasl",
+      "expected_fr": "Ibn Kathīr fait la ṣilah du hāʾ de إِلَيْهِ en liaison.",
+      "forbidden_fr": "Restreindre la ṣilah à un seul des deux transmetteurs ou la rattacher au mot suivant.",
+      "page": 27
+    },
+    {
+      "id": "review-007-024",
+      "word": "2:28:12",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "waqf",
+      "expected_fr": "La ṣilah de cette notice ne s’applique pas à l’arrêt sur إِلَيْهِ.",
+      "forbidden_fr": "Faire subsister cette ṣilah à l’arrêt.",
+      "page": 27
+    },
+    {
+      "id": "review-007-025",
+      "word": "2:28:12",
+      "reader": "qunbul-an-ibn-kathir",
+      "context": "waqf",
+      "expected_fr": "La ṣilah de cette notice ne s’applique pas à l’arrêt sur إِلَيْهِ.",
+      "forbidden_fr": "Faire subsister cette ṣilah à l’arrêt.",
+      "page": 27
+    },
+    {
+      "id": "review-007-026",
+      "word": "2:28:13",
+      "reader": "ruways-an-yaqub",
+      "context": "wasl",
+      "expected_fr": "Yaʿqūb lit le verbe à l’actif, avec fatḥah du tāʾ et kasrah du jīm.",
+      "forbidden_fr": "Garder la voix passive, intervertir les deux voyelles ou distinguer les deux transmissions de Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-027",
+      "word": "2:28:13",
+      "reader": "rawh-an-yaqub",
+      "context": "wasl",
+      "expected_fr": "Yaʿqūb lit le verbe à l’actif, avec fatḥah du tāʾ et kasrah du jīm.",
+      "forbidden_fr": "Garder la voix passive, intervertir les deux voyelles ou distinguer les deux transmissions de Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-028",
+      "word": "2:28:13",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "wasl",
+      "expected_fr": "Lecture passive de تُرْجَعُونَ, avec ḍammah du tāʾ et fatḥah du jīm.",
+      "forbidden_fr": "Attribuer à ce rôle la lecture active propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-029",
+      "word": "2:28:13",
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "expected_fr": "Lecture passive de تُرْجَعُونَ, avec ḍammah du tāʾ et fatḥah du jīm.",
+      "forbidden_fr": "Attribuer à ce rôle la lecture active propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-030",
+      "word": "2:28:13",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Lecture passive de تُرْجَعُونَ, avec ḍammah du tāʾ et fatḥah du jīm.",
+      "forbidden_fr": "Attribuer à ce rôle la lecture active propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-031",
+      "word": "2:28:13",
+      "reader": "ruways-an-yaqub",
+      "context": "waqf",
+      "expected_fr": "Yaʿqūb lit le verbe à l’actif, avec fatḥah du tāʾ et kasrah du jīm.",
+      "forbidden_fr": "Garder la voix passive, intervertir les deux voyelles ou distinguer les deux transmissions de Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-032",
+      "word": "2:28:13",
+      "reader": "rawh-an-yaqub",
+      "context": "waqf",
+      "expected_fr": "Yaʿqūb lit le verbe à l’actif, avec fatḥah du tāʾ et kasrah du jīm.",
+      "forbidden_fr": "Garder la voix passive, intervertir les deux voyelles ou distinguer les deux transmissions de Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-033",
+      "word": "2:28:13",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "waqf",
+      "expected_fr": "Lecture passive de تُرْجَعُونَ, avec ḍammah du tāʾ et fatḥah du jīm.",
+      "forbidden_fr": "Attribuer à ce rôle la lecture active propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-034",
+      "word": "2:28:13",
+      "reader": "hafs-an-asim",
+      "context": "waqf",
+      "expected_fr": "Lecture passive de تُرْجَعُونَ, avec ḍammah du tāʾ et fatḥah du jīm.",
+      "forbidden_fr": "Attribuer à ce rôle la lecture active propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-035",
+      "word": "2:28:13",
+      "reader": "ishaq-an-khalaf",
+      "context": "waqf",
+      "expected_fr": "Lecture passive de تُرْجَعُونَ, avec ḍammah du tāʾ et fatḥah du jīm.",
+      "forbidden_fr": "Attribuer à ce rôle la lecture active propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-036",
+      "word": "2:29:13",
+      "reader": "ruways-an-yaqub",
+      "context": "waqf",
+      "expected_fr": "Yaʿqūb ajoute le hāʾ as-sakt à l’arrêt sur فَسَوَّاهُنَّ.",
+      "forbidden_fr": "Confondre le hāʾ lexical et le hāʾ final ajouté, ou limiter l’ajout à un seul transmetteur.",
+      "page": 27
+    },
+    {
+      "id": "review-007-037",
+      "word": "2:29:13",
+      "reader": "rawh-an-yaqub",
+      "context": "waqf",
+      "expected_fr": "Yaʿqūb ajoute le hāʾ as-sakt à l’arrêt sur فَسَوَّاهُنَّ.",
+      "forbidden_fr": "Confondre le hāʾ lexical et le hāʾ final ajouté, ou limiter l’ajout à un seul transmetteur.",
+      "page": 27
+    },
+    {
+      "id": "review-007-038",
+      "word": "2:29:13",
+      "reader": "hafs-an-asim",
+      "context": "waqf",
+      "expected_fr": "Arrêt sur فَسَوَّاهُنَّ sans hāʾ as-sakt ajouté.",
+      "forbidden_fr": "Supprimer le hāʾ interne au mot ou appliquer l’ajout de Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-039",
+      "word": "2:29:13",
+      "reader": "idris-an-khalaf",
+      "context": "waqf",
+      "expected_fr": "Arrêt sur فَسَوَّاهُنَّ sans hāʾ as-sakt ajouté.",
+      "forbidden_fr": "Supprimer le hāʾ interne au mot ou appliquer l’ajout de Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-040",
+      "word": "2:29:13",
+      "reader": "ruways-an-yaqub",
+      "context": "wasl",
+      "expected_fr": "Aucun ajout du hāʾ as-sakt de cette notice en liaison.",
+      "forbidden_fr": "Maintenir en liaison le hāʾ final de l’arrêt.",
+      "page": 27
+    },
+    {
+      "id": "review-007-041",
+      "word": "2:29:16",
+      "reader": "qalun-an-nafi",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-042",
+      "word": "2:29:16",
+      "reader": "duri-an-abu-amr",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-043",
+      "word": "2:29:16",
+      "reader": "susi-an-abu-amr",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-044",
+      "word": "2:29:16",
+      "reader": "abu-harith-an-kisai",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-045",
+      "word": "2:29:16",
+      "reader": "duri-an-kisai",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-046",
+      "word": "2:29:16",
+      "reader": "ibn-wardan-an-abu-jafar",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-047",
+      "word": "2:29:16",
+      "reader": "ibn-jammaz-an-abu-jafar",
+      "context": "wasl",
+      "expected_fr": "Sukūn du hāʾ de وَهُوَ après le wāw.",
+      "forbidden_fr": "Garder la ḍammah ou étendre cette lecture au pronom sans préfixe du début du verset.",
+      "page": 27
+    },
+    {
+      "id": "review-007-048",
+      "word": "2:29:16",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-049",
+      "word": "2:29:16",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-050",
+      "word": "2:29:16",
+      "reader": "qunbul-an-ibn-kathir",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-051",
+      "word": "2:29:16",
+      "reader": "hisham-an-ibn-amir",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-052",
+      "word": "2:29:16",
+      "reader": "ibn-dhakwan-an-ibn-amir",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-053",
+      "word": "2:29:16",
+      "reader": "shuba-an-asim",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-054",
+      "word": "2:29:16",
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-055",
+      "word": "2:29:16",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-056",
+      "word": "2:29:16",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-057",
+      "word": "2:29:16",
+      "reader": "ruways-an-yaqub",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-058",
+      "word": "2:29:16",
+      "reader": "rawh-an-yaqub",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-059",
+      "word": "2:29:16",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-060",
+      "word": "2:29:16",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "expected_fr": "Ḍammah sur le hāʾ de وَهُوَ, sans hāʾ as-sakt final en liaison.",
+      "forbidden_fr": "Étendre le sukūn des lecteurs nommés à cette transmission.",
+      "page": 27
+    },
+    {
+      "id": "review-007-061",
+      "word": "2:29:16",
+      "reader": "ruways-an-yaqub",
+      "context": "waqf",
+      "expected_fr": "Yaʿqūb conserve la ḍammah du hāʾ interne et ajoute le hāʾ as-sakt à l’arrêt.",
+      "forbidden_fr": "Prendre le hāʾ as-sakt pour le hāʾ du pronom ou ranger Yaʿqūb sous le singulier al-Baṣrī.",
+      "page": 27
+    },
+    {
+      "id": "review-007-062",
+      "word": "2:29:16",
+      "reader": "rawh-an-yaqub",
+      "context": "waqf",
+      "expected_fr": "Yaʿqūb conserve la ḍammah du hāʾ interne et ajoute le hāʾ as-sakt à l’arrêt.",
+      "forbidden_fr": "Prendre le hāʾ as-sakt pour le hāʾ du pronom ou ranger Yaʿqūb sous le singulier al-Baṣrī.",
+      "page": 27
+    },
+    {
+      "id": "review-007-063",
+      "word": "2:29:16",
+      "reader": "qalun-an-nafi",
+      "context": "waqf",
+      "expected_fr": "Le sukūn du hāʾ interne de وَهُوَ est conservé à l’arrêt.",
+      "forbidden_fr": "Déplacer le sukūn sur le wāw ou ajouter le hāʾ as-sakt propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-064",
+      "word": "2:29:16",
+      "reader": "duri-an-abu-amr",
+      "context": "waqf",
+      "expected_fr": "Le sukūn du hāʾ interne de وَهُوَ est conservé à l’arrêt.",
+      "forbidden_fr": "Déplacer le sukūn sur le wāw ou ajouter le hāʾ as-sakt propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-065",
+      "word": "2:29:16",
+      "reader": "duri-an-kisai",
+      "context": "waqf",
+      "expected_fr": "Le sukūn du hāʾ interne de وَهُوَ est conservé à l’arrêt.",
+      "forbidden_fr": "Déplacer le sukūn sur le wāw ou ajouter le hāʾ as-sakt propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-066",
+      "word": "2:29:16",
+      "reader": "ibn-wardan-an-abu-jafar",
+      "context": "waqf",
+      "expected_fr": "Le sukūn du hāʾ interne de وَهُوَ est conservé à l’arrêt.",
+      "forbidden_fr": "Déplacer le sukūn sur le wāw ou ajouter le hāʾ as-sakt propre à Yaʿqūb.",
+      "page": 27
+    },
+    {
+      "id": "review-007-067",
+      "word": "2:29:16",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "expected_fr": "Le hāʾ interne garde sa ḍammah à l’arrêt, sans l’ajout propre à Yaʿqūb.",
+      "forbidden_fr": "Appliquer à Warsh le sukūn propre à Qālūn parmi les deux transmetteurs de Nāfiʿ ou ajouter le hāʾ final.",
+      "page": 27
+    },
+    {
+      "id": "review-007-068",
+      "word": "2:29:16",
+      "reader": "hafs-an-asim",
+      "context": "waqf",
+      "expected_fr": "Le hāʾ interne garde sa ḍammah à l’arrêt, sans l’ajout propre à Yaʿqūb.",
+      "forbidden_fr": "Appliquer à Warsh le sukūn propre à Qālūn parmi les deux transmetteurs de Nāfiʿ ou ajouter le hāʾ final.",
+      "page": 27
+    }
+  ],
+  "checks": [
+    {
+      "test": "review-007-001",
+      "word": "2:26:5",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v1"
+      ]
+    },
+    {
+      "test": "review-007-001",
+      "word": "2:26:6",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v1"
+      ]
+    },
+    {
+      "test": "review-007-002",
+      "word": "2:26:5",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v2"
+      ]
+    },
+    {
+      "test": "review-007-002",
+      "word": "2:26:6",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v2"
+      ]
+    },
+    {
+      "test": "review-007-003",
+      "word": "2:26:5",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v2"
+      ]
+    },
+    {
+      "test": "review-007-003",
+      "word": "2:26:6",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v2"
+      ]
+    },
+    {
+      "test": "review-007-004",
+      "word": "2:26:5",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v2"
+      ]
+    },
+    {
+      "test": "review-007-004",
+      "word": "2:26:6",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-an-yadriba",
+      "expected": [
+        "b7-an-yadriba.v2"
+      ]
+    },
+    {
+      "test": "review-007-005",
+      "word": "2:26:31",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v1"
+      ]
+    },
+    {
+      "test": "review-007-005",
+      "word": "2:26:32",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v1"
+      ]
+    },
+    {
+      "test": "review-007-006",
+      "word": "2:26:31",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v2"
+      ]
+    },
+    {
+      "test": "review-007-006",
+      "word": "2:26:32",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v2"
+      ]
+    },
+    {
+      "test": "review-007-007",
+      "word": "2:26:31",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v2"
+      ]
+    },
+    {
+      "test": "review-007-007",
+      "word": "2:26:32",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v2"
+      ]
+    },
+    {
+      "test": "review-007-008",
+      "word": "2:26:31",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v2"
+      ]
+    },
+    {
+      "test": "review-007-008",
+      "word": "2:26:32",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-yahdi",
+      "expected": [
+        "b7-kathiran-yahdi.v2"
+      ]
+    },
+    {
+      "test": "review-007-009",
+      "word": "2:26:34",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v1"
+      ]
+    },
+    {
+      "test": "review-007-009",
+      "word": "2:26:35",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v1"
+      ]
+    },
+    {
+      "test": "review-007-010",
+      "word": "2:26:34",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v2"
+      ]
+    },
+    {
+      "test": "review-007-010",
+      "word": "2:26:35",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v2"
+      ]
+    },
+    {
+      "test": "review-007-011",
+      "word": "2:26:34",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v2"
+      ]
+    },
+    {
+      "test": "review-007-011",
+      "word": "2:26:35",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v2"
+      ]
+    },
+    {
+      "test": "review-007-012",
+      "word": "2:26:34",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v2"
+      ]
+    },
+    {
+      "test": "review-007-012",
+      "word": "2:26:35",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-kathiran-wama",
+      "expected": [
+        "b7-kathiran-wama.v2"
+      ]
+    },
+    {
+      "test": "review-007-013",
+      "word": "2:26:31",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "passage": "b7-kathiran-31",
+      "expected": [
+        "b7-kathiran-31.v1"
+      ]
+    },
+    {
+      "test": "review-007-014",
+      "word": "2:26:31",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "passage": "b7-kathiran-31",
+      "expected": [
+        "b7-kathiran-31.v1"
+      ]
+    },
+    {
+      "test": "review-007-015",
+      "word": "2:26:34",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "passage": "b7-kathiran-34",
+      "expected": [
+        "b7-kathiran-34.v1"
+      ]
+    },
+    {
+      "test": "review-007-016",
+      "word": "2:26:34",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "passage": "b7-kathiran-34",
+      "expected": [
+        "b7-kathiran-34.v1"
+      ]
+    },
+    {
+      "test": "review-007-017",
+      "word": "2:26:37",
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "passage": "b7-bi-illa",
+      "expected": []
+    },
+    {
+      "test": "review-007-017",
+      "word": "2:26:38",
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "passage": "b7-bi-illa",
+      "expected": []
+    },
+    {
+      "test": "review-007-018",
+      "word": "2:27:14",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "passage": "b7-yusala",
+      "expected": [
+        "b7-yusala.v1"
+      ]
+    },
+    {
+      "test": "review-007-019",
+      "word": "2:27:14",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "passage": "b7-yusala",
+      "expected": [
+        "b7-yusala.v2",
+        "b7-yusala.v3"
+      ]
+    },
+    {
+      "test": "review-007-020",
+      "word": "2:27:20",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "passage": "b7-khasirun",
+      "expected": [
+        "b7-khasirun.v1"
+      ]
+    },
+    {
+      "test": "review-007-021",
+      "word": "2:27:20",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "passage": "b7-khasirun",
+      "expected": [
+        "b7-khasirun.v1"
+      ]
+    },
+    {
+      "test": "review-007-022",
+      "word": "2:28:12",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "wasl",
+      "passage": "b7-ilayhi",
+      "expected": [
+        "b7-ilayhi.v1"
+      ]
+    },
+    {
+      "test": "review-007-023",
+      "word": "2:28:12",
+      "reader": "qunbul-an-ibn-kathir",
+      "context": "wasl",
+      "passage": "b7-ilayhi",
+      "expected": [
+        "b7-ilayhi.v1"
+      ]
+    },
+    {
+      "test": "review-007-024",
+      "word": "2:28:12",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "waqf",
+      "passage": "b7-ilayhi",
+      "expected": []
+    },
+    {
+      "test": "review-007-025",
+      "word": "2:28:12",
+      "reader": "qunbul-an-ibn-kathir",
+      "context": "waqf",
+      "passage": "b7-ilayhi",
+      "expected": []
+    },
+    {
+      "test": "review-007-026",
+      "word": "2:28:13",
+      "reader": "ruways-an-yaqub",
+      "context": "wasl",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v1"
+      ]
+    },
+    {
+      "test": "review-007-027",
+      "word": "2:28:13",
+      "reader": "rawh-an-yaqub",
+      "context": "wasl",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v1"
+      ]
+    },
+    {
+      "test": "review-007-028",
+      "word": "2:28:13",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "wasl",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v2"
+      ]
+    },
+    {
+      "test": "review-007-029",
+      "word": "2:28:13",
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v2"
+      ]
+    },
+    {
+      "test": "review-007-030",
+      "word": "2:28:13",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v2"
+      ]
+    },
+    {
+      "test": "review-007-031",
+      "word": "2:28:13",
+      "reader": "ruways-an-yaqub",
+      "context": "waqf",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v1"
+      ]
+    },
+    {
+      "test": "review-007-032",
+      "word": "2:28:13",
+      "reader": "rawh-an-yaqub",
+      "context": "waqf",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v1"
+      ]
+    },
+    {
+      "test": "review-007-033",
+      "word": "2:28:13",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "waqf",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v2"
+      ]
+    },
+    {
+      "test": "review-007-034",
+      "word": "2:28:13",
+      "reader": "hafs-an-asim",
+      "context": "waqf",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v2"
+      ]
+    },
+    {
+      "test": "review-007-035",
+      "word": "2:28:13",
+      "reader": "ishaq-an-khalaf",
+      "context": "waqf",
+      "passage": "b7-turjaun",
+      "expected": [
+        "b7-turjaun.v2"
+      ]
+    },
+    {
+      "test": "review-007-036",
+      "word": "2:29:13",
+      "reader": "ruways-an-yaqub",
+      "context": "waqf",
+      "passage": "b7-fasawwahunna",
+      "expected": [
+        "b7-fasawwahunna.v1"
+      ]
+    },
+    {
+      "test": "review-007-037",
+      "word": "2:29:13",
+      "reader": "rawh-an-yaqub",
+      "context": "waqf",
+      "passage": "b7-fasawwahunna",
+      "expected": [
+        "b7-fasawwahunna.v1"
+      ]
+    },
+    {
+      "test": "review-007-038",
+      "word": "2:29:13",
+      "reader": "hafs-an-asim",
+      "context": "waqf",
+      "passage": "b7-fasawwahunna",
+      "expected": [
+        "b7-fasawwahunna.v2"
+      ]
+    },
+    {
+      "test": "review-007-039",
+      "word": "2:29:13",
+      "reader": "idris-an-khalaf",
+      "context": "waqf",
+      "passage": "b7-fasawwahunna",
+      "expected": [
+        "b7-fasawwahunna.v2"
+      ]
+    },
+    {
+      "test": "review-007-040",
+      "word": "2:29:13",
+      "reader": "ruways-an-yaqub",
+      "context": "wasl",
+      "passage": "b7-fasawwahunna",
+      "expected": []
+    },
+    {
+      "test": "review-007-041",
+      "word": "2:29:16",
+      "reader": "qalun-an-nafi",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-042",
+      "word": "2:29:16",
+      "reader": "duri-an-abu-amr",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-043",
+      "word": "2:29:16",
+      "reader": "susi-an-abu-amr",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-044",
+      "word": "2:29:16",
+      "reader": "abu-harith-an-kisai",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-045",
+      "word": "2:29:16",
+      "reader": "duri-an-kisai",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-046",
+      "word": "2:29:16",
+      "reader": "ibn-wardan-an-abu-jafar",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-047",
+      "word": "2:29:16",
+      "reader": "ibn-jammaz-an-abu-jafar",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-048",
+      "word": "2:29:16",
+      "reader": "warsh-an-nafi",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-049",
+      "word": "2:29:16",
+      "reader": "bazzi-an-ibn-kathir",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-050",
+      "word": "2:29:16",
+      "reader": "qunbul-an-ibn-kathir",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-051",
+      "word": "2:29:16",
+      "reader": "hisham-an-ibn-amir",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-052",
+      "word": "2:29:16",
+      "reader": "ibn-dhakwan-an-ibn-amir",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-053",
+      "word": "2:29:16",
+      "reader": "shuba-an-asim",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-054",
+      "word": "2:29:16",
+      "reader": "hafs-an-asim",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-055",
+      "word": "2:29:16",
+      "reader": "khalaf-an-hamza",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-056",
+      "word": "2:29:16",
+      "reader": "khallad-an-hamza",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-057",
+      "word": "2:29:16",
+      "reader": "ruways-an-yaqub",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-058",
+      "word": "2:29:16",
+      "reader": "rawh-an-yaqub",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-059",
+      "word": "2:29:16",
+      "reader": "ishaq-an-khalaf",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-060",
+      "word": "2:29:16",
+      "reader": "idris-an-khalaf",
+      "context": "wasl",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-061",
+      "word": "2:29:16",
+      "reader": "ruways-an-yaqub",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v2",
+        "b7-wahuwa-sakt.v1"
+      ]
+    },
+    {
+      "test": "review-007-062",
+      "word": "2:29:16",
+      "reader": "rawh-an-yaqub",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v2",
+        "b7-wahuwa-sakt.v1"
+      ]
+    },
+    {
+      "test": "review-007-063",
+      "word": "2:29:16",
+      "reader": "qalun-an-nafi",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-064",
+      "word": "2:29:16",
+      "reader": "duri-an-abu-amr",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-065",
+      "word": "2:29:16",
+      "reader": "duri-an-kisai",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-066",
+      "word": "2:29:16",
+      "reader": "ibn-wardan-an-abu-jafar",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v1"
+      ]
+    },
+    {
+      "test": "review-007-067",
+      "word": "2:29:16",
+      "reader": "warsh-an-nafi",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    },
+    {
+      "test": "review-007-068",
+      "word": "2:29:16",
+      "reader": "hafs-an-asim",
+      "context": "waqf",
+      "expected": [
+        "b7-wahuwa-ha.v2"
+      ]
+    }
+  ]
+}
