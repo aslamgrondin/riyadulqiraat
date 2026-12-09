@@ -1,0 +1,58 @@
+{
+  "book_id": "budur-al-qadi",
+  "edition_id": "budur-1981",
+  "version": "0.1.0",
+  "status": "extracted",
+  "verified_by_human": false,
+  "source_url": "https://quranpedia.app/books/b57/s1.html",
+  "groups": [
+    {
+      "id": "madaniyan",
+      "name_ar": "المدنيان",
+      "reading_ids": [
+        "nafi",
+        "abu-jafar"
+      ],
+      "locator": "ج 1، ص 11، مصطلح الكتاب"
+    },
+    {
+      "id": "basriyan",
+      "name_ar": "البصريان",
+      "reading_ids": [
+        "abu-amr",
+        "yaqub"
+      ],
+      "locator": "ج 1، ص 11، مصطلح الكتاب"
+    },
+    {
+      "id": "akhawan",
+      "name_ar": "الأخوان",
+      "reading_ids": [
+        "hamza",
+        "kisai"
+      ],
+      "locator": "ج 1، ص 11، مصطلح الكتاب"
+    },
+    {
+      "id": "kufiyun",
+      "name_ar": "الكوفيون",
+      "reading_ids": [
+        "asim",
+        "hamza",
+        "kisai",
+        "khalaf-al-ashir"
+      ],
+      "locator": "ج 1، ص 11، مصطلح الكتاب"
+    },
+    {
+      "id": "ashab",
+      "name_ar": "الأصحاب",
+      "reading_ids": [
+        "hamza",
+        "kisai",
+        "khalaf-al-ashir"
+      ],
+      "locator": "ج 1، ص 11، مصطلح الكتاب"
+    }
+  ]
+}

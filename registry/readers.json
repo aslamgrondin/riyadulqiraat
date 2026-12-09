@@ -1,0 +1,996 @@
+{
+  "version": "0.1.0",
+  "book_id": "budur-al-qadi",
+  "source": {
+    "url": "https://quranpedia.app/books/b57/s1.html",
+    "section_ar": "القراء العشرة ورواتهم وطرقهم",
+    "volume": 1,
+    "pages": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "accessed": "2026-12-09",
+    "medium": "digital_transcription"
+  },
+  "validation_status": "extracted",
+  "persons": [
+    {
+      "id": "person-nafi",
+      "name_ar": "نافع",
+      "vocalized_ar": "نَافِع",
+      "name_fr": "Nâfiʿ",
+      "name_en": "Nāfiʿ",
+      "aliases_ar": [
+        "نافع المدني",
+        "نافع بن عبد الرحمن",
+        "أبو رويم"
+      ],
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "id": "person-qalun",
+      "name_ar": "قالون",
+      "vocalized_ar": "قَالُون",
+      "name_fr": "Qâloun",
+      "name_en": "Qālūn",
+      "aliases_ar": [
+        "عيسى بن مينا",
+        "أبو موسى"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-warsh",
+      "name_ar": "ورش",
+      "vocalized_ar": "وَرْش",
+      "name_fr": "Warsh",
+      "name_en": "Warsh",
+      "aliases_ar": [
+        "عثمان بن سعيد المصري",
+        "أبو سعيد"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-ibn-kathir",
+      "name_ar": "ابن كثير",
+      "vocalized_ar": "اِبْن كَثِير",
+      "name_fr": "Ibn Kathîr",
+      "name_en": "Ibn Kathīr",
+      "aliases_ar": [
+        "ابن كثير المكي",
+        "عبد الله بن كثير",
+        "المكي"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-bazzi",
+      "name_ar": "البزي",
+      "vocalized_ar": "الْبَزِّيّ",
+      "name_fr": "Al-Bazzî",
+      "name_en": "Al-Bazzī",
+      "aliases_ar": [
+        "أحمد بن محمد بن عبد الله بن أبي بزة",
+        "أبو الحسن"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-qunbul",
+      "name_ar": "قنبل",
+      "vocalized_ar": "قُنْبُل",
+      "name_fr": "Qounboul",
+      "name_en": "Qunbul",
+      "aliases_ar": [
+        "محمد بن عبد الرحمن المكي",
+        "أبو عمرو"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-abu-amr",
+      "name_ar": "أبو عمرو",
+      "vocalized_ar": "أَبُو عَمْرٍو",
+      "name_fr": "Aboû ʿAmr",
+      "name_en": "Abū ʿAmr",
+      "aliases_ar": [
+        "أبو عمرو البصري",
+        "أبي عمرو",
+        "أبا عمرو",
+        "البصري"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-duri",
+      "name_ar": "الدوري",
+      "vocalized_ar": "الدُّورِيّ",
+      "name_fr": "Ad-Doûrî",
+      "name_en": "Al-Dūrī",
+      "aliases_ar": [
+        "حفص الدوري",
+        "حفص بن عمر",
+        "أبو عمر"
+      ],
+      "source_pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "person-susi",
+      "name_ar": "السوسي",
+      "vocalized_ar": "السُّوسِيّ",
+      "name_fr": "As-Soûsî",
+      "name_en": "Al-Sūsī",
+      "aliases_ar": [
+        "صالح بن زياد",
+        "أبو شعيب"
+      ],
+      "source_pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "person-ibn-amir",
+      "name_ar": "ابن عامر",
+      "vocalized_ar": "اِبْن عَامِر",
+      "name_fr": "Ibn ʿÂmir",
+      "name_en": "Ibn ʿĀmir",
+      "aliases_ar": [
+        "ابن عامر الشامي",
+        "عبد الله بن عامر",
+        "أبو عمران",
+        "الشامي"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-hisham",
+      "name_ar": "هشام",
+      "vocalized_ar": "هِشَام",
+      "name_fr": "Hichâm",
+      "name_en": "Hishām",
+      "aliases_ar": [
+        "هشام بن عمار",
+        "أبو الوليد"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-ibn-dhakwan",
+      "name_ar": "ابن ذكوان",
+      "vocalized_ar": "اِبْن ذَكْوَان",
+      "name_fr": "Ibn Dhakwân",
+      "name_en": "Ibn Dhakwān",
+      "aliases_ar": [
+        "عبد الله بن أحمد بن بشير بن ذكوان",
+        "أبو عمرو"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-asim",
+      "name_ar": "عاصم",
+      "vocalized_ar": "عَاصِم",
+      "name_fr": "ʿÂṣim",
+      "name_en": "ʿĀṣim",
+      "aliases_ar": [
+        "عاصم الكوفي",
+        "عاصم بن أبي النجود",
+        "ابن بهدلة",
+        "أبو بكر"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-shuba",
+      "name_ar": "شعبة",
+      "vocalized_ar": "شُعْبَة",
+      "name_fr": "Chouʿbah",
+      "name_en": "Shuʿbah",
+      "aliases_ar": [
+        "شعبة بن عياش",
+        "أبو بكر"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-hafs",
+      "name_ar": "حفص",
+      "vocalized_ar": "حَفْص",
+      "name_fr": "Ḥafṣ",
+      "name_en": "Ḥafṣ",
+      "aliases_ar": [
+        "حفص بن سليمان",
+        "أبو عمرو"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-hamza",
+      "name_ar": "حمزة",
+      "vocalized_ar": "حَمْزَة",
+      "name_fr": "Ḥamzah",
+      "name_en": "Ḥamzah",
+      "aliases_ar": [
+        "حمزة الكوفي",
+        "حمزة بن حبيب",
+        "الزيات",
+        "أبو عمارة"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-khalaf",
+      "name_ar": "خلف",
+      "vocalized_ar": "خَلَف",
+      "name_fr": "Khalaf",
+      "name_en": "Khalaf",
+      "aliases_ar": [
+        "خلف بن هشام",
+        "خلف البزار",
+        "أبو محمد"
+      ],
+      "source_pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "person-khallad",
+      "name_ar": "خلاد",
+      "vocalized_ar": "خَلَّاد",
+      "name_fr": "Khallâd",
+      "name_en": "Khallād",
+      "aliases_ar": [
+        "خلاد بن خالد",
+        "أبو عيسى"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-kisai",
+      "name_ar": "الكسائي",
+      "vocalized_ar": "الْكِسَائِيّ",
+      "name_fr": "Al-Kisâʾî",
+      "name_en": "Al-Kisāʾī",
+      "aliases_ar": [
+        "الكسائي الكوفي",
+        "علي بن حمزة",
+        "أبو الحسن"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-abu-harith",
+      "name_ar": "أبو الحارث",
+      "vocalized_ar": "أَبُو الْحَارِث",
+      "name_fr": "Aboû al-Ḥârith",
+      "name_en": "Abū al-Ḥārith",
+      "aliases_ar": [
+        "أبي الحارث",
+        "أبا الحارث",
+        "الليث بن خلد"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-abu-jafar",
+      "name_ar": "أبو جعفر",
+      "vocalized_ar": "أَبُو جَعْفَر",
+      "name_fr": "Aboû Djaʿfar",
+      "name_en": "Abū Jaʿfar",
+      "aliases_ar": [
+        "أبو جعفر المدني",
+        "أبي جعفر",
+        "أبا جعفر",
+        "يزيد بن القعقاع"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-ibn-wardan",
+      "name_ar": "ابن وردان",
+      "vocalized_ar": "اِبْن وَرْدَان",
+      "name_fr": "Ibn Wardân",
+      "name_en": "Ibn Wardān",
+      "aliases_ar": [
+        "عيسى بن وردان",
+        "أبو الحارث"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-ibn-jammaz",
+      "name_ar": "ابن جماز",
+      "vocalized_ar": "اِبْن جَمَّاز",
+      "name_fr": "Ibn Djammâz",
+      "name_en": "Ibn Jammāz",
+      "aliases_ar": [
+        "سليمان بن مسلم بن جماز",
+        "أبو الربيع"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-yaqub",
+      "name_ar": "يعقوب",
+      "vocalized_ar": "يَعْقُوب",
+      "name_fr": "Yaʿqoûb",
+      "name_en": "Yaʿqūb",
+      "aliases_ar": [
+        "يعقوب البصري",
+        "يعقوب بن إسحاق",
+        "الحضرمي",
+        "أبو محمد"
+      ],
+      "source_pages": [
+        8
+      ]
+    },
+    {
+      "id": "person-ruways",
+      "name_ar": "رويس",
+      "vocalized_ar": "رُوَيْس",
+      "name_fr": "Rouways",
+      "name_en": "Ruways",
+      "aliases_ar": [
+        "محمد بن المتوكل",
+        "أبو عبد الله"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-rawh",
+      "name_ar": "روح",
+      "vocalized_ar": "رَوْح",
+      "name_fr": "Rawḥ",
+      "name_en": "Rawḥ",
+      "aliases_ar": [
+        "روح بن عبد المؤمن",
+        "أبو الحسن"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-ishaq",
+      "name_ar": "إسحاق",
+      "vocalized_ar": "إِسْحَاق",
+      "name_fr": "Isḥâq",
+      "name_en": "Isḥāq",
+      "aliases_ar": [
+        "إسحاق بن إبراهيم",
+        "الوراق",
+        "أبو يعقوب"
+      ],
+      "source_pages": [
+        9
+      ]
+    },
+    {
+      "id": "person-idris",
+      "name_ar": "إدريس",
+      "vocalized_ar": "إِدْرِيس",
+      "name_fr": "Idrîs",
+      "name_en": "Idrīs",
+      "aliases_ar": [
+        "إدريس بن عبد الكريم",
+        "الحداد",
+        "أبو الحسن"
+      ],
+      "source_pages": [
+        9
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "id": "nafi",
+      "person_id": "person-nafi",
+      "name_ar": "نافع",
+      "name_fr": "Nâfiʿ",
+      "name_en": "Nāfiʿ",
+      "source_pages": [
+        7
+      ],
+      "order": 1
+    },
+    {
+      "id": "ibn-kathir",
+      "person_id": "person-ibn-kathir",
+      "name_ar": "ابن كثير",
+      "name_fr": "Ibn Kathîr",
+      "name_en": "Ibn Kathīr",
+      "source_pages": [
+        8
+      ],
+      "order": 2
+    },
+    {
+      "id": "abu-amr",
+      "person_id": "person-abu-amr",
+      "name_ar": "أبو عمرو",
+      "name_fr": "Aboû ʿAmr",
+      "name_en": "Abū ʿAmr",
+      "source_pages": [
+        8
+      ],
+      "order": 3
+    },
+    {
+      "id": "ibn-amir",
+      "person_id": "person-ibn-amir",
+      "name_ar": "ابن عامر",
+      "name_fr": "Ibn ʿÂmir",
+      "name_en": "Ibn ʿĀmir",
+      "source_pages": [
+        8
+      ],
+      "order": 4
+    },
+    {
+      "id": "asim",
+      "person_id": "person-asim",
+      "name_ar": "عاصم",
+      "name_fr": "ʿÂṣim",
+      "name_en": "ʿĀṣim",
+      "source_pages": [
+        8
+      ],
+      "order": 5
+    },
+    {
+      "id": "hamza",
+      "person_id": "person-hamza",
+      "name_ar": "حمزة",
+      "name_fr": "Ḥamzah",
+      "name_en": "Ḥamzah",
+      "source_pages": [
+        8
+      ],
+      "order": 6
+    },
+    {
+      "id": "kisai",
+      "person_id": "person-kisai",
+      "name_ar": "الكسائي",
+      "name_fr": "Al-Kisâʾî",
+      "name_en": "Al-Kisāʾī",
+      "source_pages": [
+        8
+      ],
+      "order": 7
+    },
+    {
+      "id": "abu-jafar",
+      "person_id": "person-abu-jafar",
+      "name_ar": "أبو جعفر",
+      "name_fr": "Aboû Djaʿfar",
+      "name_en": "Abū Jaʿfar",
+      "source_pages": [
+        8
+      ],
+      "order": 8
+    },
+    {
+      "id": "yaqub",
+      "person_id": "person-yaqub",
+      "name_ar": "يعقوب",
+      "name_fr": "Yaʿqoûb",
+      "name_en": "Yaʿqūb",
+      "source_pages": [
+        8
+      ],
+      "order": 9
+    },
+    {
+      "id": "khalaf-al-ashir",
+      "person_id": "person-khalaf",
+      "name_ar": "خلف العاشر",
+      "name_fr": "Khalaf al-ʿÂchir",
+      "name_en": "Khalaf al-ʿĀshir",
+      "source_pages": [
+        8,
+        11
+      ],
+      "aliases_ar": [
+        "خلف في اختياره",
+        "خلف عن نفسه"
+      ],
+      "order": 10
+    }
+  ],
+  "narrations": [
+    {
+      "id": "qalun-an-nafi",
+      "person_id": "person-qalun",
+      "name_ar": "قالون",
+      "name_fr": "Qâloun",
+      "name_en": "Qālūn",
+      "source_pages": [
+        8
+      ],
+      "reading_id": "nafi",
+      "qualified_ar": "قالون عن نافع",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "warsh-an-nafi",
+      "person_id": "person-warsh",
+      "name_ar": "ورش",
+      "name_fr": "Warsh",
+      "name_en": "Warsh",
+      "source_pages": [
+        8
+      ],
+      "reading_id": "nafi",
+      "qualified_ar": "ورش عن نافع",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "bazzi-an-ibn-kathir",
+      "person_id": "person-bazzi",
+      "name_ar": "البزي",
+      "name_fr": "Al-Bazzî",
+      "name_en": "Al-Bazzī",
+      "source_pages": [
+        8
+      ],
+      "reading_id": "ibn-kathir",
+      "qualified_ar": "البزي عن ابن كثير",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "qunbul-an-ibn-kathir",
+      "person_id": "person-qunbul",
+      "name_ar": "قنبل",
+      "name_fr": "Qounboul",
+      "name_en": "Qunbul",
+      "source_pages": [
+        8
+      ],
+      "reading_id": "ibn-kathir",
+      "qualified_ar": "قنبل عن ابن كثير",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "duri-an-abu-amr",
+      "person_id": "person-duri",
+      "name_ar": "الدوري",
+      "name_fr": "Ad-Doûrî",
+      "name_en": "Al-Dūrī",
+      "source_pages": [
+        8
+      ],
+      "reading_id": "abu-amr",
+      "qualified_ar": "الدوري عن أبي عمرو",
+      "aliases_ar": [
+        "دوري أبي عمرو",
+        "دوري البصري"
+      ],
+      "order": 1
+    },
+    {
+      "id": "susi-an-abu-amr",
+      "person_id": "person-susi",
+      "name_ar": "السوسي",
+      "name_fr": "As-Soûsî",
+      "name_en": "Al-Sūsī",
+      "source_pages": [
+        8,
+        9
+      ],
+      "reading_id": "abu-amr",
+      "qualified_ar": "السوسي عن أبي عمرو",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "hisham-an-ibn-amir",
+      "person_id": "person-hisham",
+      "name_ar": "هشام",
+      "name_fr": "Hichâm",
+      "name_en": "Hishām",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "ibn-amir",
+      "qualified_ar": "هشام عن ابن عامر",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "ibn-dhakwan-an-ibn-amir",
+      "person_id": "person-ibn-dhakwan",
+      "name_ar": "ابن ذكوان",
+      "name_fr": "Ibn Dhakwân",
+      "name_en": "Ibn Dhakwān",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "ibn-amir",
+      "qualified_ar": "ابن ذكوان عن ابن عامر",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "shuba-an-asim",
+      "person_id": "person-shuba",
+      "name_ar": "شعبة",
+      "name_fr": "Chouʿbah",
+      "name_en": "Shuʿbah",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "asim",
+      "qualified_ar": "شعبة عن عاصم",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "hafs-an-asim",
+      "person_id": "person-hafs",
+      "name_ar": "حفص",
+      "name_fr": "Ḥafṣ",
+      "name_en": "Ḥafṣ",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "asim",
+      "qualified_ar": "حفص عن عاصم",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "khalaf-an-hamza",
+      "person_id": "person-khalaf",
+      "name_ar": "خلف",
+      "name_fr": "Khalaf",
+      "name_en": "Khalaf",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "hamza",
+      "qualified_ar": "خلف عن حمزة",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "khallad-an-hamza",
+      "person_id": "person-khallad",
+      "name_ar": "خلاد",
+      "name_fr": "Khallâd",
+      "name_en": "Khallād",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "hamza",
+      "qualified_ar": "خلاد عن حمزة",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "abu-harith-an-kisai",
+      "person_id": "person-abu-harith",
+      "name_ar": "أبو الحارث",
+      "name_fr": "Aboû al-Ḥârith",
+      "name_en": "Abū al-Ḥārith",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "kisai",
+      "qualified_ar": "أبو الحارث عن الكسائي",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "duri-an-kisai",
+      "person_id": "person-duri",
+      "name_ar": "الدوري",
+      "name_fr": "Ad-Doûrî",
+      "name_en": "Al-Dūrī",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "kisai",
+      "qualified_ar": "الدوري عن الكسائي",
+      "aliases_ar": [
+        "دوري الكسائي"
+      ],
+      "order": 2
+    },
+    {
+      "id": "ibn-wardan-an-abu-jafar",
+      "person_id": "person-ibn-wardan",
+      "name_ar": "ابن وردان",
+      "name_fr": "Ibn Wardân",
+      "name_en": "Ibn Wardān",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "abu-jafar",
+      "qualified_ar": "ابن وردان عن أبي جعفر",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "ibn-jammaz-an-abu-jafar",
+      "person_id": "person-ibn-jammaz",
+      "name_ar": "ابن جماز",
+      "name_fr": "Ibn Djammâz",
+      "name_en": "Ibn Jammāz",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "abu-jafar",
+      "qualified_ar": "ابن جماز عن أبي جعفر",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "ruways-an-yaqub",
+      "person_id": "person-ruways",
+      "name_ar": "رويس",
+      "name_fr": "Rouways",
+      "name_en": "Ruways",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "yaqub",
+      "qualified_ar": "رويس عن يعقوب",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "rawh-an-yaqub",
+      "person_id": "person-rawh",
+      "name_ar": "روح",
+      "name_fr": "Rawḥ",
+      "name_en": "Rawḥ",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "yaqub",
+      "qualified_ar": "روح عن يعقوب",
+      "aliases_ar": [],
+      "order": 2
+    },
+    {
+      "id": "ishaq-an-khalaf",
+      "person_id": "person-ishaq",
+      "name_ar": "إسحاق",
+      "name_fr": "Isḥâq",
+      "name_en": "Isḥāq",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "khalaf-al-ashir",
+      "qualified_ar": "إسحاق عن خلف العاشر",
+      "aliases_ar": [],
+      "order": 1
+    },
+    {
+      "id": "idris-an-khalaf",
+      "person_id": "person-idris",
+      "name_ar": "إدريس",
+      "name_fr": "Idrîs",
+      "name_en": "Idrīs",
+      "source_pages": [
+        9
+      ],
+      "reading_id": "khalaf-al-ashir",
+      "qualified_ar": "إدريس عن خلف العاشر",
+      "aliases_ar": [],
+      "order": 2
+    }
+  ],
+  "transmission_paths": [
+    {
+      "id": "budur-path-abu-nashit",
+      "narration_id": "qalun-an-nafi",
+      "name_ar": "أبو نشيط",
+      "via_ar": [],
+      "source_page": 9
+    },
+    {
+      "id": "budur-path-azraq",
+      "narration_id": "warsh-an-nafi",
+      "name_ar": "الأزرق",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-abu-rabia",
+      "narration_id": "bazzi-an-ibn-kathir",
+      "name_ar": "أبو ربيعة",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-ibn-mujahid",
+      "narration_id": "qunbul-an-ibn-kathir",
+      "name_ar": "ابن مجاهد",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-abu-zaraa",
+      "narration_id": "duri-an-abu-amr",
+      "name_ar": "أبو الزعراء",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-musa-ibn-jarir",
+      "narration_id": "susi-an-abu-amr",
+      "name_ar": "موسى بن جرير",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-hulwani",
+      "narration_id": "hisham-an-ibn-amir",
+      "name_ar": "الحلواني",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-akhfash",
+      "narration_id": "ibn-dhakwan-an-ibn-amir",
+      "name_ar": "الأخفش",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-yahya-ibn-adam",
+      "narration_id": "shuba-an-asim",
+      "name_ar": "يحيى بن آدم",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-ubayd-ibn-sabbah",
+      "narration_id": "hafs-an-asim",
+      "name_ar": "عبيد بن الصباح",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-ibn-buyan",
+      "narration_id": "khalaf-an-hamza",
+      "name_ar": "ابن بويان",
+      "via_ar": [
+        "إدريس الحداد"
+      ],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-ibn-shadhan",
+      "narration_id": "khallad-an-hamza",
+      "name_ar": "محمد بن شاذان",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-muhammad-ibn-yahya",
+      "narration_id": "abu-harith-an-kisai",
+      "name_ar": "محمد بن يحيى البغدادي",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-nasibi",
+      "narration_id": "duri-an-kisai",
+      "name_ar": "جعفر بن محمد النصيبي",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-fadl-ibn-shadhan",
+      "narration_id": "ibn-wardan-an-abu-jafar",
+      "name_ar": "الفضل بن شاذان",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-abu-ayyub",
+      "narration_id": "ibn-jammaz-an-abu-jafar",
+      "name_ar": "أبو أيوب الهاشمي",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-nakhkhas",
+      "narration_id": "ruways-an-yaqub",
+      "name_ar": "النخاس",
+      "via_ar": [
+        "التمار"
+      ],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-ibn-wahb",
+      "narration_id": "rawh-an-yaqub",
+      "name_ar": "محمد بن وهب الثقفي",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-susanjirdi",
+      "narration_id": "ishaq-an-khalaf",
+      "name_ar": "السوسنجردي",
+      "via_ar": [
+        "ابن أبي عمر النقاش"
+      ],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-muttawwi",
+      "narration_id": "idris-an-khalaf",
+      "name_ar": "المطوعي",
+      "via_ar": [],
+      "source_page": 10
+    },
+    {
+      "id": "budur-path-qatii",
+      "narration_id": "idris-an-khalaf",
+      "name_ar": "القطيعي",
+      "via_ar": [],
+      "source_page": 10
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "version": "0.3.0",
+  "origin": "project",
+  "categories": [
+    {
+      "id": "basmala",
+      "parent": null,
+      "ar": "البسملة",
+      "fr": "Basmalah"
+    },
+    {
+      "id": "madd",
+      "parent": null,
+      "ar": "المد والقصر",
+      "fr": "Allongements"
+    },
+    {
+      "id": "farsh",
+      "parent": null,
+      "ar": "فرش الحروف",
+      "fr": "Variantes ponctuelles"
+    },
+    {
+      "id": "ra",
+      "parent": null,
+      "ar": "الراء",
+      "fr": "Rāʾ"
+    },
+    {
+      "id": "ha",
+      "parent": null,
+      "ar": "الهاء",
+      "fr": "Hāʾ"
+    },
+    {
+      "id": "mim",
+      "parent": null,
+      "ar": "ميم الجمع",
+      "fr": "Mīm du pluriel"
+    },
+    {
+      "id": "sakt",
+      "parent": null,
+      "ar": "السكت",
+      "fr": "Sakt"
+    },
+    {
+      "id": "hamza",
+      "parent": null,
+      "ar": "الهمز",
+      "fr": "Hamza"
+    },
+    {
+      "id": "lam",
+      "parent": null,
+      "ar": "اللام",
+      "fr": "Lām"
+    },
+    {
+      "id": "imala",
+      "parent": null,
+      "ar": "الإمالة والتقليل",
+      "fr": "Imālah et taqlīl"
+    },
+    {
+      "id": "idgham",
+      "parent": null,
+      "ar": "الإدغام",
+      "fr": "Assimilation"
+    },
+    {
+      "id": "basmala.transition",
+      "parent": "basmala",
+      "ar": "بين السورتين",
+      "fr": "Entre deux sourates"
+    },
+    {
+      "id": "basmala.baraa",
+      "parent": "basmala",
+      "ar": "أول براءة",
+      "fr": "Entrée dans Barāʾah"
+    },
+    {
+      "id": "madd.arid",
+      "parent": "madd",
+      "ar": "العارض للسكون",
+      "fr": "Arrêt et sukūn occasionnel"
+    },
+    {
+      "id": "farsh.alif",
+      "parent": "farsh",
+      "ar": "إثبات الألف وحذفها",
+      "fr": "Présence de l’alif"
+    },
+    {
+      "id": "farsh.sad",
+      "parent": "farsh",
+      "ar": "الصاد",
+      "fr": "Prononciation du ṣād"
+    },
+    {
+      "id": "ra.tafkhim",
+      "parent": "ra",
+      "ar": "تفخيم الراء",
+      "fr": "Emphase du rāʾ"
+    },
+    {
+      "id": "ha.vowel",
+      "parent": "ha",
+      "ar": "حركة الهاء",
+      "fr": "Voyelle du hāʾ"
+    },
+    {
+      "id": "mim.sila",
+      "parent": "mim",
+      "ar": "صلة الميم",
+      "fr": "Ṣilah du mīm"
+    },
+    {
+      "id": "madd.lazim",
+      "parent": "madd",
+      "ar": "اللازم",
+      "fr": "Madd lāzim"
+    },
+    {
+      "id": "sakt.letters",
+      "parent": "sakt",
+      "ar": "الحروف المقطعة",
+      "fr": "Lettres isolées"
+    },
+    {
+      "id": "ha.sila",
+      "parent": "ha",
+      "ar": "صلة الهاء",
+      "fr": "Ṣilah du hāʾ"
+    },
+    {
+      "id": "hamza.single",
+      "parent": "hamza",
+      "ar": "الهمز المفرد",
+      "fr": "Hamza isolée"
+    },
+    {
+      "id": "lam.taghliz",
+      "parent": "lam",
+      "ar": "تغليظ اللام",
+      "fr": "Emphase du lām"
+    },
+    {
+      "id": "madd.munfasil",
+      "parent": "madd",
+      "ar": "المنفصل",
+      "fr": "Madd munfaṣil"
+    },
+    {
+      "id": "sakt.article",
+      "parent": "sakt",
+      "ar": "لام التعريف",
+      "fr": "Lām de l’article"
+    },
+    {
+      "id": "hamza.naql",
+      "parent": "hamza",
+      "ar": "النقل",
+      "fr": "Transfert de voyelle"
+    },
+    {
+      "id": "madd.badal",
+      "parent": "madd",
+      "ar": "البدل",
+      "fr": "Madd badal"
+    },
+    {
+      "id": "ra.tarqiq",
+      "parent": "ra",
+      "ar": "ترقيق الراء",
+      "fr": "Amincissement du rāʾ"
+    },
+    {
+      "id": "imala.ta",
+      "parent": "imala",
+      "ar": "هاء التأنيث",
+      "fr": "Arrêt sur le féminin"
+    },
+    {
+      "id": "hamza.waqf",
+      "parent": "hamza",
+      "ar": "وقف حمزة",
+      "fr": "Arrêt de Ḥamzah"
+    },
+    {
+      "id": "hamza.double",
+      "parent": "hamza",
+      "ar": "الهمزتان من كلمة",
+      "fr": "Deux hamzas dans un mot"
+    },
+    {
+      "id": "sakt.mim",
+      "parent": "sakt",
+      "ar": "ميم الجمع",
+      "fr": "Sakt sur le mīm"
+    },
+    {
+      "id": "idgham.ghunna",
+      "parent": "idgham",
+      "ar": "الغنة",
+      "fr": "Nasalisation"
+    },
+    {
+      "id": "farsh.morphology",
+      "parent": "farsh",
+      "ar": "صيغة الفعل",
+      "fr": "Morphologie verbale"
+    },
+    {
+      "id": "hamza.separated",
+      "parent": "hamza",
+      "ar": "الساكن المفصول",
+      "fr": "Consonne finale devant hamza"
+    },
+    {
+      "id": "idgham.kabir",
+      "parent": "idgham",
+      "ar": "الكبير",
+      "fr": "Idghām kabīr"
+    },
+    {
+      "id": "imala.huda",
+      "parent": "imala",
+      "ar": "هدى",
+      "fr": "Hudā"
+    },
+    {
+      "id": "imala.nas",
+      "parent": "imala",
+      "ar": "الناس",
+      "fr": "An-nās"
+    },
+    {
+      "id": "imala.absar",
+      "parent": "imala",
+      "ar": "أبصارهم",
+      "fr": "Abṣārihim"
+    },
+    {
+      "id": "imala.zada",
+      "parent": "imala",
+      "ar": "فزادهم",
+      "fr": "Fa-zādahum"
+    },
+    {
+      "id": "structure",
+      "parent": null,
+      "ar": "بنية الكتاب",
+      "fr": "Structure du livre"
+    },
+    {
+      "id": "structure.rub_end",
+      "parent": "structure",
+      "ar": "نهاية الربع",
+      "fr": "Fin d’un quart"
+    },
+    {
+      "id": "farsh.vowel",
+      "parent": "farsh",
+      "ar": "حركة الحرف",
+      "fr": "Voyelle du mot"
+    },
+    {
+      "id": "hamza.double.words",
+      "parent": "hamza.double",
+      "ar": "الهمزتان من كلمتين",
+      "fr": "Deux hamzah sur deux mots"
+    },
+    {
+      "id": "madd.lin",
+      "parent": "madd",
+      "ar": "مد اللين",
+      "fr": "Madd al-līn"
+    },
+    {
+      "id": "sakt.shay",
+      "parent": "sakt",
+      "ar": "السكت على شيء",
+      "fr": "Sakt dans shayʾ"
+    },
+    {
+      "id": "imala.kafirin",
+      "parent": "imala",
+      "ar": "إمالة الكافرين",
+      "fr": "Imālah dans al-kāfirīn"
+    },
+    {
+      "id": "imala.shaa",
+      "parent": "imala",
+      "ar": "إمالة شاء",
+      "fr": "Imālah dans shāʾa"
+    },
+    {
+      "id": "imala.duri",
+      "parent": "imala",
+      "ar": "إمالة الدوري عن الكسائي",
+      "fr": "Imālah d’ad-Dūrī d’après al-Kisāʾī"
+    },
+    {
+      "id": "idgham.saghir",
+      "parent": "idgham",
+      "ar": "الإدغام الصغير",
+      "fr": "Petit idghām"
+    },
+    {
+      "id": "madd.muttasil",
+      "parent": "madd",
+      "ar": "المد المتصل",
+      "fr": "Madd muttaṣil"
+    },
+    {
+      "id": "ha.sakt",
+      "parent": "ha",
+      "ar": "هاء السكت",
+      "fr": "Hāʾ de pause"
+    },
+    {
+      "id": "ya",
+      "parent": null,
+      "ar": "الياء",
+      "fr": "Yāʾ"
+    },
+    {
+      "id": "ya.idafa",
+      "parent": "ya",
+      "ar": "ياء الإضافة",
+      "fr": "Yāʾ d’annexion"
+    },
+    {
+      "id": "ya.zawaid",
+      "parent": "ya",
+      "ar": "ياءات الزوائد",
+      "fr": "Yāʾ supplémentaires"
+    },
+    {
+      "id": "imala.dhat_ya",
+      "parent": "imala",
+      "ar": "ذوات الياء",
+      "fr": "Alifs d’origine yāʾ"
+    },
+    {
+      "id": "imala.nar",
+      "parent": "imala",
+      "ar": "إمالة النار",
+      "fr": "Imālah de an-nār"
+    },
+    {
+      "id": "imala.exclusion",
+      "parent": "imala",
+      "ar": "نفي الإمالة والتقليل",
+      "fr": "Exclusion de l’imālah et du taqlīl"
+    },
+    {
+      "id": "ikhfa",
+      "parent": null,
+      "ar": "الإخفاء",
+      "fr": "Ikhfāʾ"
+    },
+    {
+      "id": "ikhfa.ghunna",
+      "parent": "ikhfa",
+      "ar": "الإخفاء مع الغنة",
+      "fr": "Ikhfāʾ avec ghunnah"
+    }
+  ]
+}

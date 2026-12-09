@@ -1,0 +1,171 @@
+{
+  "version": "0.1.0",
+  "usage": "display_only",
+  "validation_status": "extracted",
+  "schemes": {
+    "shatibiyya": {
+      "name_ar": "الشاطبية",
+      "source_url": "https://alshatibiyyah.com/symbols",
+      "locator": "1",
+      "accessed": "2026-12-09"
+    },
+    "durra": {
+      "name_ar": "الدرة المضية",
+      "source_url": "https://www.taibahu.edu.sa/sites/default/files/2025-07/iss38paper%20%2899%29-3.pdf#page=16",
+      "locator": "ثانياً: رموز القراء والرواة، الدرة المضية",
+      "accessed": "2026-12-09"
+    }
+  },
+  "symbols": [
+    {
+      "scheme": "shatibiyya",
+      "role_id": "nafi",
+      "symbol": "أ"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "qalun-an-nafi",
+      "symbol": "ب"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "warsh-an-nafi",
+      "symbol": "ج"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "ibn-kathir",
+      "symbol": "د"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "bazzi-an-ibn-kathir",
+      "symbol": "ه"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "qunbul-an-ibn-kathir",
+      "symbol": "ز"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "abu-amr",
+      "symbol": "ح"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "duri-an-abu-amr",
+      "symbol": "ط"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "susi-an-abu-amr",
+      "symbol": "ي"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "ibn-amir",
+      "symbol": "ك"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "hisham-an-ibn-amir",
+      "symbol": "ل"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "ibn-dhakwan-an-ibn-amir",
+      "symbol": "م"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "asim",
+      "symbol": "ن"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "shuba-an-asim",
+      "symbol": "ص"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "hafs-an-asim",
+      "symbol": "ع"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "hamza",
+      "symbol": "ف"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "khalaf-an-hamza",
+      "symbol": "ض"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "khallad-an-hamza",
+      "symbol": "ق"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "kisai",
+      "symbol": "ر"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "abu-harith-an-kisai",
+      "symbol": "س"
+    },
+    {
+      "scheme": "shatibiyya",
+      "role_id": "duri-an-kisai",
+      "symbol": "ت"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "abu-jafar",
+      "symbol": "أ"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "ibn-wardan-an-abu-jafar",
+      "symbol": "ب"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "ibn-jammaz-an-abu-jafar",
+      "symbol": "ج"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "yaqub",
+      "symbol": "ح"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "ruways-an-yaqub",
+      "symbol": "ط"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "rawh-an-yaqub",
+      "symbol": "ي"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "khalaf-al-ashir",
+      "symbol": "ف"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "ishaq-an-khalaf",
+      "symbol": "ض"
+    },
+    {
+      "scheme": "durra",
+      "role_id": "idris-an-khalaf",
+      "symbol": "ق"
+    }
+  ]
+}
