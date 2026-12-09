@@ -20,3 +20,7 @@ Les [contrôles](../reports/qa.md) et les [mesures de couverture](../reports/cov
 ## 9 décembre 2026 · Pilote 0.2.1
 
 Le deuxième quart a été restauré dans un dossier séparé et rapproché de l’archive QUL privée. Le lot 0007 a été comparé aux 13 fiches de préparation. L’écart attendu de contexte sur b7-bi-illa est conservé. Le commit ab40a03 contient les lots du deuxième quart. Le lot 0009 comprend 30 notices structurées et 18 entrées d’inventaires. Les quatre sous-lots ont été relus avec 135 cas de référence et une matrice indépendante de 18 entrées. Les 214 clés lexicales du nouveau périmètre sont issues du fichier privé. Voir les [contrôles](../reports/qa.md) et la [couverture](../reports/coverage.md).
+
+## 9 décembre 2026 · Pilote 0.2.2
+
+Le quatrième quart ajoute 320 clés lexicales. Les lots 0010a à 0010d contiennent respectivement 10, 12, 13 et 17 fiches. Les passages et les inventaires ont fait l’objet de deux contrôles séparés. Les pages 33 à 35 de l’imprimé ont été rapprochées de la transcription. La correction n° 2 du supplément est indexée séparément. La base reste en attente de relecture humaine. [Mesures](../reports/coverage.md) · [Contrôles](../reports/qa.md).
