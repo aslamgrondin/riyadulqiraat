@@ -1,0 +1,202 @@
+{
+  "book_id": "budur-al-qadi",
+  "edition_id": "budur-1981",
+  "version": "0.1.0",
+  "status": "extracted",
+  "verified_by_human": false,
+  "source_url": "https://quranpedia.app/books/b57/s1.html",
+  "conventions": [
+    {
+      "id": "budur-order",
+      "scope": "rub",
+      "locator": "ج 1، ص 5",
+      "pages": [
+        5
+      ],
+      "description_fr": "Les divergences sont exposées par quart dans l’ordre des mots, uṣūl et farsh ensemble. Repérer le terme final annoncé.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-boundaries",
+      "scope": "rub",
+      "locator": "ج 1، ص 6",
+      "pages": [
+        6
+      ],
+      "description_fr": "Prendre les fins de quart du muṣḥaf égyptien amīrī suivi par l’auteur. Vérifier la dernière expression avant de segmenter.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-imala",
+      "scope": "mumal",
+      "locator": "ج 1، ص 5",
+      "pages": [
+        5
+      ],
+      "description_fr": "Relier les occurrences que l’auteur regroupe. Séparer inclinaison forte et taqlīl, puis distinguer variantes fixes et alternatives.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-minor-idgham",
+      "scope": "mudgham-small",
+      "locator": "ج 1، ص 5",
+      "pages": [
+        5
+      ],
+      "description_fr": "Distinguer les attributions respectives de l’iẓhār et de l’idghām.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-major-idgham",
+      "scope": "mudgham-large",
+      "locator": "ج 1، ص 5",
+      "pages": [
+        5
+      ],
+      "description_fr": "La liste peut omettre le nom d’al-Sūsī après le premier quart. Une résolution par convention reste implicite. Vérifier les accords additionnels.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-rules",
+      "scope": "usul",
+      "locator": "ج 1، ص 5–6",
+      "pages": [
+        5,
+        6
+      ],
+      "description_fr": "Les principes apparaissent notamment à la première occurrence. Le silence local ne vaut pas absence de divergence.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-inventory",
+      "scope": "rub",
+      "locator": "ج 1، ص 6",
+      "pages": [
+        6
+      ],
+      "description_fr": "Contrôler les pronoms en hāʾ et les deux classes de yāʾ mentionnées dans le programme, en plus des sections finales.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-waqf-hamz",
+      "scope": "waqf",
+      "locator": "ج 1، ص 6",
+      "pages": [
+        6
+      ],
+      "description_fr": "Pour Ḥamza et Hishām, distinguer la description détaillée de l’arrêt sur hamza des renvois abrégés lors des répétitions.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-shorthand",
+      "scope": "rub",
+      "locator": "ج 1، ص 6",
+      "pages": [
+        6
+      ],
+      "description_fr": "Les expressions de renvoi abrégées n’établissent à elles seules ni accord ni extension universelle.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-pedagogy",
+      "scope": "introduction",
+      "locator": "ج 1، ص 7",
+      "pages": [
+        7
+      ],
+      "description_fr": "Les exemples des principes restent illustratifs. Le passage biographique signale une adaptation du Taḥbīr.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-persons",
+      "scope": "biography",
+      "locator": "ج 1، ص 7–9",
+      "pages": [
+        7,
+        9
+      ],
+      "description_fr": "Garder séparées les identités historiques et les fonctions de transmission.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-paths",
+      "scope": "transmission",
+      "locator": "ج 1، ص 9–10",
+      "pages": [
+        9,
+        10
+      ],
+      "description_fr": "Conserver les intermédiaires nommés et les deux branches mentionnées pour Idrīs. Ne pas étendre le répertoire à toutes les voies possibles.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-level",
+      "scope": "transmission",
+      "locator": "ج 1، ص 10–11",
+      "pages": [
+        10,
+        11
+      ],
+      "description_fr": "Conserver la distinction entre lecture de l’imam, transmission du rapporteur, voie en aval et simple possibilité. Un choix parfois appelé wajh peut relever des voies.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-groups",
+      "scope": "author_terminology",
+      "locator": "ج 1، ص 11",
+      "pages": [
+        11
+      ],
+      "description_fr": "Cinq groupes sont définis. Consulter registry/reader_groups.json.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-khalaf",
+      "scope": "author_terminology",
+      "locator": "ج 1، ص 11",
+      "pages": [
+        11
+      ],
+      "description_fr": "L’accord de Khalaf avec Ḥamza permet l’omission de la qualification de dixième imam. La divergence est qualifiée. Sa fonction de rapporteur est explicitée par la relation à Ḥamza.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-duri",
+      "scope": "author_terminology",
+      "locator": "ج 1، ص 11",
+      "pages": [
+        11
+      ],
+      "description_fr": "Al-Dūrī coordonné à al-Baṣrī désigne le rapporteur d’al-Kisāʾī. Une réserve de khulf interne à al-Baṣrī concerne le rapporteur d’Abū ʿAmr. Laisser les autres cas ambigus ouverts.",
+      "status": "extracted",
+      "authorial_prose": false
+    },
+    {
+      "id": "budur-pronoun",
+      "scope": "mudgham-agreement",
+      "locator": "ج 1، ص 11",
+      "pages": [
+        11
+      ],
+      "description_fr": "Dans la formule d’accord du chapitre de l’idghām, l’antécédent est al-Sūsī. Ne pas généraliser à d’autres contextes.",
+      "status": "extracted",
+      "authorial_prose": false
+    }
+  ],
+  "author_letter_code_table_found_in_introduction": false
+}
