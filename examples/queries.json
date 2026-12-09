@@ -1,0 +1,691 @@
+[
+  {
+    "request": {
+      "word": "1:4:1",
+      "reader": "hafs-an-asim"
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b2-malik",
+          "variant_id": "b2-malik.v1",
+          "reader": "hafs-an-asim",
+          "mention_id": "b2-malik.m1",
+          "kind": "explicit_named",
+          "words": [
+            "1:4:1"
+          ],
+          "topic": "مالك يوم الدين",
+          "category": "farsh.alif",
+          "context": "both",
+          "ops": [
+            "alif.plus"
+          ],
+          "facets": {},
+          "page": 15,
+          "ref": null,
+          "ar": "مَالِكِ",
+          "fr": "Avec alif prononcé après le mīm.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ع"
+          },
+          "note": null,
+          "issue": null,
+          "locator": "Alif prononcé après le mīm, puis complément des dix lectures.",
+          "source_url": "https://quranpedia.app/books/b57/s2.html"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "word": "2:6:6",
+      "category": "hamza.double",
+      "all": [
+        "tahqiq.1",
+        "tashil.2"
+      ],
+      "not": [
+        "idkhal"
+      ]
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b4-andhartahum",
+          "variant_id": "b4-andhartahum.v2",
+          "reader": "bazzi-an-ibn-kathir",
+          "mention_id": "b4-andhartahum.m4",
+          "kind": "explicit_named",
+          "words": [
+            "2:6:6"
+          ],
+          "topic": "ءأنذرتهم",
+          "category": "hamza.double",
+          "context": "wasl",
+          "ops": [
+            "tahqiq.1",
+            "tashil.2"
+          ],
+          "facets": {
+            "insertion": false
+          },
+          "page": 20,
+          "ref": null,
+          "ar": "تحقيق الأولى وتسهيل الثانية بلا إدخال",
+          "fr": "Première hamza réalisée, seconde facilitée sans insertion.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ه"
+          },
+          "note": "La réalisation de la première hamza se déduit de l’analyse de la seconde et de l’insertion. Le waqf de Ḥamza est traité séparément. La catégorie ne décrit pas le mīm précédent.",
+          "issue": null,
+          "locator": "Les deux hamzas, après la voyelle du hāʾ. La précision sur l’insertion figure à la fin de la notice.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-andhartahum",
+          "variant_id": "b4-andhartahum.v2",
+          "reader": "qunbul-an-ibn-kathir",
+          "mention_id": "b4-andhartahum.m4",
+          "kind": "explicit_named",
+          "words": [
+            "2:6:6"
+          ],
+          "topic": "ءأنذرتهم",
+          "category": "hamza.double",
+          "context": "wasl",
+          "ops": [
+            "tahqiq.1",
+            "tashil.2"
+          ],
+          "facets": {
+            "insertion": false
+          },
+          "page": 20,
+          "ref": null,
+          "ar": "تحقيق الأولى وتسهيل الثانية بلا إدخال",
+          "fr": "Première hamza réalisée, seconde facilitée sans insertion.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ز"
+          },
+          "note": "La réalisation de la première hamza se déduit de l’analyse de la seconde et de l’insertion. Le waqf de Ḥamza est traité séparément. La catégorie ne décrit pas le mīm précédent.",
+          "issue": null,
+          "locator": "Les deux hamzas, après la voyelle du hāʾ. La précision sur l’insertion figure à la fin de la notice.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-andhartahum",
+          "variant_id": "b4-andhartahum.v2",
+          "reader": "ruways-an-yaqub",
+          "mention_id": "b4-andhartahum.m5",
+          "kind": "explicit_named",
+          "words": [
+            "2:6:6"
+          ],
+          "topic": "ءأنذرتهم",
+          "category": "hamza.double",
+          "context": "wasl",
+          "ops": [
+            "tahqiq.1",
+            "tashil.2"
+          ],
+          "facets": {
+            "insertion": false
+          },
+          "page": 20,
+          "ref": null,
+          "ar": "تحقيق الأولى وتسهيل الثانية بلا إدخال",
+          "fr": "Première hamza réalisée, seconde facilitée sans insertion.",
+          "display": {
+            "scheme": "durra",
+            "symbol": "ط"
+          },
+          "note": "La réalisation de la première hamza se déduit de l’analyse de la seconde et de l’insertion. Le waqf de Ḥamza est traité séparément. La catégorie ne décrit pas le mīm précédent.",
+          "issue": null,
+          "locator": "Les deux hamzas, après la voyelle du hāʾ. La précision sur l’insertion figure à la fin de la notice.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-andhartahum",
+          "variant_id": "b4-andhartahum.v3",
+          "reader": "warsh-an-nafi",
+          "mention_id": "b4-andhartahum.m6",
+          "kind": "explicit_named",
+          "words": [
+            "2:6:6"
+          ],
+          "topic": "ءأنذرتهم",
+          "category": "hamza.double",
+          "context": "wasl",
+          "ops": [
+            "tahqiq.1",
+            "tashil.2"
+          ],
+          "facets": {
+            "insertion": false,
+            "khulf": true
+          },
+          "page": 20,
+          "ref": null,
+          "ar": "تحقيق الأولى وتسهيل الثانية بلا إدخال",
+          "fr": "Warsh peut faciliter la seconde hamza sans insertion.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ج"
+          },
+          "note": "La réalisation de la première hamza se déduit de l’analyse de la seconde et de l’insertion. Le waqf de Ḥamza est traité séparément. La catégorie ne décrit pas le mīm précédent.",
+          "issue": null,
+          "locator": "Les deux hamzas, après la voyelle du hāʾ. La précision sur l’insertion figure à la fin de la notice.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "word": "2:4:10",
+      "context": "wasl",
+      "facets": {
+        "khulf": true
+      },
+      "all": [
+        "sakt"
+      ]
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b3-akhira",
+          "variant_id": "b3-akhira.v2",
+          "reader": "khallad-an-hamza",
+          "mention_id": "b3-akhira.m2",
+          "kind": "explicit_named",
+          "words": [
+            "2:4:10"
+          ],
+          "topic": "وبالآخرة",
+          "category": "sakt.article",
+          "context": "wasl",
+          "ops": [
+            "sakt"
+          ],
+          "facets": {
+            "khulf": true
+          },
+          "page": 19,
+          "ref": null,
+          "ar": "السكت",
+          "fr": "Sakt possible en liaison chez Khallād.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ق"
+          },
+          "note": "Le taḥqīq sans sakt à l’arrêt est exclu ici pour les deux transmissions de Ḥamzah.",
+          "issue": null,
+          "locator": "Sakt sur le lām de l’article chez les deux transmetteurs de Ḥamzah.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "word": "1:7:1",
+      "reader": "khallad-an-hamza",
+      "category": "farsh"
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b2-sirat1",
+          "variant_id": "b2-sirat1.v3",
+          "reader": "khallad-an-hamza",
+          "mention_id": "b2-sirat1.m4",
+          "kind": "contextual_complement",
+          "words": [
+            "1:7:1"
+          ],
+          "topic": "صراط",
+          "category": "farsh.sad",
+          "context": "both",
+          "ops": [
+            "sad"
+          ],
+          "facets": {},
+          "page": 15,
+          "ref": null,
+          "ar": "صاد خالصة",
+          "fr": "Ṣād pur.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ق"
+          },
+          "note": "La limitation au premier cas replace ici Khallād dans le complément.",
+          "issue": null,
+          "locator": "Paire avec et sans article, exception de Khallād limitée à la première occurrence.",
+          "source_url": "https://quranpedia.app/books/b57/s2.html"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "word": "2:6:6",
+      "reader": "warsh-an-nafi",
+      "category": "hamza.double",
+      "any": [
+        "tashil.2",
+        "ibdal.2"
+      ]
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b4-andhartahum",
+          "variant_id": "b4-andhartahum.v3",
+          "reader": "warsh-an-nafi",
+          "mention_id": "b4-andhartahum.m6",
+          "kind": "explicit_named",
+          "words": [
+            "2:6:6"
+          ],
+          "topic": "ءأنذرتهم",
+          "category": "hamza.double",
+          "context": "wasl",
+          "ops": [
+            "tahqiq.1",
+            "tashil.2"
+          ],
+          "facets": {
+            "insertion": false,
+            "khulf": true
+          },
+          "page": 20,
+          "ref": null,
+          "ar": "تحقيق الأولى وتسهيل الثانية بلا إدخال",
+          "fr": "Warsh peut faciliter la seconde hamza sans insertion.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ج"
+          },
+          "note": "La réalisation de la première hamza se déduit de l’analyse de la seconde et de l’insertion. Le waqf de Ḥamza est traité séparément. La catégorie ne décrit pas le mīm précédent.",
+          "issue": null,
+          "locator": "Les deux hamzas, après la voyelle du hāʾ. La précision sur l’insertion figure à la fin de la notice.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-andhartahum",
+          "variant_id": "b4-andhartahum.v4",
+          "reader": "warsh-an-nafi",
+          "mention_id": "b4-andhartahum.m6",
+          "kind": "explicit_named",
+          "words": [
+            "2:6:6"
+          ],
+          "topic": "ءأنذرتهم",
+          "category": "hamza.double",
+          "context": "wasl",
+          "ops": [
+            "tahqiq.1",
+            "ibdal.2",
+            "ishba"
+          ],
+          "facets": {
+            "insertion": false,
+            "khulf": true,
+            "harakat": 6
+          },
+          "page": 20,
+          "ref": null,
+          "ar": "تحقيق الأولى وإبدال الثانية ألفا مع الإشباع",
+          "fr": "Warsh peut remplacer la seconde hamza par un alif allongé de six temps devant le nūn sākin.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ج"
+          },
+          "note": "La réalisation de la première hamza se déduit de l’analyse de la seconde et de l’insertion. Le waqf de Ḥamza est traité séparément. La catégorie ne décrit pas le mīm précédent.",
+          "issue": null,
+          "locator": "Les deux hamzas, après la voyelle du hāʾ. La précision sur l’insertion figure à la fin de la notice.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "boundary": [
+        8,
+        9
+      ],
+      "reader": "hafs-an-asim"
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b2-baraa",
+          "variant_id": "b2-baraa.v1",
+          "reader": "hafs-an-asim",
+          "mention_id": "b2-baraa.m1",
+          "kind": "collective",
+          "words": [],
+          "topic": "الأنفال والتوبة",
+          "category": "basmala.baraa",
+          "context": "transition",
+          "ops": [
+            "waqf"
+          ],
+          "facets": {},
+          "page": 14,
+          "ref": null,
+          "ar": "وقف مع التنفس",
+          "fr": "Arrêt avec reprise du souffle, sans basmalah.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ع"
+          },
+          "note": null,
+          "issue": null,
+          "locator": "Fin p. 14 et début p. 15, transition expressément distinguée.",
+          "source_url": "https://quranpedia.app/books/b57/s2.html"
+        },
+        {
+          "passage_id": "b2-baraa",
+          "variant_id": "b2-baraa.v2",
+          "reader": "hafs-an-asim",
+          "mention_id": "b2-baraa.m1",
+          "kind": "collective",
+          "words": [],
+          "topic": "الأنفال والتوبة",
+          "category": "basmala.baraa",
+          "context": "transition",
+          "ops": [
+            "sakt"
+          ],
+          "facets": {},
+          "page": 14,
+          "ref": null,
+          "ar": "سكت بلا تنفس",
+          "fr": "Sakt sans respiration, sans basmalah.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ع"
+          },
+          "note": null,
+          "issue": null,
+          "locator": "Fin p. 14 et début p. 15, transition expressément distinguée.",
+          "source_url": "https://quranpedia.app/books/b57/s2.html"
+        },
+        {
+          "passage_id": "b2-baraa",
+          "variant_id": "b2-baraa.v3",
+          "reader": "hafs-an-asim",
+          "mention_id": "b2-baraa.m1",
+          "kind": "collective",
+          "words": [],
+          "topic": "الأنفال والتوبة",
+          "category": "basmala.baraa",
+          "context": "transition",
+          "ops": [
+            "wasl"
+          ],
+          "facets": {},
+          "page": 14,
+          "ref": null,
+          "ar": "وصل",
+          "fr": "Liaison directe, sans basmalah.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ع"
+          },
+          "note": null,
+          "issue": null,
+          "locator": "Fin p. 14 et début p. 15, transition expressément distinguée.",
+          "source_url": "https://quranpedia.app/books/b57/s2.html"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "passage": "b4-akhir",
+      "reader": "hamza"
+    },
+    "response": {
+      "coverage_status": "partial",
+      "scientifically_validated": false,
+      "related_constraints": [],
+      "associations": [
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v1",
+          "reader": "khalaf-an-hamza",
+          "mention_id": "b4-akhir.m1",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "wasl",
+          "ops": [
+            "sakt"
+          ],
+          "facets": {
+            "khulf": false
+          },
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "السكت على لام التعريف",
+          "fr": "En liaison, sakt sur le lām de l’article pour Khalaf d’après Ḥamza.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ض"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v2",
+          "reader": "khallad-an-hamza",
+          "mention_id": "b4-akhir.m2",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "wasl",
+          "ops": [
+            "sakt"
+          ],
+          "facets": {
+            "khulf": true
+          },
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "السكت على لام التعريف",
+          "fr": "En liaison, Khallād a la possibilité de marquer le sakt sur le lām de l’article.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ق"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v3",
+          "reader": "khallad-an-hamza",
+          "mention_id": "b4-akhir.m2",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "wasl",
+          "ops": [
+            "no_sakt"
+          ],
+          "facets": {
+            "khulf": true
+          },
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "ترك السكت على لام التعريف",
+          "fr": "En liaison, Khallād a aussi la possibilité d’enchaîner sans sakt.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ق"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v4",
+          "reader": "khalaf-an-hamza",
+          "mention_id": "b4-akhir.m1",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "waqf",
+          "ops": [
+            "sakt"
+          ],
+          "facets": {},
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "السكت على اللام عند الوقف",
+          "fr": "En s’arrêtant à la fin du mot, les deux transmetteurs peuvent marquer le sakt sur le lām.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ض"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v4",
+          "reader": "khallad-an-hamza",
+          "mention_id": "b4-akhir.m2",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "waqf",
+          "ops": [
+            "sakt"
+          ],
+          "facets": {},
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "السكت على اللام عند الوقف",
+          "fr": "En s’arrêtant à la fin du mot, les deux transmetteurs peuvent marquer le sakt sur le lām.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ق"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v5",
+          "reader": "khalaf-an-hamza",
+          "mention_id": "b4-akhir.m1",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "waqf",
+          "ops": [
+            "naql"
+          ],
+          "facets": {},
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "النقل عند الوقف",
+          "fr": "En s’arrêtant à la fin du mot, les deux transmetteurs peuvent transférer la voyelle au lām et supprimer la hamza.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ض"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        },
+        {
+          "passage_id": "b4-akhir",
+          "variant_id": "b4-akhir.v5",
+          "reader": "khallad-an-hamza",
+          "mention_id": "b4-akhir.m2",
+          "kind": "resolved_cross_reference",
+          "words": [
+            "2:8:8"
+          ],
+          "topic": "الآخر",
+          "category": "sakt.article",
+          "context": "waqf",
+          "ops": [
+            "naql"
+          ],
+          "facets": {},
+          "page": 21,
+          "ref": "b3-akhira",
+          "ar": "النقل عند الوقف",
+          "fr": "En s’arrêtant à la fin du mot, les deux transmetteurs peuvent transférer la voyelle au lām et supprimer la hamza.",
+          "display": {
+            "scheme": "shatibiyya",
+            "symbol": "ق"
+          },
+          "note": "Le renvoi porte seulement sur les deux transmissions de Ḥamza. L’imāla liée au tāʾ marbūṭa du mot de référence ne s’étend pas à cet ancrage.",
+          "issue": null,
+          "locator": "Après les six combinaisons de Warsh, reprise explicite de la règle de la p. 19 pour les deux transmetteurs de Ḥamza.",
+          "source_url": "https://quranpedia.app/books/b57/s3.html"
+        }
+      ]
+    }
+  }
+]
