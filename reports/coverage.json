@@ -1,0 +1,27 @@
+{
+  "surah_starts": 114,
+  "qul_locations": 876,
+  "verses": 66,
+  "qul_texts": 0,
+  "annotated_locations": 213,
+  "records": 242,
+  "with_variants": 234,
+  "variants": 629,
+  "evidence_mentions": 598,
+  "role_attributions": 2578,
+  "references": 26,
+  "general_mentions": 5,
+  "source_issues": 4,
+  "human_reviews": 0,
+  "complete_book": false,
+  "local_combinations": 114,
+  "private_position_crosscheck": 876,
+  "web_only_positions": 0,
+  "script_checks": {
+    "checks": 3315,
+    "reference_comparisons": 809,
+    "distinct_cases": 788,
+    "inventory_comparisons": 2360
+  },
+  "scientifically_validated": false
+}
