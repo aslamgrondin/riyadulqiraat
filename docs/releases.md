@@ -1,32 +1,39 @@
-# Préparer une publication
+# Reconstruire et publier une version
 
-Le jalon local et la publication distante sont distincts. Le 9 décembre 2026 le compte GitHub connecté était aslamgrondin. Aucun dépôt du nom recherché n’était visible, ce qui ne suffit pas à établir l’absence de conflit. Le connecteur ne permettait pas de créer le dépôt, gh était absent et le terminal ne résolvait pas github.com. Conserver les fichiers privés hors de Git. Revoir les droits des données et obtenir la décision des responsables sur la licence du code.
+Le [dépôt public](https://github.com/aslamgrondin/riyadulqiraat) existe depuis la v0.2.1. La branche de référence est `main`. Les sept premiers commits de la copie de travail ont été transférés par dossiers. La première publication et la copie locale ont donc deux historiques distincts. Le fichier `.bundle` restaure les commits locaux. Le commit de `BUILD.json` correspond au dépôt ayant servi à construire le ZIP.
 
-Le bundle fourni restaure le dépôt, ses commits et ses tags dans un répertoire neuf avec `git clone riyadul-qiraat-v0.2.1.bundle riyadul-qiraat`. Les commandes d’initialisation ci-dessous concernent uniquement une restauration sans historique depuis le ZIP. Pour un dépôt existant, conserver l’historique.
+## Depuis GitHub
 
-```powershell
-git init -b main
+```sh
+git clone https://github.com/aslamgrondin/riyadulqiraat.git
+cd riyadulqiraat
+git switch -c preparation-lot-suivant
+python scripts/verify_snapshot.py
+python -m riyadul_qiraat resume
+```
+
+Pour poursuivre depuis le bundle, utiliser un autre dossier vide et vérifier les empreintes de la version avant la restauration.
+
+```sh
+git clone riyadul-qiraat-v0.2.2.bundle copie-locale
+cd copie-locale
+git bundle verify ../riyadul-qiraat-v0.2.2.bundle
 git status --short --branch
-git add -- .github .gitignore .gitattributes .env.example AGENTS.md README.md CHANGELOG.md CONTRIBUTING.md CITATION.cff DATA_LICENSES.md LICENSE SECURITY.md pyproject.toml requirements.lock docs registry schemas data/canonical sources/*.json scripts riyadul_qiraat tests state reports examples
-git diff --cached --stat
-git diff --cached
-git commit -m "feat: add traceable Al-Budur pilot and independent checks"
-git log --all --stat
-git remote -v
-gh auth login --web
-gh api user --jq .login
-gh repo view aslamgrondin/riyadul-qiraat
 ```
 
-Si le compte est le bon et que l’absence du dépôt est vérifiée, une fois la publication autorisée et l’historique examiné, utiliser le [flux officiel](https://cli.github.com/manual/gh_repo_create).
+## Avant chaque diffusion
 
-```powershell
-gh repo create aslamgrondin/riyadul-qiraat --public --source=. --remote=origin --description "Open, source-traceable Quranic reading variants (Qira’at) aligned to QUL word locations — co-designed by Barrau and Aslam."
-git push -u origin main
-# Uniquement après restauration du bundle et vérification des deux tags
-git push origin refs/tags/v0.2.0 refs/tags/v0.2.1
+1. Contrôler les droits, les différences de fichiers et l’historique à partager. Conserver les sources privées et les journaux de préparation hors de Git.
+2. Tester les deux moteurs, le profil public, les liens du carnet et le paquet décompressé dans un dossier vide.
+3. Reporter les seuls fichiers vérifiés sur une branche fondée sur le dernier état public. Passer par une demande de fusion. Ne pas forcer une réécriture de branche ou de tag.
+4. Vérifier les contrôles GitHub, le contenu de la branche principale, les empreintes et le tag avant la publication. Préciser la couverture réelle et les limites de validation.
+
+```sh
+python -m unittest discover -s tests
+node scripts/query.cjs test
+python -m riyadul_qiraat validate
+python -m riyadul_qiraat export --format all --profile public-safe
+node scripts/query.cjs export
+python scripts/verify_exports.py
+python -m riyadul_qiraat package --profile public-safe
 ```
-
-Si le dépôt distant est créé manuellement et vide, sans remote origin local, utiliser à la place `git remote add origin https://github.com/aslamgrondin/riyadul-qiraat.git` puis vérifier les branches distantes avant tout push. Ne jamais forcer. Si des commits existent déjà, intégrer via une branche et une pull request. Ne taguer v0.2.1 qu’après validation de la reconstruction, des exports et de leur périmètre. Vérifier le manifeste, extraire dans un nouveau dossier et relancer tous les tests. Préparer le bundle avec `git bundle create riyadul-qiraat.bundle --all` puis `git bundle verify riyadul-qiraat.bundle`.
-
-[Git](https://git-scm.com/docs) · [GitHub](https://docs.github.com/) · [Work et Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) · [Usage](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex) · [Resets](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex) · [Projets longs](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex)

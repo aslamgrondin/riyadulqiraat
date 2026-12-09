@@ -16,7 +16,7 @@ node scripts/query.cjs '{"passage":"b4-akhir","reader":"hamza"}'
 
 All, any et not s’entendent sur une même variante d’une même occurrence pour un même rôle. Tous les termes de all, au moins un terme de any si renseigné et aucun terme de not. Les facettes demandées se cumulent. Une catégorie inclut ses descendants séparés par un point. La sélection d’un imam retourne ses deux rôles sans fusion. Les symboles d’affichage sont qualifiés par leur système.
 
-Le mode mentions exclut renvois résolus et applications calculées. Le mode references ajoute les renvois. Le mode all inclut aussi les applications déjà encodées. L’attribution par le contexte d’une liste reste distincte. Un résultat vide conserve l’état de couverture. Consulter records pour les trois fiches sans attribution et related_constraints pour les dépendances hors ancrage. Le renvoi vers un passage ne propage pas toutes ses autres règles. Les index d’un seul chapitre peuvent pointer vers une fiche d’un autre chapitre.
+Le mode mentions exclut les renvois résolus, les rectifications du supplément et les applications calculées. Le mode references ajoute les renvois et les rectifications. Le mode all inclut aussi les applications déjà encodées. L’attribution par le contexte d’une liste reste distincte. Un résultat vide conserve l’état de couverture. Consulter records pour les onze fiches sans attribution et related_constraints pour les dépendances hors ancrage. Le renvoi vers un passage ne propage pas toutes ses autres règles. Les index d’un seul chapitre peuvent pointer vers une fiche d’un autre chapitre.
 
 ## Python et SQLite
 
@@ -55,7 +55,7 @@ python scripts/verify_snapshot.py
 node scripts/query.cjs export
 ```
 
-Dans une archive extraite, le contrôle vérifie les empreintes des fichiers, recharge le SQL et le fichier SQLite en mémoire, vérifie les liens et compare les données avec une reconstruction indépendante des projections. Les deux moteurs exécutent les 809 comparaisons de référence. L’export JavaScript produit un jeu séparé dans exports/js.
+Dans une archive extraite, le contrôle vérifie les empreintes des fichiers, recharge le SQL et le fichier SQLite en mémoire, vérifie les liens et compare les données avec une reconstruction indépendante des projections. Les deux moteurs exécutent les 1 110 comparaisons de référence. L’export JavaScript produit un jeu séparé dans exports/js.
 
 ## Contrat 0.3.0 et base de travail 0.2.1
 
@@ -75,3 +75,14 @@ node scripts/query.cjs combinations
 ```
 
 La première requête donne 18 parcours. La deuxième retourne un rappel nominal sans modalité locale. La troisième doit rester vide. Les deux opérations ne forment pas un couple admis dans cette jonction. Le lanceur Node affiche tous les parcours. En JavaScript on peut filtrer la liste retournée par `engine.combinations()` avec `reader` et `scope`.
+
+## Reprise et corrections · version 0.2.2
+
+Le contexte `ibtida` est distinct de `wasl` et de `waqf`. Sur 2:71:18 pour Warsh, `entry=hamzat_wasl` renvoie trois degrés et `entry=lam` le seul qaṣr. Les parcours `2:71:17+18_wasl` et `2:71:18_ibtida` comportent respectivement trois et quatre entrées. Le second exclut le traitement de la jonction précédente.
+
+Le type `editorial_correction` permet de retrouver les modalités dont le libellé repose sur une correction séparée de l’ouvrage. Le champ `facets.correction` conserve les références, le numéro du correctif et l’écart. Dans la feuille de relecture, le lien de preuve conduit au supplément pour les treize attributions corrigées. Le repère de page reste celui du corps de l’ouvrage.
+
+```sh
+python -m riyadul_qiraat combinations --reader warsh-an-nafi --scope 2:71:18_ibtida
+python -m riyadul_qiraat query --word 2:74:7 --evidence editorial_correction
+```
