@@ -1,7 +1,7 @@
 {"id":"BUD-01","detail":"Droits de l’édition, des apports éditoriaux et de la numérisation non acquis. Pas de transcription intégrale dans les exports.","status":"open"}
 {"id":"BUD-02","detail":"Collation du corps de texte et du supplément de corrections à poursuivre. Texte sur les lectures non canoniques absent du témoin.","status":"open"}
 {"id":"QA-01","detail":"Aucune relecture humaine attestée. Les lectures du pilote sont expérimentales.","status":"open"}
-{"id":"PUB-01","detail":"Publication et choix de licences en attente.","status":"open"}
+{"id":"PUB-01","detail":"Dépôt public depuis la v0.2.1. Choix de la licence du code en attente.","status":"open"}
 {"id":"b2-disputed","detail":"Arrêt proposé personnellement par l’auteur pour cet ordre inversé. Aucune attribution aux dix sans preuve complémentaire.","status":"open"}
 {"id":"b4-idgham-waw","detail":"L’imprimé de 1981 p. 20 et la transcription omettent le wāw dans le lemme. Le commentaire le décrit et QUL le conserve en 2:7:10. Origine de l’écart indéterminée.","status":"open"}
 {"id":"b8a-asma","detail":"Mention générale de deux lecteurs à conserver. Les règles mobilisées par le rappel restent à résoudre séparément pour chaque hamza.","status":"open"}
