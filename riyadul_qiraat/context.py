@@ -9,7 +9,8 @@ from . import qul
 def populate(db, put, dump):
     choices = defaultdict(list)
     for row in db.execute("""SELECT reader, passage_id, variant_id, page, facets FROM associations
-        WHERE passage_id LIKE 'b8%' OR passage_id='b9d-nara-wasl' ORDER BY CAST(substr(variant_id,instr(variant_id,'.v')+2) AS INTEGER)"""):
+        WHERE passage_id LIKE 'b8%' OR passage_id='b9d-nara-wasl'
+            OR passage_id IN ('b10c-alan-badal','b10c-qalu-alan') ORDER BY CAST(substr(variant_id,instr(variant_id,'.v')+2) AS INTEGER)"""):
         reader, pid, vid, page, facets = row
         ops = [r[0] for r in db.execute("SELECT op FROM variant_operations WHERE variant_id=? ORDER BY rank", (vid,))]
         choices[reader, pid].append((vid, page, json.loads(facets), ops))
@@ -54,6 +55,15 @@ def populate(db, put, dump):
 
     for pair in choices["susi-an-abu-amr","b9d-nara-wasl"]:
         add("2:55:8+9", "susi-an-abu-amr", pair)
+
+    # Keep a fresh start distinct from the treatment of the preceding waw.
+    reader = "warsh-an-nafi"
+    for option in choices[reader, "b10c-alan-badal"]:
+        if option[2]["entry"] == "joined":
+            for join in choices[reader, "b10c-qalu-alan"]:
+                add("2:71:17+18_wasl", reader, join, option)
+        else:
+            add("2:71:18_ibtida", reader, option)
 
 
 def combinations(db, reader=None, scope=None):

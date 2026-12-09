@@ -142,6 +142,14 @@ def build(private=False):
                 require(raw and members and (role!="rest" or mentioned), vid+" complément")
                 override=facets.get("evidence_kind")
                 require(not override or (override=="explicit_named" and p.get("ref_kind")=="comparison"),"Dérogation de preuve invalide")
+                if "correction" in facets:
+                    erratum = facets["correction"]
+                    require(isinstance(erratum,dict) and type(erratum.get("item")) is int and erratum["item"] > 0
+                            and erratum.get("parallel_url") == "https://quranpedia.app/books/b57/s35.html"
+                            and erratum.get("authorial") is False and erratum.get("main_page") == p["page"]
+                            and erratum.get("corrected") in v["ops"] and erratum.get("reported") not in v["ops"]
+                            and not (override or facets.get("derived")), "Référence de correction invalide")
+                    override = "editorial_correction"
                 kind = (override if override else "general_rule_application" if facets.get("derived") else
                     "resolved_cross_reference" if p.get("ref") else p.get("derivation") or
                     ("contextual_complement" if role=="rest" else
@@ -206,7 +214,7 @@ def query(db, *, word=None, reader=None, passage=None, category=None, boundary=N
     if context:
         add("(context=? OR (context='both' AND ? IN ('wasl','waqf')))",context,context)
     if mode=="mentions":
-        add("kind!='resolved_cross_reference'")
+        add("kind NOT IN ('resolved_cross_reference','editorial_correction')")
     if mode!="all":
         add("kind!='general_rule_application'")
     if source:
