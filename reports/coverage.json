@@ -1,27 +1,35 @@
 {
   "surah_starts": 114,
-  "qul_locations": 1196,
-  "verses": 81,
+  "qul_locations": 2522,
+  "verses": 148,
   "qul_texts": 0,
-  "annotated_locations": 262,
-  "records": 294,
-  "with_variants": 283,
-  "variants": 750,
-  "evidence_mentions": 713,
-  "role_attributions": 3044,
-  "references": 31,
+  "annotated_locations": 503,
+  "records": 535,
+  "with_variants": 519,
+  "variants": 1251,
+  "evidence_mentions": 1280,
+  "role_attributions": 5197,
+  "references": 71,
   "general_mentions": 10,
-  "source_issues": 4,
+  "source_issues": 6,
   "human_reviews": 0,
   "complete_book": false,
-  "local_combinations": 121,
-  "private_position_crosscheck": 1196,
+  "local_combinations": 147,
+  "private_position_crosscheck": 2522,
+  "complete_lexical_verses": 148,
+  "junction_only": [],
   "web_only_positions": 0,
   "script_checks": {
-    "checks": 4340,
-    "reference_comparisons": 1110,
-    "distinct_cases": 1089,
-    "inventory_comparisons": 3040
+    "checks": 10132,
+    "reference_comparisons": 2954,
+    "distinct_cases": 2933,
+    "inventory_comparisons": 6760
   },
-  "scientifically_validated": false
+  "scientifically_validated": false,
+  "first_juz_reader_exports": {
+    "readers": 20,
+    "passages": 516,
+    "associations": 5040,
+    "excluded_unanchored_associations": 157
+  }
 }

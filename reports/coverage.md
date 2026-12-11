@@ -1,6 +1,6 @@
-# Couverture au 9 décembre 2026
+# Couverture au 10 décembre 2026
 
-Le registre repère les débuts des 114 sourates du livre. Le dépouillement porte uniquement sur les conventions et transitions étudiées, al-Fātiḥah et le début d’al-Baqarah, jusqu’au bilan du quatrième quart d’Al-Budūr, Beyrouth, 1981. Cet état partiel ne donne pas un taux d’achèvement du livre.
+Le registre repère les débuts des 114 sourates du livre. Le dépouillement porte uniquement sur les conventions et transitions étudiées, al-Fātiḥah et le début d’al-Baqarah, jusqu’au bilan du huitième quart d’Al-Budūr, Beyrouth, 1981. Cet état partiel ne donne pas un taux d’achèvement du livre.
 
 | Périmètre | Fiches | Modalités | Liens de transmission |
 | --- | ---: | ---: | ---: |
@@ -8,19 +8,35 @@ Le registre repère les débuts des 114 sourates du livre. Le dépouillement por
 | Deuxième quart, 2:26–43, p. 27–31 | 78 | 191 | 715 |
 | Troisième quart, 2:44–59, p. 32–33 | 48 | 106 | 340 |
 | Quatrième quart, 2:60–74, p. 33–35 | 52 | 121 | 466 |
-| Total | 294 | 750 | 3 044 |
+| Cinquième quart, 2:75–91, p. 35–37 | 65 | 131 | 594 |
+| Sixième quart, 2:92–105, p. 37–38 | 40 | 76 | 394 |
+| Septième quart, 2:106–123, p. 38–39 | 68 | 136 | 466 |
+| Huitième quart, 2:124–141, p. 39–41 | 68 | 158 | 699 |
+| Total | 535 | 1 251 | 5 197 |
 
-Les 21 fichiers de données comprennent 283 fiches avec modalités. Les 11 autres incluent des remarques de structure, de classement et des rappels sans attribution détaillée. Le jeu rassemble 713 mentions liées à des modalités, 10 mentions générales et 31 renvois. Il décrit 121 combinaisons locales sélectionnées. Plusieurs modalités peuvent s’appliquer à la même occurrence.
+Les 39 fichiers de données comprennent 519 fiches avec modalités. Les 16 autres incluent des remarques de structure, de classement et des rappels sans attribution détaillée. Le jeu rassemble 1 280 mentions liées à des modalités, 10 mentions générales et 71 renvois. Il décrit 147 combinaisons locales sélectionnées. Plusieurs modalités peuvent s’appliquer à la même occurrence.
 
 ## Repères QUL
 
-Le profil privé conserve les 77 432 mots et 6 236 marqueurs des 114 sourates. Le profil de diffusion contient uniquement les clés des 1 196 positions lexicales des 81 versets couverts. Parmi elles, 262 sont liées à une fiche, repères structurels inclus. Une clé sans notice ne vaut jamais consensus. Les signes de quart attachés au premier mot restent dans la chaîne originale privée et ne créent aucune clé.
+Le profil privé conserve les 77 432 mots et 6 236 marqueurs des 114 sourates. Le profil de diffusion contient uniquement les clés des 2 522 positions lexicales des 148 versets du premier juzʾ. Parmi elles, 503 sont liées à une fiche, repères structurels inclus. Une clé sans notice ne vaut jamais consensus. Les signes de quart attachés au premier mot restent dans la chaîne originale privée et ne créent aucune clé.
 
-## Quatre points de source ouverts
+## Six points de source ouverts
 
 - **b2-disputed** · Distinguer une proposition personnelle de l’auteur d’une attribution aux dix pour une reprise de Barāʾah.
 - **b4-idgham-waw** · Examiner la différence du lemme et du commentaire à propos du wāw en 2:7:9–10.
 - **b8a-asma** · Préciser la portée du rappel sur les hamzas en 2:31:3.
 - **b8b-yaadam-warsh** · Établir sur preuve le détail des longueurs du vocatif et du badal en 2:33:2.
+- **b13a-nansakh** · Vérifier sur l’imprimé p. 38 la voyelle du premier nūn chez Ibn ʿĀmir.
+- **b13c-yuqbalu** · Vérifier sur l’imprimé p. 39 le pronom suivant يقبل.
 
 Voir [le registre des questions](unresolved.jsonl), qui couvre aussi les droits, la collation éditoriale, la revue scientifique et la publication. Aucune validation humaine n’est enregistrée.
+
+Pour le cinquième quart, deux applications aux formes préfixées sont isolées pour [relecture](../docs/scientific_review.md). Les quatre premiers problèmes de source portent sur des fiches antérieures.
+
+Le [sixième quart](../docs/revue012.md) ajoute 284 mots, plus la jonction vers 2:106. Sur les 41 nouvelles positions liées à une fiche, 40 appartiennent au sixième quart. Les [16 entrées d’inventaire](../docs/inventory012.md) et les 24 fiches issues du corps du texte comprennent aussi les rappels et le repère de fin. Voir les [précisions à relire](../docs/scientific_review.md).
+
+Les 346 mots du [septième quart](../docs/revue013.md) ajoutent 345 clés au pilote. La première était déjà présente pour la liaison. La couverture annotée progresse de 71 positions. Les 68 fiches se répartissent en 37 fiches tirées des notices, 22 [entrées d’inventaire](../docs/inventory013.md) et 9 applications déduites.
+
+Les 337 mots du [huitième quart](../docs/revue014.md) ajoutent 71 positions reliées à une fiche. Les 68 fiches comprennent 43 fiches issues des notices et 25 [entrées d’inventaire](../docs/inventory014.md). Les onze mentions d’إبراهيم dans le quart ont chacune leur ancrage.
+
+Les 20 carnets du premier juzʾ réunissent 5 040 attributions sur 516 fiches rattachées à des mots. Les 157 autres attributions se rapportent à trois fiches sans clé lexicale. Seize fiches du carnet général sont dépourvues de modalités. Les 148 versets sont indexés lexicalement, ce qui ne certifie pas l’exhaustivité des règles de lecture.
