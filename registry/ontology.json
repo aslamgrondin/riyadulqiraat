@@ -210,7 +210,7 @@
       "id": "farsh.morphology",
       "parent": "farsh",
       "ar": "صيغة الفعل",
-      "fr": "Morphologie verbale"
+      "fr": "Morphologie du mot"
     },
     {
       "id": "hamza.separated",
@@ -367,6 +367,18 @@
       "parent": "ikhfa",
       "ar": "الإخفاء مع الغنة",
       "fr": "Ikhfāʾ avec ghunnah"
+    },
+    {
+      "id": "imala.diyar",
+      "parent": "imala",
+      "ar": "إمالة دياركم وديارهم",
+      "fr": "Imālah dans diyārikum et diyārihim"
+    },
+    {
+      "id": "imala.jaa",
+      "parent": "imala",
+      "ar": "إمالة جاء",
+      "fr": "Imālah dans jāʾa"
     }
   ]
 }

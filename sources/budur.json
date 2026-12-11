@@ -12,7 +12,7 @@
   "composition_completed": "1955-06-30",
   "printed_last_page": 357,
   "physical_volume_count": null,
-  "consulted_on": "2026-12-09",
+  "consulted_on": "2026-12-10",
   "acquisition": "online_read_only",
   "source_snapshot_sha256": null,
   "rights": {
@@ -82,10 +82,35 @@
         33,
         34,
         35,
+        36,
+        37,
+        38,
         99,
+        323,
         357
       ],
       "complete_collation": false
+    },
+    {
+      "id": "islamweb-229-15",
+      "role": "parallel_transcription_only",
+      "format": "html",
+      "url": "https://www.islamweb.net/amp/ar/library/content/229/15/الربع-السابع-من-الجزء-الأول",
+      "scope": [
+        "2:106:2",
+        "2:123:11"
+      ],
+      "note": "Recoupement ponctuel du même ouvrage. La pagination du témoin parallèle ne sert pas de référence à l’édition de 1981. Contrôle visuel du septième quart en attente."
+    },
+    {
+      "id": "islamweb-229-16",
+      "role": "parallel_transcription_only",
+      "format": "html",
+      "url": "https://islamweb.net/ar/library/content/229/16/الربع-الثامن-من-الجزء-الأول",
+      "scope": [
+        "2:124–141"
+      ],
+      "note": "Recoupement de la notice sur إبراهيم, des couples de Warsh, des arrêts sur قل ءأنتم et des inventaires. Les références de pagination suivent Shamela, édition de Beyrouth. Contrôle visuel des pages 39 à 41 en attente."
     }
   ],
   "inventory": {

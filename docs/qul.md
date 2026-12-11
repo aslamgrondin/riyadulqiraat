@@ -2,7 +2,7 @@
 
 ## Ce que contient le pilote
 
-Les positions de mots de la Fātiḥah et des vingt-cinq premiers versets d’al-Baqarah ont été vérifiées sur les fiches publiques de [QUL](https://qul.tarteel.ai/word_roots/1) le 9 décembre 2026. Le fichier [sources/qul.json](../sources/qul.json) associe chaque verset à sa fiche. Il conserve 360 références lexicales sur 32 versets. Chaque composante commence à 1. Les quatre premiers mots de la basmalah se trouvent en 1:1, la première position d’al-Baqarah en 2:1:1. L’index ne crée aucun emplacement avant cette dernière. Dans 1:7, les deux occurrences du même pronom occupent les positions 4 et 7. Le contexte distingue ces occurrences.
+Les positions de mots de la Fātiḥah et des vingt-cinq premiers versets d’al-Baqarah ont été vérifiées sur les fiches publiques de [QUL](https://qul.tarteel.ai/word_roots/1) le 9 décembre 2026. Le fichier [sources/qul.json](../sources/qul.json) associe chaque verset à sa fiche. Le pilote initial conservait 360 références lexicales sur 32 versets. La version de travail atteint désormais la fin de 2:141. Chaque composante commence à 1. Les quatre premiers mots de la basmalah se trouvent en 1:1, la première position d’al-Baqarah en 2:1:1. L’index ne crée aucun emplacement avant cette dernière. Dans 1:7, les deux occurrences du même pronom occupent les positions 4 et 7. Le contexte distingue ces occurrences.
 
 Ces références permettent de joindre des données sans diffuser le texte QUL. Elles indiquent où chercher. Elles ne mesurent ni la couverture du livre ni la complétude d’un téléchargement. Les outils de QUL ne montrent pas tous les mêmes lignes. Ainsi [la page de contrôle du tajwīd](https://qul.tarteel.ai/tajweed_words?page=2) affiche le numéro du verset en 1:7:10 alors que [la fiche lexicale](https://qul.tarteel.ai/word_roots/7) se termine au neuvième mot. L’import conserve toute position présente dans le fichier, marqueurs compris.
 
@@ -27,4 +27,10 @@ Les contrôles portent sur l’unicité des clés JSON et des identifiants, les 
 
 La fonction `search_key` conserve une vue exacte au niveau 0. Le niveau 1 retire le taṭwīl et les marques vocaliques ordinaires en préservant notamment la hamza et l’alif suscrit. Le niveau 2 élargit la recherche en simplifiant des variantes d’alif et de hamza. Ces projections ne modifient jamais le champ `text`. Une correspondance ne suffit pas pour décider d’un ancrage.
 
-Le ZIP fourni le 9 décembre 2026 contient 83 668 positions, dont 77 432 mots et 6 236 marqueurs numériques. Il couvre 114 sourates et 6 236 versets. Les 360 clés du pilote ont été vérifiées dans ce fichier. Le SHA-256 du ZIP est ef5d389e8e1fcc0babfdc4f5d8c301e5951041c504bf9f7b1932f21ba33d8af2. L’archive reste hors Git, de même que la base enrichie et le reçu d’import. Le contrôle complémentaire de scripts/verify_qul.py compare directement la base locale au JSON décompressé.
+Le ZIP fourni le 9 décembre 2026 contient 83 668 positions, dont 77 432 mots et 6 236 marqueurs numériques. Il couvre 114 sourates et 6 236 versets. Les 2 522 clés lexicales de cette version ont été contrôlées dans ce fichier. Le SHA-256 du ZIP est ef5d389e8e1fcc0babfdc4f5d8c301e5951041c504bf9f7b1932f21ba33d8af2. L’archive reste hors Git, de même que la base enrichie et le reçu d’import. Le contrôle complémentaire de scripts/verify_qul.py compare directement la base locale au JSON décompressé.
+
+## Jonction entre deux quarts
+
+Le champ `lexical_coverage_through` donne le dernier verset dont toutes les clés lexicales sont intégrées. Les 148 versets, soit al-Fātiḥah et 2:1–141, représentent 2 522 mots. Dans cette version, `junction_only` est vide. La jonction العظيم ما utilise les clés consécutives 2:105:25 et 2:106:1, chacune présente une seule fois.
+
+La vérification privée compare toutes les positions dans l’ordre du fichier, vérifie la présence de chaque verset jusqu’à la limite et rejette un mot hors limite qui ne participerait pas à une jonction déclarée. Le compteur `verses` inclut toute référence à un verset, même partielle.

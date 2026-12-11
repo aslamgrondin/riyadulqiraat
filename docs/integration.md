@@ -16,7 +16,7 @@ node scripts/query.cjs '{"passage":"b4-akhir","reader":"hamza"}'
 
 All, any et not s’entendent sur une même variante d’une même occurrence pour un même rôle. Tous les termes de all, au moins un terme de any si renseigné et aucun terme de not. Les facettes demandées se cumulent. Une catégorie inclut ses descendants séparés par un point. La sélection d’un imam retourne ses deux rôles sans fusion. Les symboles d’affichage sont qualifiés par leur système.
 
-Le mode mentions exclut les renvois résolus, les rectifications du supplément et les applications calculées. Le mode references ajoute les renvois et les rectifications. Le mode all inclut aussi les applications déjà encodées. L’attribution par le contexte d’une liste reste distincte. Un résultat vide conserve l’état de couverture. Consulter records pour les onze fiches sans attribution et related_constraints pour les dépendances hors ancrage. Le renvoi vers un passage ne propage pas toutes ses autres règles. Les index d’un seul chapitre peuvent pointer vers une fiche d’un autre chapitre.
+Le mode mentions exclut les renvois résolus, les rectifications du supplément et les applications calculées. Le mode references ajoute les renvois et les rectifications. Le mode all inclut aussi les applications déjà encodées. L’attribution par le contexte d’une liste reste distincte. Un résultat vide conserve l’état de couverture. Consulter records pour les treize fiches sans attribution et related_constraints pour les dépendances hors ancrage. Le renvoi vers un passage ne propage pas toutes ses autres règles. Les index d’un seul chapitre peuvent pointer vers une fiche d’un autre chapitre.
 
 ## Python et SQLite
 
@@ -55,7 +55,7 @@ python scripts/verify_snapshot.py
 node scripts/query.cjs export
 ```
 
-Dans une archive extraite, le contrôle vérifie les empreintes des fichiers, recharge le SQL et le fichier SQLite en mémoire, vérifie les liens et compare les données avec une reconstruction indépendante des projections. Les deux moteurs exécutent les 1 110 comparaisons de référence. L’export JavaScript produit un jeu séparé dans exports/js.
+Dans une archive extraite, le contrôle vérifie les empreintes des fichiers, recharge le SQL et le fichier SQLite en mémoire, vérifie les liens et compare les données avec une reconstruction indépendante des projections. Les deux moteurs exécutent les 2 041 comparaisons de référence. L’export JavaScript produit un jeu séparé dans exports/js.
 
 ## Contrat 0.3.0 et base de travail 0.2.1
 
@@ -86,3 +86,67 @@ Le type `editorial_correction` permet de retrouver les modalités dont le libell
 python -m riyadul_qiraat combinations --reader warsh-an-nafi --scope 2:71:18_ibtida
 python -m riyadul_qiraat query --word 2:74:7 --evidence editorial_correction
 ```
+
+## Liaison en 2:86 et application aux formes préfixées
+
+La requête `python -m riyadul_qiraat combinations --reader warsh-an-nafi --scope 2:86:5+6` renvoie quatre couples. Chacun suppose que le mot 5 et le mot 6 soient reliés. Un arrêt sur le mot 6 préserve la jonction réalisée. Un arrêt sur le mot 5 l’empêche. Les requêtes sur `b11c-dunya-badal` utilisent `requires_join` et `waqf_target` pour filtrer ces cas. Les entrées autonomes d’imālah du mot 5 restent consultables séparément.
+
+Les rattachements de `b11a-biaydihim` et `b11d-kafirin-li` à un lemme cité sans préfixe sont marqués `general_rule_application`. Pour les exclure, limiter la recherche à `mentions` ou à `references`. L’indexation des lemmes de l’inventaire respecte le contexte grammatical. Ainsi النارِ en 2:81:10 est distingué de النارُ en 2:80:4.
+
+## Comparer deux transmissions sur un mot
+
+La commande `compare` et la fonction JavaScript `engine.compare(options)` comparent les opérations ordonnées d’une même fiche. Utiliser deux identifiants de transmissions distinctes. Le premier est `reader` et le second `against`, qui vaut `hafs-an-asim` par défaut. Choisir un mot QUL et un contexte précis parmi `wasl`, `waqf` et `ibtida`. Les filtres `passage`, `category` et `mode` sont facultatifs. Les filtres qui supprimeraient une partie des opérations ne sont pas acceptés.
+
+```sh
+python -m riyadul_qiraat compare --word 2:93:17 --reader ruways-an-yaqub --context wasl
+python -m riyadul_qiraat compare --word 2:93:17 --reader ruways-an-yaqub --context waqf
+node scripts/query.cjs compare '{"word":"2:93:22","reader":"duri-an-abu-amr","against":"susi-an-abu-amr","context":"wasl"}'
+```
+
+| Valeur de `comparison` | Interprétation limitée à la fiche | Exemple |
+| --- | --- | --- |
+| `different_ops` | Aucune séquence d’opérations en commun | 2:93:17, Ruways et Ḥafṣ en liaison |
+| `same_ops` | Mêmes ensembles de séquences | Même mot et mêmes rapporteurs à l’arrêt |
+| `overlapping_ops` | Une partie des choix est commune | 2:93:22, ad-Dūrī d’après Abū ʿAmr et as-Sūsī ont le sukūn. Le premier a aussi l’ikhtilās. |
+| `insufficient_evidence` | Au moins un côté sans modalité dans cette fiche | 2:96:23, seul Warsh est nommé pour le tarqīq |
+
+Les listes `left` et `right` contiennent les identifiants, les textes bilingues, les opérations, les facettes et la provenance. Consulter les facettes avant de conclure sur une longueur ou une condition. Deux opérations du même type peuvent avoir des précisions différentes. Les codes décrivent seulement les opérations indexées. Ils ne valident ni la réalisation intégrale d’un mot, ni un parcours de récitation. Une liste `items` vide ne signifie aucun accord. La clé `coverage_status` permet de distinguer un mot extérieur au pilote d’un mot repéré. Interroger `query` pour les rappels généraux et les repères sans attribution. L’exemple couvre Al-Budūr, édition de Beyrouth, 1981.
+
+## Limite entre quarts
+
+Le [contrôle QUL](qul.md) conserve une seule fois la clé 2:106:1, désormais incluse dans les 148 versets entièrement indexés. Conserver cette dernière lors du chargement des fiches de 2:105. L’entrée `b12d-azim` suppose la liaison, tandis que le repère `b12c-rub-end` est indépendant des transmissions.
+
+## Combinaisons de Warsh
+
+La commande `combinations` associe chaque possibilité à une seule variante. On peut interroger le premier ou le second repère en liaison. Si on sélectionne l’arrêt, seul le second mot retourne le couple. Pour l’arrêt sur le premier, consulter sa fiche propre.
+
+| Portée | Passage | Couples, dans l’ordre de lecture |
+| --- | --- | --- |
+| 2:106:4+18 | `b13a-badal-lin` | Badal et līn en temps, 2/4, 4/4, 6/4, 6/6 |
+| 2:114:24+28 | `b13c-dunya-badal` | Fatḥ et badal de 2 ou 6 temps, taqlīl et badal de 4 ou 6 temps |
+
+Les champs `badal_harakat` et `lin_harakat` distinguent les deux durées même quand elles sont égales. Les champs `method` et `harakat` identifient le second type de couple. Ces contraintes locales ne suffisent pas à déterminer tous les choix d’une récitation complète.
+
+## Premiers exports par transmission
+
+`python scripts/export_readers.py` construit `exports/Riyadul-Qiraat-Juz-01-20-transmissions-v0.2.3.zip` à partir du profil de diffusion. Le profil privé est rejeté. Les 20 carnets HTML, les 20 tableaux CSV et les 20 fichiers JSONL sont associés dans `manifest.json` par `file_stem`. Le champ `reader` désigne une transmission précise. Les expressions des fiches et les notes restent communes, même quand d’autres lecteurs y figurent.
+
+Le filtre exige au moins une position lexicale et retient les fiches dont tous les mots se situent dans le premier juzʾ. Les 157 attributions sans clé lexicale restent accessibles dans la base générale. Aucun des 5 040 couples modalité–rapporteur n’est dupliqué. Le nombre de modalités varie selon le rapporteur. Il ne mesure pas un écart par rapport à Ḥafṣ. Les CSV utilisent une virgule et l’encodage UTF-8 avec marqueur initial. La colonne des conditions contient du JSON. Les scripts ne lisent pas le texte coranique privé pour ces carnets.
+
+## Choix liés dans le huitième quart
+
+| Portée de `combinations` | Transmission | Possibilités |
+| --- | --- | ---: |
+| `2:125:11_waqf` | Warsh | 2 |
+| `2:136:2+16+17+18+20+21` | Warsh | 4 |
+| `2:140:13+14_waqf` | Khalaf d’après Ḥamzah | 5 |
+| `2:140:13+14_waqf` | Khallād | 3 |
+
+Pour l’arrêt sur le dernier mot de قُلْ ءَأَنْتُمْ, préciser le contexte d’entrée. La première commande renvoie les cinq possibilités de Khalaf après liaison et la seconde les deux possibilités du mot isolé. Le filtre sur `2:140:13` à l’arrêt exclut les deux séries.
+
+```sh
+python -m riyadul_qiraat query --word 2:140:14 --reader khalaf-an-hamza --context waqf --facet entry=joined
+python -m riyadul_qiraat query --word 2:140:14 --reader khalaf-an-hamza --context waqf --facet entry=isolated
+```
+
+En 2:136, `badal_targets` identifie quatre mots, `dhat_ya_targets` les deux autres. `allowed_arid` décrit les durées finales compatibles à l’arrêt sur النبيون, d’après la p. 22. `arid_basis.derived` permet de distinguer cette application des quatre couples cités p. 40.

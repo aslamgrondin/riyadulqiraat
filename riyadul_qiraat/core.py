@@ -251,7 +251,7 @@ def query(db, *, word=None, reader=None, passage=None, category=None, boundary=N
     notes=reminders(db,details,word,reader,selected if reader else [],category,passage,boundary,context,search,
                     source or all_ops or any_ops or exclude or facets or (book and book!="budur-al-qadi") or (edition and edition!="budur-1981"))
     return {**notes,"coverage_status":(status[0] if status else "outside_pilot") if word else "partial",
-            "scientifically_validated":False,"related_constraints":related,"total":len(rows),"associations":rows[offset:offset+limit]}
+            "scientifically_validated":False,"related_constraints":related,"total":len(rows),"associations":rows[offset:] if limit is None else rows[offset:offset+limit]}
 
 
 def validate(db):

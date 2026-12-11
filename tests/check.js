@@ -43,7 +43,7 @@ function checks(files,engine) {
   for(const [reader,num] of counts)expect(combinationsList.filter(x=>x.scope==="2:31:12-13_to_15"&&x.reader===reader).length===num,"2:31 "+reader);
   for(const [reader,num] of [["khalaf-an-hamza",13],["khallad-an-hamza",13],["hisham-an-ibn-amir",5]])
     expect(combinationsList.filter(x=>x.scope==="2:31:12_waqf"&&x.reader===reader).length===num,"waqf "+reader);
-  expect(new Set(combinationsList.map(x=>JSON.stringify([x.scope,x.reader,x.variants]))).size===121,"unique contextual paths");
+  expect(new Set(combinationsList.map(x=>JSON.stringify([x.scope,x.reader,x.variants]))).size===147,"unique contextual paths");
   const stops=q({reader:"khalaf-an-hamza",passage:"b8a-haulai-waqf",context:"waqf"});
   expect(!stops.some(r=>r.ops.includes("tashil.1")&&r.ops.includes("tashil.2")&&r.facets.inner_length!==r.facets.final_length),"excluded lengths");
   const pairset=id=>q({reader:"warsh-an-nafi",passage:id,context:"wasl"}).map(r=>[r.facets.length,r.facets.method].join("/")).sort().join(",");
@@ -65,7 +65,7 @@ function checks(files,engine) {
   for(const [passage,keys,when,...rules] of matrix.cases){
     const words=keys.split(" "),word=words[0],source=e.records.find(p=>p.id===passage);
     expect(source.words.join(" ")===keys,"anchor "+passage);
-    const parsed=rules.map(rule=>rule.split(" ")),allowed=["imala","taqlil","fath","no_imala","no_taqlil","idgham","no_idgham","izhar"];
+    const parsed=rules.map(rule=>rule.split(" ")),allowed=["imala","taqlil","fath","no_imala","no_taqlil","idgham","no_idgham","izhar","ikhfa","ghunna"];
     for(const [i,reader] of matrix.readers.entries())for(const context of ["wasl","waqf"]){
       const expected=(when==="both"||when===context?parsed.filter(([, ...ids])=>ids.includes(String(i+1))).map(([op])=>op):[]).sort();
       const results=q({passage,word,reader,context});
@@ -120,6 +120,93 @@ function checks(files,engine) {
   for(const word of ["2:61:41","2:61:52"])
     expect(e.query({word,reader:warsh,category:"madd.badal"}).general_mentions.length===1 &&
            !e.query({word,reader:warsh,category:"madd.badal",context:"wasl"}).general_mentions.length,"unquantified badal "+word);
+  const pair86={reader:warsh,passage:"b11c-dunya-badal"};
+  for(const [word,context,joined] of [["2:86:5","waqf",false],["2:86:6","waqf",true],["2:86:5","wasl",true],
+                                       ["2:86:6","wasl",true],["2:85:38","wasl",false],["2:86:6","ibtida",false]]){
+    const pairs=q({...pair86,word,context}).map(r=>r.facets.method+"/"+r.facets.harakat);
+    expect(pairs.join()===(joined?"fath/2,fath/6,taqlil/4,taqlil/6":""),"pairs "+word+context);
+  }
+  for(const reader of ["ruways-an-yaqub","rawh-an-yaqub"])for(const mode of ["mentions","references","all"]){
+    const opts={reader,mode,category:"ha.vowel"};
+    expect(q({...opts,word:"2:79:5"}).length===Number(mode==="all") &&
+           q({...opts,word:"2:79:20"}).length===1,"prefix "+reader+mode);
+  }
+  expect(e.query({word:"2:91:30"}).unattributed_passages.some(p=>p.id==="b11c-rub-end"),"fifth rub marker");
+  const compareAt=(word,reader,context,against)=>e.compare({word,reader,context,against}).items;
+  for(const [word,who,context,status,other] of [
+    ["2:93:17","ruways-an-yaqub","wasl","different_ops"],
+    ["2:93:17","ruways-an-yaqub","waqf","same_ops"],
+    ["2:93:22","duri-an-abu-amr","wasl","overlapping_ops","susi-an-abu-amr"],
+    ["2:96:23",warsh,"wasl","insufficient_evidence"],
+    ["2:96:23","qalun-an-nafi","wasl","insufficient_evidence"],
+    ["2:97:5","shuba-an-asim","wasl","different_ops"]])
+    expect(compareAt(word,who,context,other)[0].comparison===status,"compare "+word+context);
+  for(const reader of ["all","hamza","unknown","hafs-an-asim"]){
+    let rejected=false;
+    try{compareAt("2:97:5",reader,"wasl")}catch{rejected=true}
+    expect(rejected,"ambiguous or identical transmission "+reader);
+  }
+  for(const word of ["2:105:25","2:106:1"]){
+    const x={word,reader:"susi-an-abu-amr",passage:"b12d-azim"};
+    expect(q({...x,context:"wasl"}).length===1&&!q({...x,context:"waqf"}).length,"cross-quarter "+word);
+  }
+  for(const reader of matrix.readers){
+    const x={word:"2:105:11",reader,passage:"b12c-an-yunazzala"};
+    expect(!q({...x,mode:"references"}).length&&!q({...x,context:"waqf"}).length,"inference "+reader);
+    expect(q({...x,context:"wasl"})[0].ops.join()==="idgham,"+(reader==="khalaf-an-hamza"?"no_ghunna":"ghunna"),
+           "derived idgham "+reader);
+  }
+  expect(!e.compare({word:"2:98:7",reader:"shuba-an-asim",mode:"mentions",context:"wasl"}).items.length,"repeated name");
+  expect(e.query({word:"2:105:25"}).unattributed_passages.some(p=>p.id==="b12c-rub-end"),"sixth rub marker");
+  const pairs13=[
+    ["b13a-badal-lin","2:106:4","2:106:18","badal_harakat","lin_harakat","2/4,4/4,6/4,6/6"],
+    ["b13c-dunya-badal","2:114:24","2:114:28","method","harakat","fath/2,fath/6,taqlil/4,taqlil/6"]
+  ];
+  for(const [passage,a,b,x,y,pairs] of pairs13){
+    for(const word of [a,b])for(const context of ["wasl","waqf","ibtida"]){
+      const values=q({reader:warsh,passage,word,context}).map(r=>r.facets[x]+"/"+r.facets[y]);
+      expect(values.join()===(context==="wasl"||(context==="waqf"&&word===b)?pairs:""),passage+word+context);
+    }
+  }
+  for(const word of ["2:113:24","2:113:25"]){
+    const reader="susi-an-abu-amr";
+    expect(q({word,reader,context:"wasl"}).map(r=>r.ops.join()).join()==="ikhfa,ghunna","mim "+word);
+    expect(!q({word,reader,context:"waqf"}).length,"mim stop "+word);
+  }
+  const preferred=q({word:"2:117:11",context:"waqf",all:["rawm"]});
+  expect(preferred.length===18&&preferred.every(r=>r.facets.recommended===true),"recommended rawm");
+  const stop109=q({word:"2:109:27",context:"waqf",passage:"b13b-biamrihi"});
+  expect(stop109.length===4&&stop109.every(r=>r.facets.rawm_on_ha_requires==="no_sila"),"conditional sila");
+  for(const context of ["wasl","waqf"]){
+    expect(q({reader:"susi-an-abu-amr",word:"2:106:6",context,all:["tahqiq","no_ibdal"]}).length===1,"exception "+context);
+    expect(e.query({word:"2:112:8",context}).unattributed_passages.length===(context==="wasl"?1:0),"sila "+context);
+    expect(q({word:"2:123:10",context,all:["ya"]}).length===20,"ya "+context);
+  }
+  for(const word of ["2:109:32","2:113:6","2:113:12"])for(const mode of ["mentions","references","all"]){
+    const found=q({word,context:"waqf",mode,reader:"hisham-an-ibn-amir"});
+    expect(found.length===(mode==="all"?4:0)&&found.every(r=>r.facets.tanwin===false),"shay "+word+mode);
+  }
+  expect(e.query({word:"2:123:18"}).unattributed_passages.some(p=>p.id==="b13c-rub-end"),"seventh rub marker");
+  expect(e.query({word:"2:142:1"}).coverage_status==="outside_pilot","end of coverage");
+  const eightWarsh={reader:warsh,passage:"b14b-badal-dhat-ya"};
+  for(const n of [2,16,17,18,20,21])for(const context of ["wasl","waqf"]){
+    const rows=q({...eightWarsh,word:"2:136:"+n,context});
+    const values=rows.map(({facets:f})=>[f.harakat,f.method,f.allowed_arid.length].join("/"));
+    expect(values.join()===(context==="wasl"||n===21?"2/fath/3,4/taqlil/2,6/fath/1,6/taqlil/1":""),"badal 136 "+n+context);
+  }
+  for(const [reader,num] of [["khalaf-an-hamza",5],["khallad-an-hamza",3]]){
+    const opts={reader,word:"2:140:14",context:"waqf"};
+    expect(q({...opts,facets:{entry:"isolated"}}).length===2,"isolated "+reader);
+    expect(q({...opts,facets:{entry:"joined"}}).length===num,"joined "+reader);
+    expect(!q({...opts,all:["naql","tahqiq.2"]}).length,"forbidden naql "+reader);
+    expect(!q({...opts,word:"2:140:13"}).length,"qul stop "+reader);
+  }
+  for(const key of "124:3 125:10 125:14 126:3 127:3 130:5 132:3 133:20 135:10 136:10 140:4".split(" ")){
+    const list=q({word:"2:"+key,passage:"b14a-ibrahim-"+key.replace(":","-")});
+    expect(list.length===21&&new Set(list.map(r=>r.reader)).size===20,"ibrahim "+key);
+  }
+  expect(q({word:"2:140:14",reader:warsh,context:"wasl",all:["tahqiq.1"]}).length===0,"Warsh naql");
+  expect(e.query({word:"2:141:15"}).unattributed_passages.some(p=>p.id==="b14c-rub-end"),"eighth rub marker");
   return {checks:n,reference_comparisons:cases.length+paths.length,distinct_cases:new Set([...cases,...paths].map(t=>t.test)).size,inventory_comparisons:matrixChecks};
 }
 if(typeof module!=="undefined") module.exports=checks;

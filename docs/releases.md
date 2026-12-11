@@ -15,9 +15,9 @@ python -m riyadul_qiraat resume
 Pour poursuivre depuis le bundle, utiliser un autre dossier vide et vérifier les empreintes de la version avant la restauration.
 
 ```sh
-git clone riyadul-qiraat-v0.2.2.bundle copie-locale
+git clone riyadul-qiraat-v0.2.3.bundle copie-locale
 cd copie-locale
-git bundle verify ../riyadul-qiraat-v0.2.2.bundle
+git bundle verify ../riyadul-qiraat-v0.2.3.bundle
 git status --short --branch
 ```
 
@@ -35,5 +35,6 @@ python -m riyadul_qiraat validate
 python -m riyadul_qiraat export --format all --profile public-safe
 node scripts/query.cjs export
 python scripts/verify_exports.py
+python scripts/export_readers.py
 python -m riyadul_qiraat package --profile public-safe
 ```

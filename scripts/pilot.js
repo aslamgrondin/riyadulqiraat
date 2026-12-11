@@ -39,6 +39,16 @@ function combinations(engine) {
       append("2:71:17+18_wasl",warsh,[join,choice]);
   for(const start of get(warsh,"b10c-alan-badal","ibtida"))
     append("2:71:18_ibtida",warsh,[start]);
+  for(const [scope,pid] of [["2:86:5+6","b11c-dunya-badal"],["2:106:4+18","b13a-badal-lin"],
+                           ["2:114:24+28","b13c-dunya-badal"]])
+    for(const pair of get(warsh,pid,"wasl")) append(scope,warsh,[pair]);
+  for(const stop of get(warsh,"b14a-musalla","waqf"))
+    append("2:125:11_waqf",warsh,[stop]);
+  for(const choice of get(warsh,"b14b-badal-dhat-ya","wasl"))
+    append("2:136:2+16+17+18+20+21",warsh,[choice]);
+  for(const reader of ["khalaf-an-hamza","khallad-an-hamza"])
+    for(const stop of get(reader,"b14c-qul-waqf","waqf"))
+      append("2:140:13+14_waqf",reader,[stop]);
   return out;
 }
 /* Portable query engine. No I/O, network, or dependency. */
@@ -159,12 +169,39 @@ function pilot(files) {
       scientifically_validated:false,related_constraints:word?projections[word]||[]:[],
       associations:result.sort((a,b)=>key(a.words[0]||"0")-key(b.words[0]||"0"))};
   }
+  // Compare complete options within each passage, never an aggregate of readers.
+  function compare({word,reader,against="hafs-an-asim",context,mode="all",passage,category,...extra}) {
+    check(!Object.keys(extra).length,"unsupported comparison filter");
+    check(typeof word==="string" && /^[1-9][0-9]{0,2}:[1-9][0-9]{0,2}:[1-9][0-9]{0,2}$/.test(word),"word");
+    check(["wasl","waqf","ibtida"].includes(context),"comparison context");
+    check(["all","mentions","references"].includes(mode),"comparison mode");
+    const readers=reg.narrations.map(n=>n.id);
+    check(reader!==against && readers.includes(reader) && readers.includes(against),"two distinct transmissions required");
+    const data=query({word,context,mode,passage,category}), groups=new Map();
+    for(const row of data.associations) {
+      const {passage_id,topic,words,page,category,source_url,variant_id,ops,facets,kind,ar,fr}=row;
+      if(!groups.has(passage_id))
+        groups.set(passage_id,{passage_id,topic,words,page,category,source_url,left:[],right:[]});
+      const part=groups.get(passage_id);
+      if(row.reader===reader)part.left.push({variant_id,ops,facets,kind,ar,fr});
+      if(row.reader===against)part.right.push({variant_id,ops,facets,kind,ar,fr});
+    }
+    const items=[...groups.keys()].sort().map(k=>groups.get(k));
+    for(const item of items) {
+      const [a,b]=[item.left,item.right].map(options=>new Set(options.map(r=>JSON.stringify(r.ops))));
+      const shared=[...a].filter(v=>b.has(v)).length;
+      item.comparison=!a.size||!b.size?"insufficient_evidence":
+        shared===a.size&&shared===b.size?"same_ops":shared?"overlapping_ops":"different_ops";
+    }
+    return {word,context,mode,reader,against,coverage_status:data.coverage_status,scientifically_validated:false,
+      items,comparison_basis:"ordered_operations_per_passage"};
+  }
   const metrics={surah_starts:parse("sources/inventory.json").surahs.length,qul_locations:locations.length,
     verses:unique(locations.map(x=>x.split(":").slice(0,2).join(":"))).length,qul_texts:0,
     annotated_locations:Object.values(index).filter(x=>x.length).length,records:records.length,
     with_variants:records.filter(p=>p.variants.length).length,variants:records.reduce((n,p)=>n+p.variants.length,0),
     evidence_mentions:mentions.length,role_attributions:rows.length,references:refs.length,
     general_mentions:generalMentions.length,source_issues:records.filter(p=>p.issue).length,human_reviews:0,complete_book:false};
-  return {generalMentions,combinations:()=>combinations({query}),query,records,index,refs,mentions,rows,metrics,related_constraints:projections};
+  return {generalMentions,compare,combinations:()=>combinations({query}),query,records,index,refs,mentions,rows,metrics,related_constraints:projections};
 }
 if (typeof module!=="undefined") module.exports=pilot;

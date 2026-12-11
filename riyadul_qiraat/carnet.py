@@ -37,15 +37,27 @@ KIND = {"explicit_named":"Attribution nommée", "collective":"Groupe", "contextu
 DEGREES = {"qasr":"qaṣr", "tawassut":"tawassuṭ", "ishba":"ishbāʿ"}
 
 
-def render(db):
+def render(db, *, reader_id=None, through=None):
+    """The general copy includes transitions. A reader copy selects anchored attributions only."""
+    if through and not reader_id:
+        raise ValueError("Un périmètre individuel nécessite un rapporteur")
     reg = read("registry/readers.json")
     imams = {r["id"]:r["name_en"] for r in reg["readings"]}
     readers = {r["id"]:r["name_en"]+" ʿan "+imams[r["reading_id"]] for r in reg["narrations"]}
     order = {k:i for i,k in enumerate(readers)}
+    if reader_id is not None and reader_id not in readers:
+        raise ValueError("Rapporteur inconnu")
     groups = defaultdict(lambda: defaultdict(list))
     for variant, kind, reader in db.execute("SELECT variant_id, kind, reader FROM associations ORDER BY variant_id, kind, reader"):
-        groups[variant][kind].append(reader)
+        if reader_id is None or reader_id == reader:
+            groups[variant][kind].append(reader)
     records = [json.loads(t[0]) for t in db.execute("SELECT raw_record FROM book_passages")]
+    if reader_id is not None:
+        records = [t for t in records if t["words"] and
+                   (not through or all(number(w)[:2] <= through for w in t["words"])) and
+                   any(t["id"]+".v"+str(j) in groups for j in range(1,len(t["variants"])+1))]
+        if not records:
+            raise ValueError("Aucune fiche pour cette sélection")
     records.sort(key=lambda t:(number(t["words"][0]) if t["words"] else (0,t["page"],0),t["page"],t["id"]))
     topics = {t["id"]:t["topic"] for t in records}
     sections = {}
@@ -54,11 +66,20 @@ def render(db):
         sections.setdefault(key,[]).append(t)
     last = max((number(w) for r in records for w in r["words"]), default=(0,0))
     endpoint = f"{last[0]}:{last[1]}"
+    heading = "Carnet de relecture"
+    subtitle = f"Al-Fātiḥah et début d’al-Baqarah, jusqu’à {endpoint}. Chaque fiche renvoie à la page imprimée et à la section numérique de l’ouvrage de ʿAbd al-Fattāḥ al-Qāḍī."
+    count = len(groups)
+    if reader_id is not None:
+        heading = readers[reader_id]
+        scope = "Premier juzʾ · 1:1 à 2:141" if through == (2, 141) else f"Jusqu’à {endpoint}"
+        subtitle = (scope+" · Seules les modalités rattachées à un mot et à cette transmission sont affichées. "
+                    "La numérotation d’origine est conservée. Les notes communes peuvent citer d’autres lecteurs.")
+        count = sum(t["id"]+".v"+str(j) in groups for t in records for j in range(1,len(t["variants"])+1))
     out = ['<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">',
-           '<title>Riyadul Qira’at · Carnet de relecture</title><style>'+STYLE+'</style><body>',
+           f'<title>Riyadul Qira’at · {h(heading)}</title><style>'+STYLE+'</style><body>',
            f'<header id="debut"><span class="ar" lang="ar" dir="rtl">رياض القراءات</span><small>AL-BUDŪR · 1981 &nbsp; / &nbsp; {h(__version__)}</small>',
-           f'<h1>Carnet de relecture</h1><p>Al-Fātiḥah et début d’al-Baqarah, jusqu’à {endpoint}. Chaque fiche renvoie à la page imprimée et à la section numérique de l’ouvrage de ʿAbd al-Fattāḥ al-Qāḍī.</p>',
-           f'<small>{len(records)} FICHES &nbsp; · &nbsp; {len(groups)} MODALITÉS &nbsp; · &nbsp; RELECTURE HUMAINE EN ATTENTE</small></header>',
+           f'<h1>{h(heading)}</h1><p>{h(subtitle)}</p>',
+           f'<small>{len(records)} FICHES &nbsp; · &nbsp; {count} MODALITÉS &nbsp; · &nbsp; RELECTURE HUMAINE EN ATTENTE</small></header>',
            '<nav><h2>Accéder aux fiches</h2><p>Le troisième nombre désigne le mot. Les passages avec plusieurs mots sont classés au premier repère. Seuls les versets ayant une fiche figurent dans ce sommaire.</p>']
     for i, key in enumerate(sections):
         out.append(f'<a href="#s{i}">{h(key)}</a>')
@@ -82,9 +103,15 @@ def render(db):
                 out.append('<p class="issue"><b>À examiner</b> · '+h(t["issue"])+'</p>')
             for j, v in enumerate(t["variants"],1):
                 vid = pid+".v"+str(j)
+                if vid not in groups:
+                    continue
                 facets = v.get("facets",{})
                 context = CONTEXT[v["context"]]+(" · khulf" if facets.get("khulf") else "")+(" · déduction" if facets.get("derived") else "")
                 out.append(f'<div class="entry" id="{h(vid)}"><div class="row"><span class="lbl">{j:02} · {context}</span><bdi lang="ar" dir="rtl" class="ar">{h(v["ar"])}</bdi></div><p>{h(v["fr"])}</p>')
+                if facets.get("entry") == "isolated":
+                    out.append('<div class="who"><b>Mot pris isolément</b></div>')
+                if facets.get("arid_basis",{}).get("derived"):
+                    out.append('<div class="who"><b>Durées à l’arrêt</b> · déduction à partir de la p. 22</div>')
                 if facets.get("requires_join") and facets.get("waqf_target"):
                     out.append('<div class="who"><b>Arrêt après liaison</b> · '+h(facets["waqf_target"])+'</div>')
                 if facets.get("correction"):
@@ -101,9 +128,12 @@ def render(db):
                 out.append('</div>')
             if t.get("note"):
                 out.append('<p class="note">'+h(t["note"])+'</p>')
-            if t.get("ref"):
+            if t.get("ref") and t["ref"] not in topics:
+                out.append('<p>Renvoi au carnet général · '+h(t["ref"])+'</p>')
+            elif t.get("ref"):
                 ref = h(t["ref"])
                 out.append(f'<p><a href="#{ref}">Voir la fiche liée · <bdi lang="ar" dir="rtl">{h(topics[t["ref"]])}</bdi> · {ref}</a></p>')
             out.append(f'<div class="end"><span>{h(pid)}</span><a href="#debut">Retour au sommaire ↑</a></div></article>')
-    out.append('</main><footer>Riyadul Qira’at · Projet co-conçu par Barrau et Aslam · 9 décembre 2026</footer></body></html>')
+    release_date = h(read("sources/manifest.json")["date"])
+    out.append(f'</main><footer>Riyadul Qira’at · Projet co-conçu par Barrau et Aslam · {release_date}</footer></body></html>')
     return "\n".join(out)
