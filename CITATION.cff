@@ -4,6 +4,6 @@ message: "Citer la version de travail et les pages sources de chaque attribution
 authors:
   - name: "Barrau"
   - name: "Aslam"
-version: "0.2.1"
+version: "0.2.2"
 date-released: "2026-12-09"
 type: dataset

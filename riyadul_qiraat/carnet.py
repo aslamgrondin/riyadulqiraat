@@ -30,10 +30,10 @@ nav a{display:inline-block;padding:6px 10px 6px 0;margin-right:8px}article{scrol
 header .ar,header small{color:#745629}nav,.end a{display:none}article{margin:0 0 5mm;padding:4mm;break-inside:avoid}
 .entry,.hd,.row{break-inside:avoid}a{text-decoration:none;color:inherit}.topic{font-size:20pt}.entry .ar{font-size:16pt}.who,.note{font-size:9pt}}
 """
-CONTEXT = {"wasl": "Liaison", "waqf": "Arrêt", "both": "Liaison et arrêt", "transition": "Entre deux sourates"}
+CONTEXT = {"ibtida": "Début de lecture", "wasl": "Liaison", "waqf": "Arrêt", "both": "Liaison et arrêt", "transition": "Entre deux sourates"}
 KIND = {"explicit_named":"Attribution nommée", "collective":"Groupe", "contextual_complement":"Autres lecteurs",
         "resolved_cross_reference":"Par renvoi", "general_rule_application":"Application d’une règle",
-        "implicit_context":"D’après le contexte"}
+        "editorial_correction":"Correction du supplément", "implicit_context":"D’après le contexte"}
 DEGREES = {"qasr":"qaṣr", "tawassut":"tawassuṭ", "ishba":"ishbāʿ"}
 
 
@@ -87,6 +87,9 @@ def render(db):
                 out.append(f'<div class="entry" id="{h(vid)}"><div class="row"><span class="lbl">{j:02} · {context}</span><bdi lang="ar" dir="rtl" class="ar">{h(v["ar"])}</bdi></div><p>{h(v["fr"])}</p>')
                 if facets.get("requires_join") and facets.get("waqf_target"):
                     out.append('<div class="who"><b>Arrêt après liaison</b> · '+h(facets["waqf_target"])+'</div>')
+                if facets.get("correction"):
+                    ref_no = int(facets["correction"]["item"])
+                    out.append(f'<p class="issue"><a href="https://quranpedia.app/books/b57/s35.html">Supplément · rectification n° {ref_no}</a> · Cette correction est distincte du texte d’al-Qāḍī.</p>')
                 for kind, members in groups[vid].items():
                     names = ("Les vingt transmissions" if set(members)==set(readers) else
                              " · ".join(readers[r] for r in sorted(set(members),key=order.get)))

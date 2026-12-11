@@ -74,7 +74,7 @@ def exports(db, fmt="all"):
             result["csv/"+t+".csv"]=tabular([[x[0] for x in cur.description], *cur.fetchall()])
         review=[["passage_id","locations","variant_id","reader","fr","page","proof","issue","proposal","decision"]]
         for x in query(db)["associations"]:
-            review.append([x["passage_id"]," ".join(x["words"]),x["variant_id"],x["reader"],x["fr"],x["page"],x["source_url"],x["issue"],"",""])
+            review.append([x["passage_id"]," ".join(x["words"]),x["variant_id"],x["reader"],x["fr"],x["page"],x["facets"].get("correction",{}).get("parallel_url",x["source_url"]),x["issue"],"",""])
         result["review.csv"]=tabular(review)
     return {k:v.encode("utf-8") if isinstance(v,str) else v for k,v in result.items()}
 

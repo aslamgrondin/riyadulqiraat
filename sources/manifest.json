@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "date": "2026-12-09",
   "edition": "budur-1981",
   "book_snapshot_sha256": null,
@@ -22,6 +22,10 @@
     "data/canonical/budur-0009b.jsonl": "72526a560c7eb9ec21e29337c6a9242fcb6cd2cc90bc91c210370b5f67706aec",
     "data/canonical/budur-0009c.jsonl": "0f344aed2586ff056a59b8f006d1c54a7d1bb2d24d3bb74f8cf41afebf3d41aa",
     "data/canonical/budur-0009d.jsonl": "28e884004bf14ae0af3bcc507fee705e10f23aadbdb1559ba69e64d429b38818",
+    "data/canonical/budur-0010a.jsonl": "25efc0e0b7742d5f10ad4fa21ca9c499cf44546169701b77f29eb9cdc203d71e",
+    "data/canonical/budur-0010b.jsonl": "4d74d2cf2a45158ada4ae4b8c5a332d7b9919cb9744d6c938a4464ca30476842",
+    "data/canonical/budur-0010c.jsonl": "5cd8ed5d6d3f675a907dbf804e5f22cb00d5c7b63e0a45ff9ddc47afa1757e50",
+    "data/canonical/budur-0010d.jsonl": "3c0293cf6491d372990837e846bb5b16e7934386d191d02da9b623782c68af8c",
     "registry/book_conventions/budur-al-qadi.json": "923cb68419cbd44f1e8ff016af09f4a53211ce721ac2efbddc893c3253b2aa44",
     "registry/ontology.json": "fd703988b926ac4d33a95744ef3b59f870231c001b282c3008d917cee51057a6",
     "registry/reader_groups.json": "74754b5079320cfee3e5f0a0c7a042f75c68cef156ab51d203e94133149d606e",
@@ -29,16 +33,17 @@
     "registry/readers.json": "7274ba3bb6c6011c1cc5d60785a36703a45e59c35d3cd95f978cc4fd13d77dee",
     "schemas/passage.schema.json": "9eb84cd23c31a4d2798580e163ca60e451b5a7ea2cb4de4016692f43361e6501",
     "schemas/schema.sql": "d833d762659a698f27ec46e406abfcf29ca8620f6d54c65793665a9700f7b0de",
-    "sources/budur.json": "3c3dc42797edbeb3fde82ce98503de27dff3e8ce7104547cd54de21fee271533",
+    "sources/budur.json": "08cd62d0b073537525c3982b10a9ecbf80ac87cbe74bcefb5b5a32e4b5994785",
     "sources/inventory.json": "9c7245b6cac0b665f3ecce74aecdcd2298de9ef608328ee93ffd328fe024c9e3",
-    "sources/qul.json": "8d5ffc146ee040170e43e33efc4724084e34b13a6988494280a29defff0447f5",
+    "sources/qul.json": "998631222042331f7e22466e2014fd2463b86199345421a8ac814ef13301303d",
     "tests/expected.json": "0912d75f4b1d1a83ed1e308483db5bf0977347851633a7425cc1f8248dedf8a7",
-    "tests/inventory.json": "304c5417a6bc53bf02534d899d457ca5699d1ff61cc4b610b99f1500e834ccfd",
+    "tests/inventory.json": "da17b89f1e216dbf87549e846340fdf6cb7e6c4d27ad56b3e57f6f51e01ec2c4",
     "tests/reference.json": "c4c5d2ec96182ff2613980b0a3c96b0eda297f3bf255a358824614ec0a3dc868",
     "tests/reference_006.json": "24927fc77fae076fe646797812a79c19f3c37f7546540ac16b0ecad62564b44f",
     "tests/reference_006d.json": "0d9d6f6086986909f9c24acdf2106774da6accfa16342fc8075c7535c0ce782e",
     "tests/reference_007.json": "27d1c06e935800f4d2dc9c0da8687580245170dc5634889d6be82e8a2137662c",
     "tests/reference_008.json": "f76e3be5aa60eca889f9e8d7b655c0d134580beb4df7cf932deafba0d18c96ec",
-    "tests/reference_009.json": "d73bda41dbdad8e28abcc105f327f38ce8683ab06123576bb96782a4ff414417"
+    "tests/reference_009.json": "d73bda41dbdad8e28abcc105f327f38ce8683ab06123576bb96782a4ff414417",
+    "tests/reference_010.json": "8062d15c2d29e5751e9a78c4a06bb8e47bb8b4677e23c0100d68ae7bff5f133c"
   }
 }
