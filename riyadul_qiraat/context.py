@@ -11,8 +11,15 @@ def populate(db, put, dump):
     for row in db.execute("""SELECT reader, passage_id, variant_id, page, facets FROM associations
         WHERE passage_id LIKE 'b8%' OR passage_id='b9d-nara-wasl'
             OR passage_id IN ('b10c-alan-badal','b10c-qalu-alan','b11c-dunya-badal','b13a-badal-lin','b13c-dunya-badal',
-                              'b14b-badal-dhat-ya','b14c-qul-waqf')
+                              'b14b-badal-dhat-ya','b14c-qul-waqf','b16b-abaahum-shayan')
             OR (passage_id='b14a-musalla' AND context='waqf')
+            OR passage_id IN ('b17a-badal-dhat','b17b-badal-dhat-lin','b17c-qalun-six',
+                              'b17d-qurba','b17d-yatama','b17d-untha','b17d-bil-untha',
+                              'b17a-basa-finale','b17d-shahr-ramadan')
+            OR passage_id IN ('b18b-dhikra','b18b-badal-dhikra','b18d-dunya-200','b18d-dunya-201',
+                              'b18e-akhira-badal-200','b18e-akhira-badal-201')
+            OR (passage_id IN ('b17c-dai','b17c-daan') AND context IN ('wasl','both'))
+            OR (passage_id IN ('b17a-basa-mediane','b17e-ayyam-ukhar') AND context IN ('waqf','both'))
         ORDER BY CAST(substr(variant_id,instr(variant_id,'.v')+2) AS INTEGER)"""):
         reader, pid, vid, page, facets = row
         ops = [r[0] for r in db.execute("SELECT op FROM variant_operations WHERE variant_id=? ORDER BY rank", (vid,))]
@@ -82,6 +89,68 @@ def populate(db, put, dump):
     for transmission in ("khalaf-an-hamza", "khallad-an-hamza"):
         for option in choices[transmission, "b14c-qul-waqf"]:
             add("2:140:13+14_waqf", transmission, option)
+    for pair in choices[reader, "b16b-abaahum-shayan"]:
+        add("2:170:17+20", reader, pair)
+
+    # A summary selects one realization at each linked word, never a free product.
+    def unique(matches, pid):
+        if len(matches) != 1:
+            raise ValueError(f"{pid}: expected one matching local reading, got {len(matches)}")
+        return matches[0]
+
+    for scope, pid, targets in (
+        ("2:177:12+15+18+19+24+25+34_wasl", "b17a-badal-dhat", ("b17d-qurba", "b17d-yatama")),
+        ("2:178:3+13+14+20_wasl", "b17b-badal-dhat-lin", ("b17d-untha", "b17d-bil-untha")),
+    ):
+        for summary in choices[reader, pid]:
+            method = summary[2]["dhat_ya"]
+            linked = [unique([x for x in choices[reader, target] if method in x[3]], target)
+                      for target in targets]
+            add(scope, reader, summary, *linked)
+
+    qalun = "qalun-an-nafi"
+    for summary in choices[qalun, "b17c-qalun-six"]:
+        mode = summary[2]["ya"]
+        linked = [unique([x for x in choices[qalun, pid] if x[2].get("choice") == mode], pid)
+                  for pid in ("b17c-dai", "b17c-daan")]
+        add("2:186:9+10+11+16+17_wasl", qalun, summary, *linked)
+
+    for transmission in ("khalaf-an-hamza", "khallad-an-hamza"):
+        for previous in ("isolated", "no_sakt", "sakt"):
+            if previous == "sakt" and transmission != "khalaf-an-hamza":
+                continue
+            scope = "2:184:13_waqf_" + ("" if previous == "isolated" else "after_") + previous
+            for stop in choices[transmission, "b17e-ayyam-ukhar"]:
+                allowed = stop[2]["previous"]
+                if previous in allowed or (previous == "sakt" and "sakt_if_khalaf" in allowed):
+                    add(scope, transmission, stop)
+
+    for transmission in ("hisham-an-ibn-amir", "khalaf-an-hamza", "khallad-an-hamza"):
+        for stop in choices[transmission, "b17a-basa-finale"]:
+            medial = unique(choices[transmission, "b17a-basa-mediane"], "b17a-basa-mediane")
+            add("2:177:42_waqf", transmission, stop, medial)
+
+    # Rawm is shared. These are four school memberships for three realizations.
+    susi = "susi-an-abu-amr"
+    for school in (1, 2):
+        for option in choices[susi, "b17d-shahr-ramadan"]:
+            if school in option[2]["schools"]:
+                add(f"2:185:1-2_wasl_school_{school}", susi, option)
+
+
+    # Keep these links local. No free product of the two sequences in 2:200.
+    warsh = "warsh-an-nafi"
+    for pair in choices[warsh, "b18b-badal-dhikra"]:
+        ra = unique([x for x in choices[warsh, "b18b-dhikra"]
+                     if x[0] == pair[2]["ra_variant"] and x[2]["ra"] == pair[2]["ra"]
+                     and pair[2]["badal_harakat"] in x[2]["allowed_badal"]], "b18b-dhikra")
+        add("2:200:7+10", warsh, pair, ra)
+    for verse, scope in ((200, "2:200:18+22"), (201, "2:201:7+10")):
+        pid = f"b18d-dunya-{verse}"
+        for badal in choices[warsh, f"b18e-akhira-badal-{verse}"]:
+            for method in badal[2]["allowed_when_linked"]:
+                dunya = unique([x for x in choices[warsh, pid] if method in x[3]], pid)
+                add(scope, warsh, dunya, badal)
 
 
 def combinations(db, reader=None, scope=None):

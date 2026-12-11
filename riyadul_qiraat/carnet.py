@@ -3,7 +3,7 @@ from collections import defaultdict
 from html import escape as h
 import json
 
-from .core import number, read
+from .core import number, read, require
 from . import __version__
 
 
@@ -37,10 +37,46 @@ KIND = {"explicit_named":"Attribution nommée", "collective":"Groupe", "contextu
 DEGREES = {"qasr":"qaṣr", "tawassut":"tawassuṭ", "ishba":"ishbāʿ"}
 
 
-def render(db, *, reader_id=None, through=None):
+FIRST_JUZ = ((1, 1), (2, 141))
+
+
+def verse_label(verse):
+    return f"{verse[0]}:{verse[1]}"
+
+
+def check_interval(db, start, end):
+    """Only whole verses of the verified lexical index can delimit a reader copy."""
+    for bound in (start, end):
+        require(isinstance(bound, tuple) and len(bound) == 2 and
+                all(type(i) is int and i > 0 for i in bound), "Borne invalide, indiquez une sourate et un verset")
+    require(start <= end, "Le début de la plage dépasse sa fin")
+    meta = read("sources/qul.json")
+    limit = meta["lexical_coverage_through"]
+    require(end <= number(limit), f"La couverture lexicale vérifiée s’arrête à {limit}")
+    for bound in (start, end):
+        require(verse_label(bound) in meta["location_sources"], f"Verset absent de l’index QUL · {verse_label(bound)}")
+    expected = [(w, *pos) for w in meta["verified_locations"] if start <= (pos := number(w))[:2] <= end]
+    sql = """SELECT location, surah, ayah, position FROM quran_words JOIN coverage USING(location)
+             WHERE kind='word' AND (surah, ayah) BETWEEN (?, ?) AND (?, ?) ORDER BY surah, ayah, position"""
+    actual = [tuple(row) for row in db.execute(sql, (*start, *end))]
+    require(expected and actual == expected, "Index QUL incomplet ou incohérent pour la plage demandée")
+
+
+def in_interval(words, start, end):
+    """Keep the entire passage or exclude it, including joins across a boundary."""
+    return bool(words) and all(start <= number(w)[:2] <= end for w in words)
+
+
+def render(db, *, reader_id=None, through=None, start=None):
     """The general copy includes transitions. A reader copy selects anchored attributions only."""
-    if through and not reader_id:
-        raise ValueError("Un périmètre individuel nécessite un rapporteur")
+    bounded = start is not None or through is not None
+    if bounded:
+        require(reader_id is not None, "Un périmètre individuel nécessite un rapporteur")
+        if start is None:
+            start = FIRST_JUZ[0]
+        if through is None:
+            through = number(read("sources/qul.json")["lexical_coverage_through"])
+        check_interval(db, start, through)
     reg = read("registry/readers.json")
     imams = {r["id"]:r["name_en"] for r in reg["readings"]}
     readers = {r["id"]:r["name_en"]+" ʿan "+imams[r["reading_id"]] for r in reg["narrations"]}
@@ -54,7 +90,7 @@ def render(db, *, reader_id=None, through=None):
     records = [json.loads(t[0]) for t in db.execute("SELECT raw_record FROM book_passages")]
     if reader_id is not None:
         records = [t for t in records if t["words"] and
-                   (not through or all(number(w)[:2] <= through for w in t["words"])) and
+                   (not bounded or in_interval(t["words"], start, through)) and
                    any(t["id"]+".v"+str(j) in groups for j in range(1,len(t["variants"])+1))]
         if not records:
             raise ValueError("Aucune fiche pour cette sélection")
@@ -71,7 +107,11 @@ def render(db, *, reader_id=None, through=None):
     count = len(groups)
     if reader_id is not None:
         heading = readers[reader_id]
-        scope = "Premier juzʾ · 1:1 à 2:141" if through == (2, 141) else f"Jusqu’à {endpoint}"
+        scope = f"Jusqu’à {endpoint}"
+        if (start, through) == FIRST_JUZ:
+            scope = "Premier juzʾ · 1:1 à 2:141"
+        elif bounded:
+            scope = f"De {verse_label(start)} à {verse_label(through)}"
         subtitle = (scope+" · Seules les modalités rattachées à un mot et à cette transmission sont affichées. "
                     "La numérotation d’origine est conservée. Les notes communes peuvent citer d’autres lecteurs.")
         count = sum(t["id"]+".v"+str(j) in groups for t in records for j in range(1,len(t["variants"])+1))
@@ -123,7 +163,10 @@ def render(db, *, reader_id=None, through=None):
                     out.append(f'<div class="who"><b>{KIND[kind]}</b> &nbsp; {h(names)}</div>')
                 for field, label in (("allowed_arid","ʿĀriḍ compatible"),("allowed_badal","Badal compatible")):
                     if facets.get(field):
-                        values = " / ".join(DEGREES.get(v,v) for v in facets[field])
+                        degrees = facets[field]
+                        values = " / ".join(str(DEGREES.get(v, v)) for v in degrees)
+                        if all(isinstance(v, int) for v in degrees):
+                            values += " temps"
                         out.append(f'<div class="who"><b>{label}</b> &nbsp; {h(values)}</div>')
                 out.append('</div>')
             if t.get("note"):
