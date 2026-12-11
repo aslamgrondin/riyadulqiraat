@@ -36,13 +36,32 @@ class TestQUL(unittest.TestCase):
         self.assertIn("2:6:6", words)
         self.assertIn("2:10:12", words)
         self.assertIn("2:25:34", words)
-        self.assertEqual(len(words),1196)
+        self.assertEqual(len(words),2522)
         self.assertIn("2:59:18", words)
         self.assertIn("2:74:37", words)
+        self.assertIn("2:91:30", words)
+        self.assertIn("2:105:25", words)
+        self.assertIn("2:106:1", words)
+        self.assertIn("2:123:18", words)
+        self.assertIn("2:124:1", words)
+        self.assertIn("2:141:15", words)
+        self.assertNotIn("2:142:1", words)
         self.assertEqual(len(words), len(set(words)))
         self.assertTrue(all(qul.LOCATION.fullmatch(w) for w in words))
         self.assertEqual({w.rsplit(":", 1)[0] for w in words}, set(manifest["location_sources"]))
         self.assertFalse(manifest["redistribute_text"])
+
+    def test_explicit_boundary_scope(self):
+        from scripts.verify_qul import pilot_range, AuditError
+        meta = qul._manifest()
+        end, extra = pilot_range(meta)
+        words = meta["verified_locations"]
+        self.assertEqual([w for w in words if tuple(map(int, w.split(":")[:2])) > end],
+                         meta["junction_only"])
+        self.assertEqual(extra, set(meta["junction_only"]))
+        for edge in (["2:106:2"], ["2:106:1", "2:106:2"], ["2:105:1"]):
+            with self.assertRaises(AuditError):
+                pilot_range({"lexical_coverage_through": "2:105", "junction_only": edge})
 
     def test_full_roundtrip_simulation(self):
         raw = archive(simulated_data())

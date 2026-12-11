@@ -1,4 +1,4 @@
-"""Regressions for rubʿ 2 to 4. Fixed expectations, not inferred from the engine."""
+"""Regressions for rubʿ 2 to 8. Fixed expectations, not inferred from the engine."""
 import json
 import unittest
 
@@ -25,8 +25,8 @@ class QuarterChecks(unittest.TestCase):
     def test_inventory(self):
         matrix = read("tests/inventory.json")
         self.assertEqual(len(matrix["readers"]), 20)
-        self.assertEqual(len(matrix["cases"]), 76)
-        domain = {"fath", "imala", "taqlil", "no_imala", "no_taqlil", "idgham", "no_idgham", "izhar"}
+        self.assertEqual(len(matrix["cases"]), 169)
+        domain = {"fath", "imala", "taqlil", "no_imala", "no_taqlil", "idgham", "no_idgham", "izhar", "ikhfa", "ghunna"}
         for pid, keys, when, *rules in matrix["cases"]:
             self.assertEqual(self.cache[0][pid]["words"], keys.split())
             for idx, reader in enumerate(matrix["readers"], 1):
@@ -38,8 +38,8 @@ class QuarterChecks(unittest.TestCase):
 
     def test_local_combinations(self):
         paths = combinations(self.db)
-        self.assertEqual(len(paths), 121)
-        self.assertEqual(len({(p["scope"], p["reader"], tuple(p["variants"])) for p in paths}), 121)
+        self.assertEqual(len(paths), 147)
+        self.assertEqual(len({(p["scope"], p["reader"], tuple(p["variants"])) for p in paths}), 147)
         known = {tuple(r) for r in self.db.execute("SELECT reader, variant_id FROM variant_attributions")}
         for path in paths:
             for vid in path["variants"]:
