@@ -15,6 +15,7 @@ from pathlib import Path
 from . import __version__, qul
 from .carnet import render
 from .context import combinations
+from .compare import compare, DEFAULT_READER
 from .core import ROOT, build, digest, dump, lines, query, read, require, validate
 
 
@@ -73,7 +74,7 @@ def exports(db, fmt="all"):
             cur=db.execute("SELECT * FROM "+t+" ORDER BY 1,2")
             result["csv/"+t+".csv"]=tabular([[x[0] for x in cur.description], *cur.fetchall()])
         review=[["passage_id","locations","variant_id","reader","fr","page","proof","issue","proposal","decision"]]
-        for x in query(db)["associations"]:
+        for x in query(db, limit=None)["associations"]:
             review.append([x["passage_id"]," ".join(x["words"]),x["variant_id"],x["reader"],x["fr"],x["page"],x["facets"].get("correction",{}).get("parallel_url",x["source_url"]),x["issue"],"",""])
         result["review.csv"]=tabular(review)
     return {k:v.encode("utf-8") if isinstance(v,str) else v for k,v in result.items()}
@@ -107,15 +108,16 @@ def public_package(db, stats):
         out[rel]=path.read_bytes()
     out["sources/release-files.json"]=(ROOT/"sources/release-files.json").read_bytes()
     out.update({"exports/public-safe/"+k:v for k,v in exports(db).items()})
+    released=read("sources/manifest.json")["date"]
     out["BUILD.json"]=dump({"profile":"public-safe","version":__version__,"stats":stats,"edition":"budur-1981",
                             "license":"pending","scientific_validation":False,"qul_asset_sha256":read("sources/qul.json")["sha256"],
-                            "schema_version":read("state/project.json")["schema_version"],"date":"2026-12-09",
+                            "schema_version":read("state/project.json")["schema_version"],"date":released,
                             "commit":git_revision()}).encode()
     out["SHA256SUMS.txt"]="".join(hashlib.sha256(out[k]).hexdigest()+"  "+k+"\n" for k in sorted(out)).encode()
     buf=io.BytesIO()
     with zipfile.ZipFile(buf,"w") as archive:
         for k,data in sorted(out.items()):
-            info=zipfile.ZipInfo(k,(2026,12,9,0,0,0))
+            info=zipfile.ZipInfo(k,(*map(int,released.split("-")),0,0,0))
             archive.writestr(info,data,compress_type=zipfile.ZIP_DEFLATED)
     with zipfile.ZipFile(buf) as archive:
         require(archive.testzip() is None,"CRC ZIP")
@@ -124,8 +126,9 @@ def public_package(db, stats):
 
 def main():
     parser=argparse.ArgumentParser(prog="python -m riyadul_qiraat")
-    parser.add_argument("command",choices=["combinations","doctor","import-qul","validate","build-db","query","status","export","package","resume","import-review"])
+    parser.add_argument("command",choices=["compare","combinations","doctor","import-qul","validate","build-db","query","status","export","package","resume","import-review"])
     parser.add_argument("--source",type=Path)
+    parser.add_argument("--against",default=DEFAULT_READER)
     parser.add_argument("--profile",choices=["public-safe","local-full"],default="public-safe")
     parser.add_argument("--format",choices=["all","json","jsonl","sqlite","csv","sql","html"],default="all")
     parser.add_argument("--mode",choices=["mentions","references","all"],default="all")
@@ -148,6 +151,12 @@ def main():
     private=args.profile=="local-full"
     require(not (cmd=="package" and private),"Aucun ZIP de données privées")
     db=build(private)
+    if cmd=="compare":
+        require(not any((args.op, args.any_op, args.exclude, args.facet, args.evidence, args.search,
+                         args.scope, args.book, args.edition, args.boundary, args.offset, args.limit != 200)),
+                "Les comparaisons portent sur les modalités complètes d’un mot, sans pagination")
+        return compare(db, word=args.word, reader=args.reader, against=args.against, context=args.context,
+                       passage=args.passage, category=args.category, mode=args.mode)
     if cmd=="combinations":
         return combinations(db,args.reader,args.scope)
     if cmd=="query":

@@ -10,7 +10,10 @@ def populate(db, put, dump):
     choices = defaultdict(list)
     for row in db.execute("""SELECT reader, passage_id, variant_id, page, facets FROM associations
         WHERE passage_id LIKE 'b8%' OR passage_id='b9d-nara-wasl'
-            OR passage_id IN ('b10c-alan-badal','b10c-qalu-alan') ORDER BY CAST(substr(variant_id,instr(variant_id,'.v')+2) AS INTEGER)"""):
+            OR passage_id IN ('b10c-alan-badal','b10c-qalu-alan','b11c-dunya-badal','b13a-badal-lin','b13c-dunya-badal',
+                              'b14b-badal-dhat-ya','b14c-qul-waqf')
+            OR (passage_id='b14a-musalla' AND context='waqf')
+        ORDER BY CAST(substr(variant_id,instr(variant_id,'.v')+2) AS INTEGER)"""):
         reader, pid, vid, page, facets = row
         ops = [r[0] for r in db.execute("SELECT op FROM variant_operations WHERE variant_id=? ORDER BY rank", (vid,))]
         choices[reader, pid].append((vid, page, json.loads(facets), ops))
@@ -64,6 +67,21 @@ def populate(db, put, dump):
                 add("2:71:17+18_wasl", reader, join, option)
         else:
             add("2:71:18_ibtida", reader, option)
+
+    # Each pair is atomic. The two vowels and three lengths do not form six paths.
+    for scope, pid in (("2:86:5+6", "b11c-dunya-badal"),
+                       ("2:106:4+18", "b13a-badal-lin"),
+                       ("2:114:24+28", "b13c-dunya-badal")):
+        for pair in choices[reader, pid]:
+            add(scope, reader, pair)
+
+    for option in choices[reader, "b14a-musalla"]:
+        add("2:125:11_waqf", reader, option)
+    for option in choices[reader, "b14b-badal-dhat-ya"]:
+        add("2:136:2+16+17+18+20+21", reader, option)
+    for transmission in ("khalaf-an-hamza", "khallad-an-hamza"):
+        for option in choices[transmission, "b14c-qul-waqf"]:
+            add("2:140:13+14_waqf", transmission, option)
 
 
 def combinations(db, reader=None, scope=None):
