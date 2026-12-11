@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "origin": "project",
   "categories": [
     {
@@ -379,6 +379,12 @@
       "parent": "imala",
       "ar": "إمالة جاء",
       "fr": "Imālah dans jāʾa"
+    },
+    {
+      "id": "imala.khaf",
+      "parent": "imala",
+      "ar": "إمالة خاف",
+      "fr": "Imālah de خاف"
     }
   ]
 }
