@@ -1,9 +1,11 @@
-"""Reproducible, offline review files for each of the 20 transmissions in juzʾ 1."""
+"""Reproducible, offline review files for all 20 transmissions over a verse range."""
+import argparse
 from collections import defaultdict
 import hashlib
 import io
 import json
 from pathlib import Path
+import re
 import sys
 import zipfile
 
@@ -11,34 +13,42 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from riyadul_qiraat import __version__
 from riyadul_qiraat.__main__ import atomic, tabular
-from riyadul_qiraat.carnet import render
+from riyadul_qiraat.carnet import FIRST_JUZ, check_interval, in_interval, render, verse_label
 from riyadul_qiraat.core import build, number, query, read, require, validate
 from scripts.verify_exports import Links
 
 
 def first_juz(db):
+    return selection(db)
+
+
+def selection(db, start=FIRST_JUZ[0], end=FIRST_JUZ[1]):
     """Emit the same associations in three formats. No private QUL text is read."""
     require(not db.execute("SELECT 1 FROM quran_words WHERE original IS NOT NULL LIMIT 1").fetchone(),
             "Une base sans texte privé est requise")
     require(not db.execute("SELECT 1 FROM book_passages WHERE local_text IS NOT NULL LIMIT 1").fetchone(),
             "Texte éditorial privé interdit")
-    require(db.execute("SELECT count(*) FROM quran_words WHERE surah=1 OR (surah=2 AND ayah<=141)").fetchone()[0] == 2522,
-            "Index du premier juzʾ incomplet")
+    check_interval(db, start, end)
+    left, right = verse_label(start), verse_label(end)
+    scope = "du premier juzʾ" if (start, end) == FIRST_JUZ else f"de {left} à {right}"
     reg = read("registry/readers.json")
     imams = {r["id"]: r["name_en"] for r in reg["readings"]}
     by_reader = defaultdict(list)
     for r in query(db, limit=None)["associations"]:
-        if r["words"] and all(number(w)[:2] <= (2, 141) for w in r["words"]):
+        if in_interval(r["words"], start, end):
             by_reader[r["reader"]].append(r)
-    require(set(by_reader) == {r["id"] for r in reg["narrations"]}, "Registre incohérent")
+    roles = {r["id"] for r in reg["narrations"]}
+    require(len(roles) == 20 and set(by_reader) <= roles, "Registre incohérent")
+    require(len(by_reader) == len(roles), f"Plage non exportable de {left} à {right}. "
+            f"L’archive exige au moins une fiche par transmission ({len(by_reader)}/20 dans cette plage).")
     files = {}
-    manifest = {"version": __version__, "edition": "budur-1981", "range": ["1:1", "2:141"],
+    manifest = {"version": __version__, "edition": "budur-1981", "range": [left, right],
                 "coverage": "partial", "scientifically_validated": False, "readers": []}
-    intro = ["# Riyadul Qira’at · Les vingt transmissions du premier juzʾ",
+    intro = [f"# Riyadul Qira’at · Les vingt transmissions {scope}",
              "Barrau et Aslam · Al-Budūr az-Zāhirah, édition de Beyrouth, 1981 · v"+__version__,
              "Décompressez l’archive. Ouvrez dans le dossier Carnets le fichier HTML du rapporteur voulu. "
              "Son sommaire mène aux fiches par verset. Les numéros des modalités sont ceux du carnet général.",
-             "Chaque carnet contient les modalités indexées pour ce rapporteur entre 1:1 et 2:141. "
+             f"Chaque carnet contient les modalités indexées pour ce rapporteur entre {left} et {right}. "
              "Les règles sans position lexicale et les remarques sans attribution restent dans le carnet général. "
              "Les notes communes peuvent citer d’autres lecteurs. L’absence de fiche ne prouve aucun accord. "
              "Ces synthèses requièrent une relecture scientifique humaine.",
@@ -54,7 +64,7 @@ def first_juz(db):
         ids = {x["variant_id"] for x in rows}
         passages = {x["passage_id"] for x in rows}
         require(len(ids) == len(rows), "Modalité dupliquée pour "+role)
-        page = render(db, reader_id=role, through=(2, 141))
+        page = render(db, reader_id=role, start=start, through=end)
         links = Links()
         links.feed(page)
         links.close()
@@ -93,14 +103,35 @@ def make_archive(files):
     return out.getvalue()
 
 
-if __name__ == "__main__":
+def verse(value):
+    if not re.fullmatch(r"[1-9][0-9]{0,2}:[1-9][0-9]{0,2}", value):
+        raise argparse.ArgumentTypeError("Utilisez le format sourate:verset, par exemple 2:142")
+    return number(value)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Exporter les vingt transmissions du premier juzʾ ou d’une plage de versets.")
+    parser.add_argument("--start", type=verse, metavar="S:V", help="Premier verset inclus")
+    parser.add_argument("--end", type=verse, metavar="S:V", help="Dernier verset inclus")
+    args = parser.parse_args(argv)
+    if (args.start is None) != (args.end is None):
+        parser.error("Indiquez --start et --end ensemble ou omettez les deux pour le premier juzʾ")
+    start, end = FIRST_JUZ if args.start is None else (args.start, args.end)
     db = build()
     try:
         validate(db)
-        files = first_juz(db)
+        try:
+            files = selection(db, start, end)
+        except ValueError as exc:
+            parser.error(str(exc))
         archive = make_archive(files)
-        name = f"Riyadul-Qiraat-Juz-01-20-transmissions-v{__version__}.zip"
+        scope = "Juz-01" if (start, end) == FIRST_JUZ else f"{start[0]}-{start[1]}-a-{end[0]}-{end[1]}"
+        name = f"Riyadul-Qiraat-{scope}-20-transmissions-v{__version__}.zip"
         atomic(ROOT/"exports"/name, archive)
         print(name, len(files), json.loads(files["manifest.json"])["associations"], hashlib.sha256(archive).hexdigest())
     finally:
         db.close()
+
+
+if __name__ == "__main__":
+    main()

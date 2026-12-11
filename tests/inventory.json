@@ -1176,6 +1176,540 @@
       "2:139:2",
       "both",
       "no_idgham 6"
+    ],
+    [
+      "b15d-nas-142",
+      "2:142:4",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b15d-nas-143",
+      "2:143:8",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b15d-binnas",
+      "2:143:43",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b15d-linnas",
+      "2:150:17",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b15d-wallahum",
+      "2:142:6",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b15d-huda-allah",
+      "2:143:34",
+      "waqf",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b15d-tardaha",
+      "2:144:9",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b15d-nara",
+      "2:144:2",
+      "both",
+      "imala 5 6 11 12 13 14 19 20",
+      "taqlil 2"
+    ],
+    [
+      "b15d-hujja",
+      "2:150:19",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b15d-hikma",
+      "2:151:12",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b15d-rahma",
+      "2:157:6",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b15d-jaaka",
+      "2:145:26",
+      "both",
+      "imala 8 11 12 19 20"
+    ],
+    [
+      "b15d-linalama-man",
+      "2:143:20 2:143:21",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b15d-falanuwalliyannaka-qibla",
+      "2:144:7 2:144:8",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b15d-kitab-bikulli",
+      "2:145:5 2:145:6",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b16d-huda-159",
+      "2:159:8",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b16d-huda-175",
+      "2:175:5",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b16d-nas-159",
+      "2:159:13",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b16d-nas-161",
+      "2:161:12",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b16d-nas-165",
+      "2:165:2",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b16d-ahya",
+      "2:164:24",
+      "both",
+      "imala 13 14",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b16d-yara",
+      "2:165:18",
+      "both",
+      "waqf:imala 5 6 11 12 13 14 19 20",
+      "waqf:taqlil 2",
+      "wasl:imala 6",
+      "wasl:fath 6",
+      "wasl:no_imala 1 2 3 4 5 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+      "wasl:no_taqlil 2"
+    ],
+    [
+      "b16d-nar-164",
+      "2:164:8",
+      "both",
+      "imala 5 6 14",
+      "taqlil 2"
+    ],
+    [
+      "b16d-nar-167",
+      "2:167:23",
+      "both",
+      "imala 5 6 14",
+      "taqlil 2"
+    ],
+    [
+      "b16d-nar-175",
+      "2:175:11",
+      "both",
+      "imala 5 6 14",
+      "taqlil 2"
+    ],
+    [
+      "b16d-safa",
+      "2:158:2",
+      "both",
+      "no_imala 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+      "no_taqlil 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"
+    ],
+    [
+      "b16d-idh-tabarra",
+      "2:166:1 2:166:2",
+      "wasl",
+      "idgham 5 6 7 11 12 13 14 19 20"
+    ],
+    [
+      "b16d-bal-nattabiu",
+      "2:170:9 2:170:10",
+      "wasl",
+      "idgham 13 14",
+      "ghunna 13 14"
+    ],
+    [
+      "b16d-kabir-170",
+      "2:170:2 2:170:3",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b16d-kabir-175",
+      "2:175:6 2:175:7",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b16d-kabir-176",
+      "2:176:5 2:176:6",
+      "wasl",
+      "idgham 6 17",
+      "izhar 17"
+    ],
+    [
+      "b16d-junah",
+      "2:158:13 2:158:14",
+      "wasl",
+      "no_idgham 6"
+    ],
+    [
+      "b17d-ata-mal",
+      "2:177:19",
+      "waqf",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-ata-zakat",
+      "2:177:34",
+      "waqf",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-yatama",
+      "2:177:25",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-itada",
+      "2:178:32",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-huda",
+      "2:185:7",
+      "waqf",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-al-huda",
+      "2:185:11",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-hadakum",
+      "2:185:42",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b17d-qurba",
+      "2:177:24",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b17d-qatla",
+      "2:178:8",
+      "waqf",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b17d-untha",
+      "2:178:13",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b17d-bil-untha",
+      "2:178:14",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b17d-khafa",
+      "2:182:2",
+      "both",
+      "imala 11 12"
+    ],
+    [
+      "b17d-lil-nas-1",
+      "2:185:8",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b17d-lil-nas-2",
+      "2:187:63",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b17d-al-nas",
+      "2:188:14",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b17d-rahma",
+      "2:178:30",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b17d-afa",
+      "2:187:22",
+      "both",
+      "no_imala 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+      "no_taqlil 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"
+    ],
+    [
+      "b17d-taam-miskin",
+      "2:184:18 2:184:19",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b17d-shahr-ramadan",
+      "2:185:1 2:185:2",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b17d-yatabayyana-lakum",
+      "2:187:34 2:187:35",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b17d-masajid-tilka",
+      "2:187:53 2:187:54",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b17d-bada-dhalika",
+      "2:178:33 2:178:34",
+      "wasl",
+      "no_idgham 6"
+    ],
+    [
+      "b17d-sami-alim",
+      "2:181:13 2:181:14",
+      "wasl",
+      "no_idgham 6"
+    ],
+    [
+      "b17d-fidya-taam",
+      "2:184:17 2:184:18",
+      "wasl",
+      "no_idgham 6"
+    ],
+    [
+      "b17d-uhilla-lakum",
+      "2:187:1 2:187:2",
+      "wasl",
+      "no_idgham 6"
+    ],
+    [
+      "b18d-ahilla",
+      "2:189:3",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b18d-kamila",
+      "2:196:58",
+      "waqf",
+      "imala 13 14"
+    ],
+    [
+      "b18d-tahluka",
+      "2:195:9",
+      "waqf",
+      "imala 13 14",
+      "fath 13 14"
+    ],
+    [
+      "b18d-lil-nas",
+      "2:189:7",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b18d-al-nas",
+      "2:200:12",
+      "both",
+      "imala 5"
+    ],
+    [
+      "b18d-ittaqa",
+      "2:189:19",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b18d-itada-1",
+      "2:194:8",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b18d-itada-2",
+      "2:194:14",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b18d-adhan",
+      "2:196:24",
+      "waqf",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b18d-hadakum",
+      "2:198:20",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2",
+      "fath 2"
+    ],
+    [
+      "b18d-dunya-200",
+      "2:200:18",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b18d-dunya-201",
+      "2:201:7",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b18d-taqwa",
+      "2:197:26",
+      "both",
+      "imala 11 12 13 14 19 20",
+      "taqlil 2 5 6",
+      "fath 2"
+    ],
+    [
+      "b18d-kafirin",
+      "2:191:25",
+      "both",
+      "imala 5 6 14 17",
+      "taqlil 2"
+    ],
+    [
+      "b18d-nar",
+      "2:201:14",
+      "both",
+      "imala 5 6 14",
+      "taqlil 2"
+    ],
+    [
+      "b18d-haythu-thaqiftumuhum",
+      "2:191:2 2:191:3",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b18d-manasikakum",
+      "2:200:3",
+      "both",
+      "idgham 6"
+    ],
+    [
+      "b18d-yaqulu-200",
+      "2:200:14 2:200:15",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b18d-yaqulu-201",
+      "2:201:3 2:201:4",
+      "wasl",
+      "idgham 6"
+    ],
+    [
+      "b18d-haram-bishahr",
+      "2:194:2 2:194:3",
+      "wasl",
+      "no_ikhfa 6"
+    ],
+    [
+      "b18d-ashad-dhikra",
+      "2:200:9 2:200:10",
+      "wasl",
+      "no_idgham 6"
     ]
   ]
 }

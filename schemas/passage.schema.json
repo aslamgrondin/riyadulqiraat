@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Al-Budur pilot record 0.3.0",
+  "title": "Al-Budur pilot record 0.3.1",
   "type": "object",
   "required": [
     "id",
@@ -114,7 +114,8 @@
         "ya.zawaid",
         "ikhfa.ghunna",
         "imala.diyar",
-        "imala.jaa"
+        "imala.jaa",
+        "imala.khaf"
       ]
     },
     "ref": {

@@ -1,6 +1,6 @@
 [project]
 name = "riyadul-qiraat"
-version = "0.2.3"
+version = "0.2.4"
 description = "Indexed Qira'at research pilot"
 requires-python = ">=3.12"
 dependencies = []

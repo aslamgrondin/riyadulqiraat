@@ -150,3 +150,50 @@ python -m riyadul_qiraat query --word 2:140:14 --reader khalaf-an-hamza --contex
 ```
 
 En 2:136, `badal_targets` identifie quatre mots, `dhat_ya_targets` les deux autres. `allowed_arid` décrit les durées finales compatibles à l’arrêt sur النبيون, d’après la p. 22. `arid_basis.derived` permet de distinguer cette application des quatre couples cités p. 40.
+
+## Export par intervalle et contrôle du neuvième quart
+
+```sh
+python scripts/export_readers.py --start 2:142 --end 2:157
+python -m riyadul_qiraat query --word 2:142:8 --reader rawh-an-yaqub --context wasl
+python -m riyadul_qiraat query --word 2:157:7 --reader khalaf-an-hamza --context waqf
+```
+
+Les bornes indiquent les sourates et versets, sans rang du mot. L’export repose sur la base de diffusion. Il vérifie l’index de l’intervalle et exige au moins une fiche attribuée à chaque transmission pour constituer les vingt carnets. Le classement conserve les identifiants du carnet général. L’archive réunit les copies HTML, CSV et JSONL, un index de lecture, un manifeste et les empreintes des fichiers. Les limites de la sélection et la validation scientifique en attente figurent dans `manifest.json`.
+
+En 2:154:10, interroger séparément `b15c-bal-hamza` pour la jonction et `b15c-ahya-waqf` pour la finale. Le moteur ne forme aucun produit de ces choix. Les [applications de la règle de شَيْءٍ](budur-0015e.md) conservent les mêmes opérations pour les deux mots et le préfixe de 2:155:2 dans `facets.prefix`.
+
+## Dixième quart · Requêtes de contrôle
+
+```sh
+python scripts/export_readers.py --start 2:158 --end 2:176
+python -m riyadul_qiraat query --word 2:165:18 --reader susi-an-abu-amr --context wasl
+```
+
+Les quatre couples de Warsh entre آباؤهم et شيئًا en 2:170 sont conservés sans produit supplémentaire. L’inventaire de يَرَى en 2:165 distingue la liaison et l’arrêt. La limite du quart provient de la transition vers 2:177.
+
+## Onzième quart · Requêtes de contrôle
+
+```sh
+python scripts/export_readers.py --start 2:177 --end 2:188
+python -m riyadul_qiraat query --word 2:186:9 --reader qalun-an-nafi --context wasl --passage b17c-qalun-six
+```
+
+En 2:184, Yaʿqūb suit la lecture en tāʾ de تَطَوَّعَ. En 2:158 il suit la lecture en yāʾ. Les quatre et six combinaisons de Warsh en 2:177–178, les six de Qālūn en 2:186, les choix sur أُخَرَ et الْبَأْسَاءِ et les deux avis sur شَهْرُ رَمَضَانَ sont conservés par contexte.
+
+## Migration du contrat de données 0.3.0 vers 0.3.1
+
+Le schéma de passage et le registre des catégories ajoutent `imala.khaf`. Cette catégorie décrit خاف en 2:182:2 et conserve le parent `imala`. Les fiches 0.3.0 restent lisibles. Un validateur qui fige les catégories doit charger ensemble [le schéma](../schemas/passage.schema.json) et [le registre](../registry/ontology.json) avant de lire le lot 0017. Aucun identifiant antérieur ne change.
+
+Les données canoniques restent en JSONL. La structure SQL reste en `user_version 300`. Recréer les projections dans un dossier de travail à partir de cette version avec `python -m riyadul_qiraat export --profile public-safe --format all`, puis contrôler les résultats avec `python scripts/verify_snapshot.py`. Les revues et l’archive QUL privée restent séparées.
+
+Le contrôle des inventaires admet un préfixe de contexte sur une opération, par exemple `wasl:imala`. L’absence de préfixe conserve la portée de la ligne. Les deux avis de lecture sur شهر رمضان sont identifiés par des portées distinctes. Le rawm leur est commun et ne doit être compté qu’une fois lorsqu’on dénombre les réalisations phonétiques.
+
+## Douzième quart · Requêtes de contrôle
+
+```sh
+python scripts/export_readers.py --start 2:189 --end 2:202
+python -m riyadul_qiraat query --word 2:200:10 --reader warsh-an-nafi --context wasl --passage b18b-badal-dhikra
+```
+
+En 2:200, Warsh a cinq combinaisons entre آباءكم et ذكرًا. Le tawassuṭ du badal impose le tafkhīm du rāʾ. Les liaisons de الدنيا avec الآخرة en 2:200 et 2:201 sont traitées séparément, avec quatre couples déduits pour chacune.
