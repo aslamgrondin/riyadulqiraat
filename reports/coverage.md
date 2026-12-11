@@ -1,6 +1,6 @@
-# Couverture au 10 décembre 2026
+# Couverture au 11 décembre 2026
 
-Le registre repère les débuts des 114 sourates du livre. Le dépouillement porte uniquement sur les conventions et transitions étudiées, al-Fātiḥah et le début d’al-Baqarah, jusqu’au bilan du huitième quart d’Al-Budūr, Beyrouth, 1981. Cet état partiel ne donne pas un taux d’achèvement du livre.
+Le registre repère les débuts des 114 sourates du livre. Le dépouillement porte uniquement sur les conventions et transitions étudiées, al-Fātiḥah et le début d’al-Baqarah, jusqu’au bilan du douzième quart d’Al-Budūr, Beyrouth, 1981. Cet état partiel ne donne pas un taux d’achèvement du livre.
 
 | Périmètre | Fiches | Modalités | Liens de transmission |
 | --- | ---: | ---: | ---: |
@@ -12,15 +12,19 @@ Le registre repère les débuts des 114 sourates du livre. Le dépouillement por
 | Sixième quart, 2:92–105, p. 37–38 | 40 | 76 | 394 |
 | Septième quart, 2:106–123, p. 38–39 | 68 | 136 | 466 |
 | Huitième quart, 2:124–141, p. 39–41 | 68 | 158 | 699 |
-| Total | 535 | 1 251 | 5 197 |
+| Neuvième quart, 2:142–157, p. 41–43 | 57 | 136 | 603 |
+| Dixième quart, 2:158–176, p. 43–44 | 61 | 124 | 610 |
+| Onzième quart, 2:177–188, p. 44–46 | 69 | 169 | 678 |
+| Douzième quart, 2:189–202, p. 47–48 | 69 | 171 | 463 |
+| Total | 791 | 1 851 | 7 551 |
 
-Les 39 fichiers de données comprennent 519 fiches avec modalités. Les 16 autres incluent des remarques de structure, de classement et des rappels sans attribution détaillée. Le jeu rassemble 1 280 mentions liées à des modalités, 10 mentions générales et 71 renvois. Il décrit 147 combinaisons locales sélectionnées. Plusieurs modalités peuvent s’appliquer à la même occurrence.
+Les 59 fichiers de données comprennent 771 fiches avec modalités. Les 20 autres incluent des remarques de structure, de classement et des rappels sans attribution détaillée. Le jeu rassemble 1 853 mentions liées à des modalités, 10 mentions générales et 162 renvois. Il décrit 210 parcours locaux, dont certains distinguent des conditions ou des avis partageant une même réalisation.
 
 ## Repères QUL
 
-Le profil privé conserve les 77 432 mots et 6 236 marqueurs des 114 sourates. Le profil de diffusion contient uniquement les clés des 2 522 positions lexicales des 148 versets du premier juzʾ. Parmi elles, 503 sont liées à une fiche, repères structurels inclus. Une clé sans notice ne vaut jamais consensus. Les signes de quart attachés au premier mot restent dans la chaîne originale privée et ne créent aucune clé.
+Le profil privé conserve les 77 432 mots et 6 236 marqueurs des 114 sourates. Le profil de diffusion contient uniquement les clés des 3 813 positions lexicales des 209 versets couverts. Parmi elles, 744 sont liées à une fiche, repères structurels inclus. Une clé sans notice ne vaut jamais consensus. Les signes de quart attachés au premier mot restent dans la chaîne originale privée et ne créent aucune clé.
 
-## Six points de source ouverts
+## Onze fiches avec une réserve de source
 
 - **b2-disputed** · Distinguer une proposition personnelle de l’auteur d’une attribution aux dix pour une reprise de Barāʾah.
 - **b4-idgham-waw** · Examiner la différence du lemme et du commentaire à propos du wāw en 2:7:9–10.
@@ -28,6 +32,12 @@ Le profil privé conserve les 77 432 mots et 6 236 marqueurs des 114 sourates. L
 - **b8b-yaadam-warsh** · Établir sur preuve le détail des longueurs du vocatif et du badal en 2:33:2.
 - **b13a-nansakh** · Vérifier sur l’imprimé p. 38 la voyelle du premier nūn chez Ibn ʿĀmir.
 - **b13c-yuqbalu** · Vérifier sur l’imprimé p. 39 le pronom suivant يقبل.
+
+- **b17a-basa-finale** · Les deux transcriptions de la p. 45 donnent « والقصر بقدر ألفين ». Vérifier le qaṣr sur l’imprimé avant de lui attribuer une durée.
+- **b17c-litukmilu** · Le titre de la notice sur Shamela porte ولتكلموا. Islamweb et QUL donnent la séquence de lettres de ولتكملوا. Contrôle de l’imprimé en attente.
+- **b17e-fahuwa** · Application déduite à فَهُوَ. Le rappel ne détaille pas les lecteurs.
+- **b17e-fahuwa-waqf** · Application déduite du parallèle وَهُوَ. À contrôler avec la voyelle du hāʾ.
+- **b18a-watu** · Shamela juxtapose ورش السوسي. Islamweb donne ورش والسوسي. Vérifier la conjonction sur l’imprimé p. 47.
 
 Voir [le registre des questions](unresolved.jsonl), qui couvre aussi les droits, la collation éditoriale, la revue scientifique et la publication. Aucune validation humaine n’est enregistrée.
 
@@ -39,4 +49,12 @@ Les 346 mots du [septième quart](../docs/revue013.md) ajoutent 345 clés au pil
 
 Les 337 mots du [huitième quart](../docs/revue014.md) ajoutent 71 positions reliées à une fiche. Les 68 fiches comprennent 43 fiches issues des notices et 25 [entrées d’inventaire](../docs/inventory014.md). Les onze mentions d’إبراهيم dans le quart ont chacune leur ancrage.
 
-Les 20 carnets du premier juzʾ réunissent 5 040 attributions sur 516 fiches rattachées à des mots. Les 157 autres attributions se rapportent à trois fiches sans clé lexicale. Seize fiches du carnet général sont dépourvues de modalités. Les 148 versets sont indexés lexicalement, ce qui ne certifie pas l’exhaustivité des règles de lecture.
+Les 20 carnets du premier juzʾ réunissent 5 040 attributions sur 516 fiches rattachées à des mots. Les 157 autres attributions se rapportent à trois fiches sans clé lexicale. Seize fiches de ce premier juzʾ sont dépourvues de modalités. Les 148 versets sont indexés lexicalement, ce qui ne certifie pas l’exhaustivité des règles de lecture.
+
+Les 297 mots du [neuvième quart](../docs/revue015.md) ajoutent 50 positions liées à une fiche. Les 57 fiches comprennent 21 notices initiales, 15 fiches consacrées aux rappels et au repère final, 15 [entrées d’inventaire](../docs/inventory015.md) et 6 [applications aux deux formes de شَيْءٍ](../docs/budur-0015e.md). Les vingt carnets du quart réunissent 603 attributions sur 56 fiches. Le repère final reste dans le carnet général.
+
+Le [relevé du dixième quart](../docs/revue016.md) concerne 355 mots, 53 positions reliées et 610 attributions. Les [inventaires](../docs/inventory016.md) complètent les notices.
+
+Le [relevé du onzième quart](../docs/revue017.md) concerne 331 mots, 76 positions reliées et 678 attributions. Les [inventaires](../docs/inventory017.md) complètent les notices.
+
+Le [relevé du douzième quart](../docs/revue018.md) concerne 308 mots, 62 positions reliées et 463 attributions. Les [inventaires](../docs/inventory018.md) complètent les notices.

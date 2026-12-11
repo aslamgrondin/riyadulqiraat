@@ -1,18 +1,24 @@
-# Contrôles de la version 0.2.3
+# Contrôles de la version 0.2.4
 
 | Contrôle | Résultat observé |
 | --- | --- |
-| Python | 70 tests réussis, dont les régressions sur les inventaires et la compatibilité des modalités |
-| JavaScript | 10 132 vérifications réussies, dont 2 954 comparaisons de référence et 6 760 contrôles d’inventaires |
-| Inventaires | 169 fiches × 20 transmissions × 2 contextes, vérifiées dans les deux moteurs |
-| Concordance | 535 fiches, 5 197 liens, 10 mentions générales et 147 parcours locaux concordants |
+| Python | 96 tests réussis |
+| JavaScript | 16 233 vérifications réussies, dont 5 815 comparaisons de référence et 9 880 contrôles d’inventaires |
+| Inventaires | 247 fiches × 20 transmissions × 2 contextes, vérifiées dans les deux moteurs |
+| Concordance | 791 fiches, 7 551 liens, 10 mentions générales et 210 parcours locaux |
 | Projections | Les deux fichiers SQL sont rechargeables en mémoire sans erreur d’intégrité ni de clé étrangère |
-| HTML | 535 fiches, tous les identifiants de modalités et 188 destinations internes contrôlés |
-| QUL privé | 83 668 chaînes contrôlées à l’identique, 2 522 positions du pilote retrouvées et aucun marqueur inconnu |
+| HTML | 791 fiches, tous les identifiants de modalités et 273 destinations internes contrôlés |
+| QUL privé | 83 668 chaînes contrôlées à l’identique, 3 813 positions du pilote retrouvées et aucun marqueur inconnu |
 
-Les 2 954 comparaisons se rapportent à 2 933 cas distincts. Un même cas peut nécessiter plusieurs requêtes. Les résultats d’un moteur ne jouent pas le rôle de référence scientifique pour l’autre. Les attentes sont conservées dans les jeux de référence. Les tests ne certifient pas la compréhension de toutes les nuances du livre.
+Les 5 815 comparaisons se rapportent à 5 794 cas distincts. Les attentes proviennent des grilles de contrôle. Les tests ne certifient pas l’interprétation du livre.
 
 ## Points sensibles vérifiés
+
+**[2:189–202](../docs/revue018.md)** · 1440 contrôles de référence supplémentaires. En 2:200, Warsh a cinq combinaisons entre آباءكم et ذكرًا. Le tawassuṭ du badal impose le tafkhīm du rāʾ. Les liaisons de الدنيا avec الآخرة en 2:200 et 2:201 sont traitées séparément, avec quatre couples déduits pour chacune.
+
+**[2:177–188](../docs/revue017.md)** · 542 contrôles de référence supplémentaires. En 2:184, Yaʿqūb suit la lecture en tāʾ de تَطَوَّعَ. En 2:158 il suit la lecture en yāʾ. Les quatre et six combinaisons de Warsh en 2:177–178, les six de Qālūn en 2:186, les choix sur أُخَرَ et الْبَأْسَاءِ et les deux avis sur شَهْرُ رَمَضَانَ sont conservés par contexte.
+
+**[2:158–176](../docs/revue016.md)** · 500 contrôles de référence supplémentaires. Les quatre couples de Warsh entre آباؤهم et شيئًا en 2:170 sont conservés sans produit supplémentaire. L’inventaire de يَرَى en 2:165 distingue la liaison et l’arrêt. La limite du quart provient de la transition vers 2:177.
 
 - **2:31** · Qālūn et Warsh ont chacun 18 parcours documentés jusqu’à l’arrêt sur le dernier mot, avec deux logiques différentes. Les 13 possibilités d’arrêt de chacun des deux transmetteurs de Ḥamzah sur le démonstratif sont vérifiées séparément.
 - **2:49** · L’arrêt sur سوء appelle deux possibilités et celui sur بلاء cinq pour chacun des rapporteurs concernés.
@@ -45,4 +51,10 @@ Les 2 954 comparaisons se rapportent à 2 933 cas distincts. Un même cas peut n
 - **2:140** · Les tests excluent le cumul du naql et du taḥqīq de la seconde hamza chez Ḥamzah. Les deux rôles de Khalaf et les deux contextes d’entrée sont distingués.
 - **Carnets individuels** · Les 5 040 associations sont comparées aux attributions SQL. Les contrôles portent sur les identifiants HTML, les liens, l’ordre des CSV et des JSONL et la séparation des vingt transmissions.
 
-[Huitième quart](../docs/revue014.md) · [Inventaires du huitième quart](../docs/inventory014.md) · [Septième quart](../docs/revue013.md) · [Inventaires du septième quart](../docs/inventory013.md) · [Sixième quart](../docs/revue012.md) · [Inventaires du sixième quart](../docs/inventory012.md) · [Cinquième quart](../docs/revue011.md) · [Inventaires du cinquième quart](../docs/inventory011.md) · [Quatrième quart](../docs/revue010.md) · [Inventaires du quatrième quart](../docs/inventory010.md) · [Collation](../docs/collation-0007.md) · [Troisième quart](../docs/revue009.md) · [Inventaires](../docs/inventory009.md)
+- **2:142** · Les trois couples hāʾ et mīm en liaison et l’arrêt commun sont contrôlés par transmission contre le renvoi de 2:93.
+- **2:143** · Les trois degrés de badal de Warsh et les six couples avec un arrêt en sukūn sur لرءوف restent distincts.
+- **2:148 et 2:155** · Le préfixe de بِشَيْءٍ appartient à la clé du mot. La liaison et l’arrêt excluent les lectures non attestées pour les transmissions testées.
+- **2:154 et 2:157** · Les deux hamzas d’أحياء sont traitées séparément. Les deux emplois de أولئك avec ou sans wāw sont distingués. Le repère المهتدون ne crée aucune attribution.
+- **Export du neuvième quart** · Les 603 attributions des vingt carnets concordent avec la base, y compris les identifiants et l’ordre des lignes CSV et JSONL.
+
+[Neuvième quart](../docs/revue015.md) · [Inventaires du neuvième quart](../docs/inventory015.md) · [Huitième quart](../docs/revue014.md) · [Inventaires du huitième quart](../docs/inventory014.md) · [Septième quart](../docs/revue013.md) · [Inventaires du septième quart](../docs/inventory013.md) · [Sixième quart](../docs/revue012.md) · [Inventaires du sixième quart](../docs/inventory012.md) · [Cinquième quart](../docs/revue011.md) · [Inventaires du cinquième quart](../docs/inventory011.md) · [Quatrième quart](../docs/revue010.md) · [Inventaires du quatrième quart](../docs/inventory010.md) · [Collation](../docs/collation-0007.md) · [Troisième quart](../docs/revue009.md) · [Inventaires](../docs/inventory009.md)
