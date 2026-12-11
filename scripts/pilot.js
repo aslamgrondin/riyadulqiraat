@@ -49,6 +49,68 @@ function combinations(engine) {
   for(const reader of ["khalaf-an-hamza","khallad-an-hamza"])
     for(const stop of get(reader,"b14c-qul-waqf","waqf"))
       append("2:140:13+14_waqf",reader,[stop]);
+  for(const pair of get(warsh,"b16b-abaahum-shayan","wasl"))
+    append("2:170:17+20",warsh,[pair]);
+
+  // A summary selects one realization at each linked word, never a free product.
+  function unique(matches,pid) {
+    if(matches.length!==1)throw new Error(pid+": expected one matching local reading, got "+matches.length);
+    return matches[0];
+  }
+  for(const [scope,pid,targets] of [
+    ["2:177:12+15+18+19+24+25+34_wasl","b17a-badal-dhat",["b17d-qurba","b17d-yatama"]],
+    ["2:178:3+13+14+20_wasl","b17b-badal-dhat-lin",["b17d-untha","b17d-bil-untha"]]
+  ]) {
+    for(const summary of get(warsh,pid,"wasl")) {
+      const linked=targets.map(target=>unique(get(warsh,target,"wasl")
+        .filter(x=>x.ops.includes(summary.facets.dhat_ya)),target));
+      append(scope,warsh,[summary,...linked]);
+    }
+  }
+  const qalun="qalun-an-nafi";
+  for(const summary of get(qalun,"b17c-qalun-six","wasl")) {
+    const linked=["b17c-dai","b17c-daan"].map(pid=>unique(get(qalun,pid,"wasl")
+      .filter(x=>x.facets.choice===summary.facets.ya),pid));
+    append("2:186:9+10+11+16+17_wasl",qalun,[summary,...linked]);
+  }
+  for(const reader of ["khalaf-an-hamza","khallad-an-hamza"]) {
+    for(const previous of ["isolated","no_sakt","sakt"]) {
+      if(previous==="sakt"&&reader!=="khalaf-an-hamza")continue;
+      const scope="2:184:13_waqf_"+(previous==="isolated"?"":"after_")+previous;
+      for(const stop of get(reader,"b17e-ayyam-ukhar","waqf")) {
+        const allowed=stop.facets.previous;
+        if(allowed.includes(previous)||(previous==="sakt"&&allowed.includes("sakt_if_khalaf")))
+          append(scope,reader,[stop]);
+      }
+    }
+  }
+  for(const reader of ["hisham-an-ibn-amir","khalaf-an-hamza","khallad-an-hamza"]) {
+    for(const stop of get(reader,"b17a-basa-finale","waqf")) {
+      const medial=unique(get(reader,"b17a-basa-mediane","waqf"),"b17a-basa-mediane");
+      append("2:177:42_waqf",reader,[stop,medial]);
+    }
+  }
+  // Rawm is shared. These are four school memberships for three realizations.
+  const susi="susi-an-abu-amr";
+  for(const school of [1,2])
+    for(const option of get(susi,"b17d-shahr-ramadan","wasl"))
+      if(option.facets.schools.includes(school))
+        append("2:185:1-2_wasl_school_"+school,susi,[option]);
+  // Keep the two links in 2:200 independent.
+  for(const pair of get(warsh,"b18b-badal-dhikra","wasl")) {
+    const ra=unique(get(warsh,"b18b-dhikra","wasl").filter(x=>
+      x.variant_id===pair.facets.ra_variant && x.facets.ra===pair.facets.ra &&
+      x.facets.allowed_badal.includes(pair.facets.badal_harakat)),"b18b-dhikra");
+    append("2:200:7+10",warsh,[pair,ra]);
+  }
+  for(const [verse,scope] of [[200,"2:200:18+22"],[201,"2:201:7+10"]]) {
+    const pid="b18d-dunya-"+verse;
+    for(const badal of get(warsh,"b18e-akhira-badal-"+verse,"wasl"))
+      for(const method of badal.facets.allowed_when_linked) {
+        const dunya=unique(get(warsh,pid,"wasl").filter(x=>x.ops.includes(method)),pid);
+        append(scope,warsh,[dunya,badal]);
+      }
+  }
   return out;
 }
 /* Portable query engine. No I/O, network, or dependency. */
