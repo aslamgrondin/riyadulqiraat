@@ -12,7 +12,7 @@
   "composition_completed": "1955-06-30",
   "printed_last_page": 357,
   "physical_volume_count": null,
-  "consulted_on": "2026-12-10",
+  "consulted_on": "2026-12-11",
   "acquisition": "online_read_only",
   "source_snapshot_sha256": null,
   "rights": {
@@ -111,6 +111,36 @@
         "2:124–141"
       ],
       "note": "Recoupement de la notice sur إبراهيم, des couples de Warsh, des arrêts sur قل ءأنتم et des inventaires. Les références de pagination suivent Shamela, édition de Beyrouth. Contrôle visuel des pages 39 à 41 en attente."
+    },
+    {
+      "id": "islamweb-229-17",
+      "role": "parallel_transcription_only",
+      "format": "html",
+      "url": "https://islamweb.net/ar/library/content/229/17/الربع-الأول-من-الجزء-الثاني",
+      "scope": [
+        "2:142–157"
+      ],
+      "note": "Recoupement des notices, des rappels et des inventaires, en particulier de نرى à cheval sur deux pages. Pagination d’après Shamela, édition de Beyrouth. Contrôle visuel des pages 41 à 43 en attente."
+    },
+    {
+      "id": "islamweb-229-19",
+      "role": "parallel_transcription_only",
+      "format": "html",
+      "url": "https://www.islamweb.net/ar/library/content/229/19/الربع-الثالث-من-الجزء-الثاني",
+      "scope": [
+        "2:177–188"
+      ],
+      "note": "La transcription parallèle donne ولتكملوا et rattache للناس à ad-Dūrī. Le qaṣr sur البأساء demeure ambigu. Collation sur l’imprimé en attente."
+    },
+    {
+      "id": "islamweb-229-20",
+      "role": "parallel_transcription_only",
+      "format": "html",
+      "url": "https://www.islamweb.net/ar/library/content/229/20/الربع-الرابع-من-الجزء-الثاني",
+      "scope": [
+        "2:189–202"
+      ],
+      "note": "Le wāw de ورش والسوسي figure dans la transcription parallèle. Les liens vers الناس et الحرام بالشهر ont été confrontés à la syntaxe et aux positions QUL. Collation sur l’imprimé en attente."
     }
   ],
   "inventory": {
