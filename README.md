@@ -1,6 +1,6 @@
 # Riyadul Qira’at — رياض القراءات — Le jardin des Qirâ’ât — projet co-conçu par Barrau et Aslam
 
-**Pilote expérimental · 0.2.3 · 10 décembre 2026**
+**Pilote expérimental · 0.2.4 · 11 décembre 2026**
 L’objectif est de retrouver les explications des ouvrages de qirāʾāt depuis les emplacements mot à mot de QUL et de parcourir les attributions par imam, transmission et modalité. Ce dépôt fournit les données et le code d’intégration. Le rendu du muṣḥaf reste indépendant.
 
 **EN** · This experimental dataset maps selected reading variants from ʿAbd al-Fattāḥ al-Qāḍī’s Al-Budūr to QUL word locations. It includes a reproducible query engine, explicit reading contexts and traceable references. Partial coverage, pending expert review. Missing data never implies agreement.
@@ -13,20 +13,48 @@ Pour lire les fiches, télécharger le **carnet HTML** dans les [versions publi�
 
 Le [témoin numérique](https://quranpedia.app/books/b57/index.html) reproduit l’édition de Dār al-Kitāb al-ʿArabī, Beyrouth, 1401/1981. [Turāth](https://turath.io/book/57) donne accès au fac-similé. Les corrections annexées demandent une vérification séparée.
 
-| Mesure | Pilote du 10 décembre 2026 |
+| Mesure | Pilote du 11 décembre 2026 |
 | --- | --- |
-| Objet | Transitions, al-Fātiḥah et début d’al-Baqarah jusqu’à 2:141 |
+| Objet | Transitions, al-Fātiḥah et début d’al-Baqarah jusqu’à 2:202 |
 | Registre | 10 imāms et 20 transmissions |
-| Fiches | 535, dont 519 avec modalités |
-| Modalités et attributions | 1 251 modalités contextualisées et 5 197 liens avec les transmissions |
-| Repères | 2 522 positions lexicales, dont 503 liées à au moins une fiche |
-| Contrôle | 2 954 comparaisons de référence, aucune validation scientifique humaine |
+| Fiches | 791, dont 771 avec modalités |
+| Modalités et attributions | 1 851 modalités contextualisées et 7 551 liens avec les transmissions |
+| Repères | 3 813 positions lexicales, dont 744 liées à au moins une fiche |
+| Contrôle | 5 815 comparaisons de référence, aucune validation scientifique humaine |
 
 La vérification de l’archive QUL complète porte sur 77 432 mots et 6 236 marqueurs de versets. La couverture d’Al-Budūr reste partielle. L’absence de résultat ne prouve aucun accord. Le profil de diffusion exclut le texte intégral de QUL et celui du livre. Les [droits et licences](DATA_LICENSES.md) restent à établir avant toute réutilisation qui les requiert.
 
 ## Premier juzʾ · Vingt carnets individuels
 
 La commande `python scripts/export_readers.py` crée dans `exports` une archive du premier juzʾ. Ouvrir le dossier **Carnets** pour consulter une seule transmission hors ligne. Les dossiers **CSV** et **JSONL** contiennent les mêmes 5 040 attributions. Les passages sans mot d’ancrage, les transitions générales et les repères sans attribution restent dans le carnet commun. Une note de contexte peut mentionner d’autres lecteurs.
+
+## Lire les douze premiers quarts par transmission
+
+Pour ouvrir un carnet par transmission couvrant tout le pilote de 1:1 à 2:202, exécuter `python scripts/export_readers.py --start 1:1 --end 2:202`. Les vingt carnets HTML et leurs fichiers CSV et JSONL rassemblent 7 394 attributions rattachées à des mots. Les 157 attributions hors sélection figurent dans le carnet général. Pour les quatre premiers quarts du deuxième juzʾ (2 354 attributions), utiliser `--start 2:142 --end 2:202`.
+
+## Deuxième juzʾ · Quatrième quart, 2:189–202
+
+Le [relevé](docs/revue018.md) et les [inventaires](docs/inventory018.md) apportent 69 fiches, 171 modalités et 463 attributions. En 2:200, Warsh a cinq combinaisons entre آباءكم et ذكرًا. Le tawassuṭ du badal impose le tafkhīm du rāʾ. Les liaisons de الدنيا avec الآخرة en 2:200 et 2:201 sont traitées séparément, avec quatre couples déduits pour chacune.
+
+Version par transmission · `python scripts/export_readers.py --start 2:189 --end 2:202`
+
+## Deuxième juzʾ · Troisième quart, 2:177–188
+
+Le [relevé](docs/revue017.md) et les [inventaires](docs/inventory017.md) apportent 69 fiches, 169 modalités et 678 attributions. En 2:184, Yaʿqūb suit la lecture en tāʾ de تَطَوَّعَ. En 2:158 il suit la lecture en yāʾ. Les quatre et six combinaisons de Warsh en 2:177–178, les six de Qālūn en 2:186, les choix sur أُخَرَ et الْبَأْسَاءِ et les deux avis sur شَهْرُ رَمَضَانَ sont conservés par contexte.
+
+Version par transmission · `python scripts/export_readers.py --start 2:177 --end 2:188`
+
+## Deuxième juzʾ · Deuxième quart, 2:158–176
+
+Le [relevé](docs/revue016.md) et les [inventaires](docs/inventory016.md) apportent 61 fiches, 124 modalités et 610 attributions. Les quatre couples de Warsh entre آباؤهم et شيئًا en 2:170 sont conservés sans produit supplémentaire. L’inventaire de يَرَى en 2:165 distingue la liaison et l’arrêt. La limite du quart provient de la transition vers 2:177.
+
+Version par transmission · `python scripts/export_readers.py --start 2:158 --end 2:176`
+
+## Deuxième juzʾ · Premier quart, 2:142–157
+
+Les [notices](docs/revue015.md) et les [inventaires](docs/inventory015.md) ajoutent 57 fiches. Le [renvoi de 2:142 à 2:93](docs/budur-0015a.md) distingue les trois vocalisations de قبلتهم en liaison de l’unique vocalisation à l’arrêt. En 2:157, [l’arrêt de Ḥamzah](docs/budur-0015c.md) offre deux possibilités sur أولئك et quatre sur وأولئك. Les deux mots sont indexés séparément.
+
+Pour isoler les **603 attributions du neuvième quart** dans vingt carnets, exécuter `python scripts/export_readers.py --start 2:142 --end 2:157`. Les deux bornes sont incluses. Un passage n’est retenu que si tous ses mots se trouvent dans l’intervalle. La commande sans argument continue de produire le premier juzʾ.
 
 ## Huitième quart · 2:124–141
 
@@ -79,6 +107,6 @@ Les fichiers de référence sont les JSONL de [data/canonical](data/canonical). 
 
 ## Poursuivre le travail
 
-Les notices et les inventaires des huit premiers quarts sont réunis. Le lot 0015 reprend en 2:142. Les [six points de source ouverts](reports/coverage.md) et la relecture humaine sont à suivre séparément. Al-Budūr demeure le seul ouvrage actif.
+Les notices et les inventaires des 12 premiers quarts sont réunis. Le lot 0019 reprend en 2:203. Les [questions de source](reports/coverage.md) et la relecture humaine sont à suivre séparément. Al-Budūr demeure le seul ouvrage actif.
 
 [Installation](docs/SETUP_PC.md) · [Données QUL](docs/qul.md) · [Intégration](docs/integration.md) · [Méthode](docs/methodology.md) · [Relecture](docs/scientific_review.md) · [Couverture](reports/coverage.md) · [Contrôles](reports/qa.md) · [Reprise](state/RESUME.md) · [Contribuer](CONTRIBUTING.md) · [Citer](CITATION.cff)

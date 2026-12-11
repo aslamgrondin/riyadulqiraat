@@ -1,5 +1,25 @@
 # Historique
 
+## 0.2.4 · 11 décembre 2026 · Douzième quart
+
+Le [relevé](docs/revue018.md) et les [inventaires](docs/inventory018.md) apportent 69 fiches, 171 modalités et 463 attributions. En 2:200, Warsh a cinq combinaisons entre آباءكم et ذكرًا. Le tawassuṭ du badal impose le tafkhīm du rāʾ. Les liaisons de الدنيا avec الآخرة en 2:200 et 2:201 sont traitées séparément, avec quatre couples déduits pour chacune.
+
+Les 308 couples clé et mot concordent avec le ZIP QUL privé. Les 30 renvois ont été résolus techniquement. Contrôle visuel et relecture humaine en attente. Aucun changement de la version publique.
+
+## 0.2.4.dev3 · 11 décembre 2026 · Onzième quart
+
+Le [contrat 0.3.1](docs/integration.md) ajoute la catégorie `imala.khaf`. Le schéma relationnel reste inchangé.
+
+Le [relevé](docs/revue017.md) et les [inventaires](docs/inventory017.md) apportent 69 fiches, 169 modalités et 678 attributions. En 2:184, Yaʿqūb suit la lecture en tāʾ de تَطَوَّعَ. En 2:158 il suit la lecture en yāʾ. Les quatre et six combinaisons de Warsh en 2:177–178, les six de Qālūn en 2:186, les choix sur أُخَرَ et الْبَأْسَاءِ et les deux avis sur شَهْرُ رَمَضَانَ sont conservés par contexte.
+
+Les 331 couples clé et mot concordent avec le ZIP QUL privé. Les 12 renvois ont été résolus techniquement. Contrôle visuel et relecture humaine en attente. Aucun changement de la version publique.
+
+## 0.2.4.dev2 · 11 décembre 2026 · Dixième quart
+
+Le [relevé](docs/revue016.md) et les [inventaires](docs/inventory016.md) apportent 61 fiches, 124 modalités et 610 attributions. Les quatre couples de Warsh entre آباؤهم et شيئًا en 2:170 sont conservés sans produit supplémentaire. L’inventaire de يَرَى en 2:165 distingue la liaison et l’arrêt. La limite du quart provient de la transition vers 2:177.
+
+Les 355 couples clé et mot concordent avec le ZIP QUL privé. Les 24 renvois ont été résolus techniquement. Contrôle visuel et relecture humaine en attente. Aucun changement de la version publique.
+
 ## 0.2.3 · 10 décembre 2026 · Premier juzʾ
 
 - Huitième quart jusqu’à 2:141:15, avec 68 fiches, 158 modalités et 699 liens supplémentaires.
