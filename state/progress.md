@@ -42,3 +42,27 @@ Le septième quart ajoute 345 clés lexicales. Les lots 0013a à 0013f apportent
 La [contre-lecture](../docs/revue014.md) et les [inventaires](../docs/inventory014.md) couvrent le huitième quart. Les lots 0014a à 0014d apportent 19, 15, 9 et 25 fiches. L’index atteint 2:141:15. Le profil de diffusion conserve les seules clés QUL. Une archive de vingt carnets permet la revue par transmission. Les tests portent sur les associations, les modes de preuve, la liaison, les arrêts et les formats d’export.
 
 La transcription et un témoin parallèle ont été consultés. Aucune image exploitable n’a été obtenue pour le contrôle visuel des pages 39 à 41 de ce quart. Les six questions de source restent ouvertes, ainsi que la validation scientifique humaine. Le tag de travail local est distinct de la dernière préversion publique. Aucune publication supplémentaire sur GitHub.
+
+## 11 décembre 2026 · v0.2.4.dev1 · Premier quart du deuxième juzʾ
+
+Les lots 0015a à 0015e apportent 12, 9, 15, 15 et 6 fiches. L’index atteint 2:157:9. Les [379 cas indépendants](../docs/revue015.md) et les [600 contrôles d’inventaire](../docs/inventory015.md) par moteur couvrent les notices sélectionnées. Un export par intervalle isole les 603 attributions du quart pour les vingt transmissions. L’export sans argument reste celui du premier juzʾ.
+
+Les pages 41 à 43 attendent une collation visuelle. Les six questions de source restent ouvertes et les fiches attendent la revue scientifique humaine. Travail local, dernière préversion publique v0.2.1.
+
+## 0.2.4.dev2 · 11 décembre 2026 · Dixième quart
+
+Le [relevé](../docs/revue016.md) et les [inventaires](../docs/inventory016.md) apportent 61 fiches, 124 modalités et 610 attributions. Les quatre couples de Warsh entre آباؤهم et شيئًا en 2:170 sont conservés sans produit supplémentaire. L’inventaire de يَرَى en 2:165 distingue la liaison et l’arrêt. La limite du quart provient de la transition vers 2:177.
+
+Les 355 couples clé et mot concordent avec le ZIP QUL privé. Les 24 renvois ont été résolus techniquement. Contrôle visuel et relecture humaine en attente. Aucun changement de la version publique.
+
+## 0.2.4.dev3 · 11 décembre 2026 · Onzième quart
+
+Le [relevé](../docs/revue017.md) et les [inventaires](../docs/inventory017.md) apportent 69 fiches, 169 modalités et 678 attributions. En 2:184, Yaʿqūb suit la lecture en tāʾ de تَطَوَّعَ. En 2:158 il suit la lecture en yāʾ. Les quatre et six combinaisons de Warsh en 2:177–178, les six de Qālūn en 2:186, les choix sur أُخَرَ et الْبَأْسَاءِ et les deux avis sur شَهْرُ رَمَضَانَ sont conservés par contexte.
+
+Les 331 couples clé et mot concordent avec le ZIP QUL privé. Les 12 renvois ont été résolus techniquement. Contrôle visuel et relecture humaine en attente. Aucun changement de la version publique.
+
+## 0.2.4 · 11 décembre 2026 · Douzième quart
+
+Le [relevé](../docs/revue018.md) et les [inventaires](../docs/inventory018.md) apportent 69 fiches, 171 modalités et 463 attributions. En 2:200, Warsh a cinq combinaisons entre آباءكم et ذكرًا. Le tawassuṭ du badal impose le tafkhīm du rāʾ. Les liaisons de الدنيا avec الآخرة en 2:200 et 2:201 sont traitées séparément, avec quatre couples déduits pour chacune.
+
+Les 308 couples clé et mot concordent avec le ZIP QUL privé. Les 30 renvois ont été résolus techniquement. Contrôle visuel et relecture humaine en attente. Aucun changement de la version publique.

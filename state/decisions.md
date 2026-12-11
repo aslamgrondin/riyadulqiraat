@@ -9,3 +9,6 @@
 6. Le schéma 0.2.1 différencie les comparaisons comportant une attribution locale explicite et les renvois seuls. Le code de la longueur maximale du badal couplé en 2:8 est harmonisé avec la contrainte inverse, sans remplacement global du terme madd.
 7. Le ZIP QUL est identifié par ses empreintes. La sélection des 360 positions lexicales n’implique aucune mesure d’exhaustivité scientifique. La sortie partageable ne contient ni archive d’entrée ni chaînes originales de la table des mots.
 8. Le contrôle indépendant automatisé et la relecture humaine sont comptés séparément. La publication sur un dépôt public n’emporte pas, à elle seule, de décision sur la licence.
+
+9. Le contrat 0.3.1 ajoute une catégorie pour خاف, sans renommer de fiche ni changer les tables SQL. Voir la [migration](../docs/integration.md). Pour 2:181, l’archive KFGQPC Ḥafṣ et la colonne homonyme ont priorité sur la table de concordance qui omet مَا. Le décalage n’est pas reproduit dans l’index.
+10. Les relevés 0016 et 0017 ont été contrôlés contre l’archive privée sur les 686 couples clé et texte, avec séparation des marqueurs de verset. La durée du qaṣr de البأساء demeure sans quantité chiffrée. Les lectures déduites par rapprochement en 2:184:23 restent à relire.
