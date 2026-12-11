@@ -60,12 +60,23 @@ def read_source(meta, receipt):
     return decode(payload.decode("utf-8-sig"))
 
 
+def pilot_range(meta):
+    # The next verse supplies only its first word when a join crosses the cut.
+    end = tuple(map(int, meta["lexical_coverage_through"].split(":")))
+    check(len(end) == 2 and min(end) > 0, "pilot_end")
+    edge = meta["junction_only"]
+    check(edge in ([], [f"{end[0]}:{end[1] + 1}:1"]), "junction_location")
+    return end, set(edge)
+
+
 def audit_rows(db, source, meta, receipt):
     pilot = set(meta["verified_locations"])
     check(len(pilot) == len(meta["verified_locations"]) > 0, "pilot_duplicates")
     ayahs = set(meta["location_sources"])
     check({loc.rsplit(":", 1)[0] for loc in pilot} == ayahs, "pilot_ayahs")
-    found = set()
+    end, edge = pilot_range(meta)
+    check(meta["lexical_coverage_through"] in ayahs, "missing_end_verse")
+    found = []
     counts = dict(surahs=0, ayahs=0, locations=0, words=0, markers=0, unknown=0)
     # Contrôle dans l'ordre numérique de SQLite, indépendamment de l'ordre du JSON.
     sql = """SELECT location, surah, ayah, position, CAST(original AS BLOB), kind
@@ -93,16 +104,17 @@ def audit_rows(db, source, meta, receipt):
         else:
             check(kind == "word" and any(c.isalpha() for c in obj["text"]), "lexical_kind")
             counts["words"] += 1
-            if f"{s}:{a}" in ayahs:
-                found.add(loc)
+            if (s, a) <= end or loc in edge:
+                found.append(loc)
         counts["locations"] += 1
         last_s, last_a, last_w = s, a, w
     check(ended and not source, "missing_rows_or_final_marker")
     check(counts["surahs"] == 114 and counts["markers"] == counts["ayahs"], "corpus_extent")
     check(all(receipt[k] == v for k, v in counts.items()), "receipt_counts")
-    check(pilot == found, "pilot_locations")
+    check(meta["verified_locations"] == found and edge <= pilot, "pilot_locations")
     check(db.execute("SELECT COUNT(*) FROM coverage").fetchone()[0] == counts["locations"], "coverage")
-    return counts | {"pilot_ayahs": len(ayahs), "pilot_words": len(pilot)}
+    return counts | {"pilot_ayahs": len(ayahs), "pilot_words": len(pilot),
+                     "complete_lexical_ayahs": len(ayahs) - len(edge), "junction_words": len(edge)}
 
 
 def audit_anchors(db, meta):
@@ -117,6 +129,11 @@ def audit_anchors(db, meta):
     check(expected and set(expected) == {x[0] for x in db.execute("SELECT id FROM quran_anchors")},
           "stale_passages")
     pilot = set(meta["verified_locations"])
+    for loc in meta["junction_only"]:
+        preceding = meta["verified_locations"][-2]
+        check(preceding.rsplit(":", 1)[0] == meta["lexical_coverage_through"], "wrong_previous_word")
+        links = [words for words in expected.values() if loc in words]
+        check(links and all(words == [preceding, loc] for words in links), "junction_anchors")
     anchored = set()
     for pid, rank, loc in db.execute("SELECT anchor_id,rank,location FROM anchor_members ORDER BY anchor_id,rank"):
         check(loc in pilot and rank == len(actual[pid]), "anchor_member")

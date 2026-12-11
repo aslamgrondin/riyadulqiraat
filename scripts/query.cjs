@@ -17,4 +17,7 @@ if(q==="export"){
   }
   console.log(Object.keys(out).length+" files"); process.exit(0);
 }
-console.log(JSON.stringify(q==="combinations"?pilot(files).combinations():q==="test"?checks(files,pilot):q?pilot(files).query(JSON.parse(q)):pilot(files).metrics,null,2));
+if(q==="compare"){
+  console.log(JSON.stringify(pilot(files).compare(JSON.parse(process.argv[3])),null,2));
+  process.exitCode=0;
+} else console.log(JSON.stringify(q==="combinations"?pilot(files).combinations():q==="test"?checks(files,pilot):q?pilot(files).query(JSON.parse(q)):pilot(files).metrics,null,2));
