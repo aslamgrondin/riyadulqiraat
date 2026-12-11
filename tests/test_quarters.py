@@ -1,4 +1,4 @@
-"""Regressions for rubʿ 2 to 8. Fixed expectations, not inferred from the engine."""
+"""Regressions for rubʿ 2 to 12. Fixed expectations, not inferred from the engine."""
 import json
 import unittest
 
@@ -25,25 +25,49 @@ class QuarterChecks(unittest.TestCase):
     def test_inventory(self):
         matrix = read("tests/inventory.json")
         self.assertEqual(len(matrix["readers"]), 20)
-        self.assertEqual(len(matrix["cases"]), 169)
-        domain = {"fath", "imala", "taqlil", "no_imala", "no_taqlil", "idgham", "no_idgham", "izhar", "ikhfa", "ghunna"}
+        self.assertEqual(len(matrix["cases"]), 247)
+        domain = {"fath", "imala", "taqlil", "no_imala", "no_taqlil", "idgham", "no_idgham", "no_ikhfa", "izhar", "ikhfa", "ghunna"}
         for pid, keys, when, *rules in matrix["cases"]:
             self.assertEqual(self.cache[0][pid]["words"], keys.split())
             for idx, reader in enumerate(matrix["readers"], 1):
                 for context in ("wasl", "waqf"):
-                    expected = {r.split()[0] for r in rules if str(idx) in r.split()[1:] and when in (context, "both")}
+                    expected = set()
+                    for rule in rules:
+                        token, *ids = rule.split()
+                        # A single notice can give different operations for waṣl and waqf.
+                        scope, _, op = token.rpartition(":")
+                        self.assertIn(scope, ("", "wasl", "waqf"))
+                        self.assertIn(op, domain)
+                        if when in (context, "both") and scope in ("", context) and str(idx) in ids:
+                            expected.add(op)
                     rows = self.lookup(reader=reader,word=keys.split()[0],passage=pid,context=context)["associations"]
                     actual = {op for row in rows for op in row["ops"] if op in domain}
                     self.assertEqual((actual, bool(rows)), (expected, bool(expected)), (pid, reader, context))
 
     def test_local_combinations(self):
         paths = combinations(self.db)
-        self.assertEqual(len(paths), 147)
-        self.assertEqual(len({(p["scope"], p["reader"], tuple(p["variants"])) for p in paths}), 147)
+        self.assertEqual(len(paths), 210)
+        self.assertEqual(len({(p["scope"], p["reader"], tuple(p["variants"])) for p in paths}), 210)
         known = {tuple(r) for r in self.db.execute("SELECT reader, variant_id FROM variant_attributions")}
         for path in paths:
             for vid in path["variants"]:
                 self.assertIn((path["reader"], vid), known)
+
+    def test_warsh_paired_choices_200_and_201(self):
+        def paths(scope):
+            return [r["variants"] for r in combinations(self.db, "warsh-an-nafi", scope)]
+
+        couples = paths("2:200:7+10")
+        self.assertEqual(couples, [[f"b18b-badal-dhikra.v{i}", f"b18b-dhikra.v{j}"]
+                                   for i, j in enumerate((1, 2, 1, 2, 1), 1)])
+        readings = self.lookup(reader="warsh-an-nafi", passage="b18b-badal-dhikra",
+                               context="wasl")["associations"]
+        self.assertEqual([(r["facets"]["badal_harakat"], r["facets"]["ra"]) for r in readings],
+                         [(2, "tafkhim"), (2, "tarqiq"), (6, "tafkhim"), (6, "tarqiq"), (4, "tafkhim")])
+        for v, scope in ((200, "2:200:18+22"), (201, "2:201:7+10")):
+            self.assertEqual(paths(scope), [
+                [f"b18d-dunya-{v}.v{i}", f"b18e-akhira-badal-{v}.v{j}"]
+                for i, j in ((4, 1), (3, 2), (4, 3), (3, 3))])
 
     def test_warsh_badal(self):
         paths = combinations(self.db, "warsh-an-nafi", "2:31:12-13_to_15")

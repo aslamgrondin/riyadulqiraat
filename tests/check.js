@@ -43,7 +43,7 @@ function checks(files,engine) {
   for(const [reader,num] of counts)expect(combinationsList.filter(x=>x.scope==="2:31:12-13_to_15"&&x.reader===reader).length===num,"2:31 "+reader);
   for(const [reader,num] of [["khalaf-an-hamza",13],["khallad-an-hamza",13],["hisham-an-ibn-amir",5]])
     expect(combinationsList.filter(x=>x.scope==="2:31:12_waqf"&&x.reader===reader).length===num,"waqf "+reader);
-  expect(new Set(combinationsList.map(x=>JSON.stringify([x.scope,x.reader,x.variants]))).size===147,"unique contextual paths");
+  expect(new Set(combinationsList.map(x=>JSON.stringify([x.scope,x.reader,x.variants]))).size===210,"unique contextual paths");
   const stops=q({reader:"khalaf-an-hamza",passage:"b8a-haulai-waqf",context:"waqf"});
   expect(!stops.some(r=>r.ops.includes("tashil.1")&&r.ops.includes("tashil.2")&&r.facets.inner_length!==r.facets.final_length),"excluded lengths");
   const pairset=id=>q({reader:"warsh-an-nafi",passage:id,context:"wasl"}).map(r=>[r.facets.length,r.facets.method].join("/")).sort().join(",");
@@ -65,9 +65,15 @@ function checks(files,engine) {
   for(const [passage,keys,when,...rules] of matrix.cases){
     const words=keys.split(" "),word=words[0],source=e.records.find(p=>p.id===passage);
     expect(source.words.join(" ")===keys,"anchor "+passage);
-    const parsed=rules.map(rule=>rule.split(" ")),allowed=["imala","taqlil","fath","no_imala","no_taqlil","idgham","no_idgham","izhar","ikhfa","ghunna"];
+    const allowed=["imala","taqlil","fath","no_imala","no_taqlil","idgham","no_idgham","no_ikhfa","izhar","ikhfa","ghunna"];
+    const parsed=rules.map(rule=>{
+      const [token,...ids]=rule.split(" "),split=token.lastIndexOf(":");
+      const scope=split<0?"":token.slice(0,split),op=token.slice(split+1);
+      if(!["","wasl","waqf"].includes(scope)||!allowed.includes(op))throw Error("Invalid inventory rule "+rule);
+      return {scope,op,ids};
+    });
     for(const [i,reader] of matrix.readers.entries())for(const context of ["wasl","waqf"]){
-      const expected=(when==="both"||when===context?parsed.filter(([, ...ids])=>ids.includes(String(i+1))).map(([op])=>op):[]).sort();
+      const expected=(when==="both"||when===context?parsed.filter(({scope,ids})=>(!scope||scope===context)&&ids.includes(String(i+1))).map(({op})=>op):[]).sort();
       const results=q({passage,word,reader,context});
       const actual=Array.from(new Set(results.flatMap(r=>r.ops).filter(o=>allowed.includes(o)))).sort();
       expect(actual.join()===expected.join()&&Boolean(results.length)===Boolean(expected.length),[passage,reader,context,actual,expected].join(" | "));
@@ -187,7 +193,7 @@ function checks(files,engine) {
     expect(found.length===(mode==="all"?4:0)&&found.every(r=>r.facets.tanwin===false),"shay "+word+mode);
   }
   expect(e.query({word:"2:123:18"}).unattributed_passages.some(p=>p.id==="b13c-rub-end"),"seventh rub marker");
-  expect(e.query({word:"2:142:1"}).coverage_status==="outside_pilot","end of coverage");
+  expect(e.query({word:"2:203:1"}).coverage_status==="outside_pilot","end of coverage");
   const eightWarsh={reader:warsh,passage:"b14b-badal-dhat-ya"};
   for(const n of [2,16,17,18,20,21])for(const context of ["wasl","waqf"]){
     const rows=q({...eightWarsh,word:"2:136:"+n,context});
@@ -207,6 +213,55 @@ function checks(files,engine) {
   }
   expect(q({word:"2:140:14",reader:warsh,context:"wasl",all:["tahqiq.1"]}).length===0,"Warsh naql");
   expect(e.query({word:"2:141:15"}).unattributed_passages.some(p=>p.id==="b14c-rub-end"),"eighth rub marker");
+  const stop15 = (word,reader,passage)=>q({word,reader,context:"waqf",passage}).length;
+  expect(e.query({word:"2:157:9"}).unattributed_passages.some(p=>p.id==="b15c-rub-end"),"ninth rub marker");
+  expect(e.query({word:"2:147:1"}).coverage_status==="not_processed","unannotated ninth rub");
+  expect(!q({word:"2:145:20",passage:"b15a-walain"}).length,"second walain");
+  expect(q({word:"2:143:44",reader:warsh,passage:"b15a-larauf-badal"}).map(r=>r.facets.allowed_arid.length).join()==="3,2,1","badal and stops");
+  for(const [role,count] of [["khalaf-an-hamza",3],["khallad-an-hamza",2]]){
+    expect(stop15("2:154:10",role,"b15c-bal-hamza")===count,"initial hamza after bal");
+    expect(stop15("2:157:1",role,"b15c-ulaika-waqf")===2 && stop15("2:157:7",role,"b15c-waulaika-waqf")===4,"two ulaika");
+  }
+  for(const [k,v] of [["2:148:18","148"],["2:155:2","155"]]){
+    expect(stop15(k,warsh,"b15e-shay-lin-"+v)===4,"genitive lin");
+    expect(stop15(k,"hisham-an-ibn-amir","b15e-shay-waqf-"+v)===4,"genitive stop");
+    expect(q({word:k,reader:"khallad-an-hamza",context:"wasl",passage:"b15e-shay-sakt-"+v}).length===2,"shay sakt");
+  }
+  // The same spelling has different attributions in 2:158 and 2:184.
+  for(const reader of ["ruways-an-yaqub","rawh-an-yaqub"]) {
+    for(const [word,passage,initial] of [["2:158:19","b16a-tatawwaa","ya"],["2:184:21","b17b-tatawwaa","ta"]]) {
+      const match=q({word,reader,passage,context:"wasl"});
+      expect(match.length===1 && match[0].ops[0]===initial,reader+" "+word);
+    }
+  }
+  const local=(scope,role)=>combinationsList.filter(x=>x.scope===scope && x.reader===role);
+  for(const [scope,role,num] of [
+    ["2:170:17+20",warsh,4],["2:177:12+15+18+19+24+25+34_wasl",warsh,4],
+    ["2:178:3+13+14+20_wasl",warsh,6],["2:186:9+10+11+16+17_wasl","qalun-an-nafi",6],
+    ["2:184:13_waqf_after_sakt","khallad-an-hamza",0],
+    ["2:184:13_waqf_after_sakt","khalaf-an-hamza",2],
+    ["2:185:1-2_wasl_school_1","susi-an-abu-amr",3],
+    ["2:185:1-2_wasl_school_2","susi-an-abu-amr",1]
+  ])expect(local(scope,role).length===num,scope+" "+role);
+  expect(local("2:186:9+10+11+16+17_wasl","qalun-an-nafi").every((line,i)=>
+    line.variants.join()===["b17c-qalun-six.v"+(i+1),"b17c-dai.v"+(i<2?5:4),"b17c-daan.v"+(i<2?5:4)].join()
+  ),"paired ya choices");
+  expect(q({word:"2:181:12",passage:"b17d-sami-alim"}).length===0,"QUL marker offset");
+  expect(q({word:"2:181:14",passage:"b17d-sami-alim",context:"wasl",all:["no_idgham"]}).length===1,"QUL final contact");
+  expect(q({word:"2:182:2",category:"imala.khaf",reader:"hamza"}).length===2,"khafa taxonomy");
+  expect(e.query({word:"2:188:17"}).unattributed_passages.some(p=>p.id==="b17c-rub-end"),"eleventh rub marker");
+  expect(e.query({word:"2:202:8"}).unattributed_passages.some(p=>p.id==="b18b-rub-end"),"twelfth rub marker");
+  expect(q({reader:warsh,passage:"b18b-badal-dhikra",context:"wasl"})
+    .map(r=>r.facets.badal_harakat+"-"+r.facets.ra).join()==="2-tafkhim,2-tarqiq,6-tafkhim,6-tarqiq,4-tafkhim","five choices only");
+  expect(local("2:200:7+10",warsh).map(r=>r.variants.join()).join("|")===[1,2,1,2,1]
+    .map((x,i)=>"b18b-badal-dhikra.v"+(i+1)+",b18b-dhikra.v"+x).join("|"),"linked ra");
+  for(const [verse,scope] of [[200,"2:200:18+22"],[201,"2:201:7+10"]])
+    expect(local(scope,warsh).map(r=>r.variants.join()).join("|")===[[4,1],[3,2],[4,3],[3,3]]
+      .map(([i,j])=>"b18d-dunya-"+verse+".v"+i+",b18e-akhira-badal-"+verse+".v"+j).join("|"),scope);
+  for(const pid of ["b18d-haythu-thaqiftumuhum","b18d-yaqulu-200","b18d-yaqulu-201"])
+    expect(q({passage:pid,context:"wasl",reader:"susi-an-abu-amr"}).length===7,"seven readings "+pid);
+  for(const i of [1,2,3])
+    expect(!q({passage:"b18c-sakt-"+i,mode:"mentions"}).length,"derived sakt "+i);
   return {checks:n,reference_comparisons:cases.length+paths.length,distinct_cases:new Set([...cases,...paths].map(t=>t.test)).size,inventory_comparisons:matrixChecks};
 }
 if(typeof module!=="undefined") module.exports=checks;

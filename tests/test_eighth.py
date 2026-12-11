@@ -83,7 +83,7 @@ class EighthQuarter(unittest.TestCase):
                                  int(word=="2:139:2" or ctx=="wasl"))
         self.assertFalse(self.find("2:128:11", all_ops=["idgham"])["total"])
         self.assertEqual(self.find("2:141:15")["unattributed_passages"][0]["id"], "b14c-rub-end")
-        self.assertEqual(self.find("2:142:1")["coverage_status"], "outside_pilot")
+        self.assertNotEqual(self.find("2:142:1")["coverage_status"], "outside_pilot")
 
     def test_individual_exports(self):
         files = first_juz(self.db)
